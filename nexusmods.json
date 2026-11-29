@@ -25,7 +25,7 @@
         "dllSHA256s": {
             "AdvancedAutosavesQoLUnknown.dll": "564ccf0672af001102aeec291e69b2a5433cbe5c6e8c6d8e0b5d560f79932741"
         },
-        "downloadsSinceLatestVersion": 0,
+        "downloadsSinceLatestVersion": 9,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -52,7 +52,7 @@
         "nexusTags": [
             "AI Assisted"
         ],
-        "LastQuickCheck": "2026-11-29T17:17:54.060Z"
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z"
     },
     {
         "Id": "nexus-1174",
@@ -106,7 +106,7 @@
             "MonoMod.RuntimeDetour.dll": "40e49bb314391cd7bddc2644f8553eeba92c194b940836b103df16955c464e0c",
             "MonoMod.Utils.dll": "9d1495f147ac93c4f81f84538c1a326e8f8a6aefc78d6289d798f3ce1162c5e9"
         },
-        "downloadsSinceLatestVersion": 2,
+        "downloadsSinceLatestVersion": 5,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -163,7 +163,7 @@
             "Gameplay",
             "Textures"
         ],
-        "LastQuickCheck": "2026-11-29T17:17:54.060Z"
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z"
     },
     {
         "Id": "nexus-1173",
@@ -198,7 +198,7 @@
             "System.Runtime.CompilerServices.Unsafe.dll": "1ad2dd7225d5162a0fd3a3b337a1949448520e3130a4bc8e010ec02f76097500",
             "WebGUINative.dll": "e9ac59332a326cf36a7799a98f89a8399226e3cdb4681ca6a4769aec204f4ec2"
         },
-        "downloadsSinceLatestVersion": 4,
+        "downloadsSinceLatestVersion": 5,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -237,7 +237,7 @@
             "User Interface",
             "Utilities for Modders"
         ],
-        "LastQuickCheck": "2026-11-29T17:17:54.060Z"
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z"
     },
     {
         "Id": "nexus-1172",
@@ -265,7 +265,7 @@
         "dllSHA256s": {
             "First Lick.dll": "d586ec8751fa31fcbf46d3d94a1f4c1290bff0133c38382a6c1e615c5b73baca"
         },
-        "downloadsSinceLatestVersion": 82,
+        "downloadsSinceLatestVersion": 114,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -296,7 +296,7 @@
             "Gameplay",
             "Quality of Life"
         ],
-        "LastQuickCheck": "2026-11-29T17:17:54.060Z"
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z"
     },
     {
         "Id": "nexus-1171",
@@ -442,7 +442,7 @@
             "Nearsighted_Pure.dll": "0b6f84ac82058fcc3e2779381b086b28002db33a6ab758193479e669e9b207c3",
             "Nearsighted_Full.dll": "3005e8f4d7f21a02906fb401a99832b3e6c80e8e2b491ecbce8595d5760dd6c7"
         },
-        "downloadsSinceLatestVersion": 9,
+        "downloadsSinceLatestVersion": 10,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [
@@ -472,7 +472,7 @@
             "Video",
             "Visual Effects/Particles"
         ],
-        "LastQuickCheck": "2026-11-29T17:17:54.060Z"
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z"
     },
     {
         "Id": "nexus-1168",
@@ -591,6 +591,66 @@
         "LastQuickCheck": "2026-11-29T08:06:47.392Z"
     },
     {
+        "Id": "nexus-1165",
+        "Name": "Precise Nano Tech Scanner",
+        "Version": "1.1",
+        "bepinexVersion": "0.0.0",
+        "bepinexPlugins": {
+            "medium_rifle.PreciseNanoTechScanner": "0.0.0"
+        },
+        "Summary": "A simple mod that makes the Nano Tech Scanner significantly more handholdy/less obtuse to use.",
+        "Description": "A mod born of spite; I quite don't fancy being given a vague hand-wave as to where the M.E.R.C. chip is located and being left to scour half of the entire layer as I slowly starve to death. My first mod written in C# and hopefully my last. Learning C# from the ground up felt like I was slowly getting mindwiped for 5 hours straight.\n<br />\n<br />[size=4][b]Installation[/b][/size]\n<br />[color=#D4D4D8]Drag &amp; drop the PreciseNanoTechScanner.dll into the \"BepInEx&#92;plugins\" folder.[/color]\n<br />\n<br />[size=4][b]What does it do?[/b][/size]\n<br />Using the Nano Tech Scanner in a run where the M.E.R.C. scarf recipe has already been learned now spawns an alert that tells you which direction the chip is in, relative to the player character.\n<br />\n<br />[size=4][b]How does it work?[/b][/size]\n<br />It just overrides the nanotechscanner's default useAction to replace the \"You have already read this\" notification with one that's helpful. The override includes a copy + pasted version of the function that actually initiates the M.E.R.C. run, so if the vanilla game's function is updated in the future it could cause complications (assuming I leave this mod for dead as I do everything else).\n<br />Code:\n<br />[code]CUCoreUtils.EditVanillaItem(\"nanotechscanner\", info =&gt;\n<br />{\n<br />ㅤinfo.useAction = delegate (Body body, Item item)\n<br />ㅤ{\n<br />ㅤㅤif (WorldGeneration.world.isMercRun) //PERTINENT FUNCTION\n<br />ㅤㅤ{\n<br />ㅤㅤㅤif (PlayerCamera.main.chipHeight == null)\n<br />ㅤㅤㅤ{\n<br />ㅤㅤㅤㅤPlayerCamera.main.DoAlert(Locale.GetOther(\"nanodirabsent\"));\n<br />ㅤㅤㅤㅤreturn;\n<br />ㅤㅤㅤ}\n<br />ㅤㅤㅤPlayerCamera.main.DoAlert(Locale.GetOther(\"nanodir\" + ((PlayerCamera.main.chipHeight.Value.x &gt; PlayerCamera.main.body.transform.position.x) ? \"right\" : \"left\")), false);\n<br />ㅤㅤㅤreturn;\n<br />ㅤㅤ}\n<br />ㅤㅤif (WorldGeneration.world.canStartMercRun) //UNCHANGED FROM VANILLA (POSSIBLY OUTDATED IN FUTURE)\n<br />ㅤㅤ{\n<br />ㅤㅤㅤWorldGeneration.world.isMercRun = true;\n<br />ㅤㅤㅤWorldGeneration.world.canStartMercRun = false;\n<br />ㅤㅤㅤRecipes.recipes.First&lt;Recipe&gt;((Recipe x) =&gt; x.result.id == \"mercscarf\").INT = 18;\n<br />ㅤㅤㅤRecipes.recipes.First&lt;Recipe&gt;((Recipe x) =&gt; x.result.id == \"mercscarf\").specialKnown = true;\n<br />ㅤㅤㅤPlayerCamera.main.selectedRecipe = Recipes.recipes.IndexOf(Recipes.recipes.First&lt;Recipe&gt;((Recipe x) =&gt; x.result.id == \"mercscarf\"));\n<br />ㅤㅤㅤPlayerCamera.main.PinRecipe();\n<br />ㅤㅤㅤPlayerCamera.main.OpenCraftScreen();\n<br />ㅤㅤㅤbody.skills.AddExp(2, 200f);\n<br />ㅤㅤㅤPlayerCamera.main.DoAlert(Locale.GetOther(\"alertnanotechsuccess\"), false);\n<br />ㅤㅤㅤreturn;\n<br />ㅤㅤ}\n<br />ㅤㅤPlayerCamera.main.DoAlert(Locale.GetOther(\"alertnanotechfail\"), false);\n<br />ㅤ};\n<br />});[/code][size=4][b]Requirements[/b][/size]\n<br />[color=#D4D4D8]https://www.nexusmods.com/scavprototype/mods/341[/color]\n<br />[color=#D4D4D8]https://www.nexusmods.com/scavprototype/mods/918[/color]",
+        "Author": "medium_rifle",
+        "Links": {
+            "Icon": "https://staticdelivery.nexusmods.com/mods/8391/images/1165/1165-1795941973-1725535446.jpg",
+            "NexusMods": "https://www.nexusmods.com/scavprototype/mods/1165"
+        },
+        "DownloadUrl": "nexus://scavprototype/1165/3944",
+        "NexusGameDomain": "scavprototype",
+        "NexusModId": 1165,
+        "SourceName": "Nexus",
+        "ContainsAdultContent": false,
+        "LastUpdated": "2026-11-29T17:45:25.000Z",
+        "ReleaseDate": "2026-11-29T17:45:25.000Z",
+        "SHA256": "280c96096e908d7a4ad591919161c2b35c2caf5d6e363df5f74848732a048b86",
+        "dllSHA256s": {
+            "PreciseNanoTechScanner.dll": "4c0065ce66ed951b84b1d4bbfe66153b729cce1bd9f000830e4601783e19e70c"
+        },
+        "downloadsSinceLatestVersion": 12,
+        "Dependencies": [],
+        "Changelogs": [
+            {
+                "Version": "1",
+                "Changelog": "- Initial addon creation."
+            },
+            {
+                "Version": "1.1",
+                "Changelog": "- Removed encumbrance decrease used for testing"
+            }
+        ],
+        "dllNames": [
+            "PreciseNanoTechScanner.dll"
+        ],
+        "dllVersion": "0.0.0",
+        "dllVersions": {
+            "PreciseNanoTechScanner.dll": "0.0.0"
+        },
+        "Statistics": {
+            "Endorsements": 0,
+            "UniqueDownloads": 16,
+            "TotalDownloads": 18,
+            "TotalViews": null
+        },
+        "Images": [
+            "https://staticdelivery.nexusmods.com/mods/8391/images/1165/1165-1795941973-1725535446.jpg"
+        ],
+        "nexusTags": [
+            "Gameplay",
+            "Quality of Life"
+        ],
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z"
+    },
+    {
         "Id": "nexus-1164",
         "Name": "Dune Prowler",
         "Version": "1",
@@ -641,6 +701,60 @@
             "Quality of Life"
         ],
         "LastQuickCheck": "2026-11-29T08:06:47.392Z"
+    },
+    {
+        "Id": "nexus-1163",
+        "Name": "Economics",
+        "Version": "1.0",
+        "bepinexVersion": "1.0.0",
+        "bepinexPlugins": {
+            "com.frequency39.economics": "1.0.0"
+        },
+        "Summary": "Adds nine denominations of trade credits and a little pouch to hold them!",
+        "Description": "[size=4][b]Economics[/b] is a small mod to allow the accumulation and future spending of trade value. It revolves around the coin sack, a cheap, early-game item used for interacting with trade credits.[/size]\n<br />\n<br />[size=4]Using the pouch in the inventory like any other usable item while talking to a trader will convert all your current given value with them into trade credits in the sack. [/size]\n<br />\n<br />[size=4]Hovering over the pouch, holding shift, and scrolling will allow you to select a denomination to withdraw as an item with its respective trade value. While enormous denominations exist, it is recommended to only withdraw the minimum amount that you need, as this mod doesn't raise the given value cap (but other mods might!)[/size]\n<br />\n<br />[size=4]Though it has no bearing on gameplay, as credits are not craftable, they are visually made of these materials in order: scrap, copper, bronze, titanium, gold, gilded alloy, bloodlust blend, demonic alloy, and satellite alloy. Most of these are from another of my mods, [url=https://www.nexusmods.com/scavprototype/mods/569]Project Telchak[/url], and the top three denominations also have the three highest rarity colours from that mod as well (bloodlust, demonic, and ZPM rarity).[/size]\n<br />\n<br />[b]Installation instructions[/b]\n<br />1. Make sure you have installed CUCoreLib (see [i]Requirements[/i])\n<br />2. Download this mod and place Economics.dll into Bepinex/plugins, alongside CUCoreLib.dll.\n<br />\n<br />Requirements\n<br />[list]\n<br />[*][url=https://www.nexusmods.com/scavprototype/mods/341]CuCoreLib[/url] by Jimmyking :3[/*]\n<br />[/list]Credits\n<br />[list]\n<br />[*][url=https://www.nexusmods.com/profile/comradefoxx]comradefoxx[/url], developer[/*]\n<br />[*]Dieselfang, artist who made the mod icon :3[/*]\n<br />[/list]",
+        "Author": "comradefoxx",
+        "Links": {
+            "Icon": "https://staticdelivery.nexusmods.com/mods/8391/images/1163/1163-1795983151-1020357534.jpg",
+            "NexusMods": "https://www.nexusmods.com/scavprototype/mods/1163"
+        },
+        "DownloadUrl": "nexus://scavprototype/1163/3900",
+        "NexusGameDomain": "scavprototype",
+        "NexusModId": 1163,
+        "SourceName": "Nexus",
+        "ContainsAdultContent": false,
+        "LastUpdated": "2026-11-29T20:14:15.000Z",
+        "ReleaseDate": "2026-11-28T22:44:47.000Z",
+        "SHA256": "fd8aac959e6007ed63bde8ad14f84cce57c3d3f1cdc55c00823dc5e1f7cf85cc",
+        "dllSHA256s": {
+            "Economics.dll": "bb4c19efdc7916392fa0c318708b0bd3326bd7d295bca1c8566e70638b77d52f"
+        },
+        "downloadsSinceLatestVersion": 12,
+        "Dependencies": [
+            "nexus-341"
+        ],
+        "Changelogs": [],
+        "dllNames": [
+            "Economics.dll"
+        ],
+        "dllVersion": "1.0.0",
+        "dllVersions": {
+            "Economics.dll": "1.0.0"
+        },
+        "Statistics": {
+            "Endorsements": 0,
+            "UniqueDownloads": 16,
+            "TotalDownloads": 16,
+            "TotalViews": null
+        },
+        "Images": [
+            "https://staticdelivery.nexusmods.com/mods/8391/images/1163/1163-1795983151-1020357534.jpg"
+        ],
+        "nexusTags": [
+            "Gameplay",
+            "Quality of Life",
+            "Utilities for Players"
+        ],
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z"
     },
     {
         "Id": "nexus-1162",
@@ -1107,7 +1221,7 @@
         "dllSHA256s": {
             "Live.dll": "659f2c64ff501a3b42fa88a6579e9ad1f7b7e2de2dee144147a3f0dd806e9500"
         },
-        "downloadsSinceLatestVersion": 12,
+        "downloadsSinceLatestVersion": 32,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [
@@ -1136,40 +1250,50 @@
             "User Interface",
             "Utilities for Players"
         ],
-        "LastQuickCheck": "2026-11-28T19:16:11.963Z"
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z"
     },
     {
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z",
         "Id": "nexus-1151",
         "Name": "Ultimate Sound Swap Addon for CoF and CS GO sounds",
         "Version": "1",
         "bepinexVersion": null,
         "bepinexPlugins": {},
         "Summary": "This addon/mod replaces all vanilla firearm sounds for more gritty and realistic sounds, along with having support for the mod New Firearms!",
-        "Description": "[size=4][b]Description[/b][/size]\n<br />[color=#d4d4d8]This mod/addon replaces the ui sounds with cry of fear sounds, and firearm sounds with cs:go or cry of fear sounds too[/color]\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />\n<br />Install BepInEx,\n<br />Install Ultimate Sound Swap\n<br />(Optional, for New Firearms)\n<br />Install New Firearms\n<br />\n<br />Let ultimate sound swap run and create the sounds folder\n<br />New Firearms will come installed with the NewFirearms Folder\n<br />[size=3][color=#D4D4D8][img]https://staticdelivery.nexusmods.com/mods/8391/images/1151/1151-1795857241-3964123.png[/img][/color][/size]\n<br />\n<br />[size=4][b]Main features[/b][/size]\n<br />[color=#d4d4d8]Replaces sounds for cooler feel[/color]\n<br />[size=4][b]Requirements[/b][/size]\n<br />\n<br />[size=3][color=#D4D4D8]BepInEx[/color][/size]\n<br />[size=3][color=#D4D4D8]Ultimate Sound Swap[/color][/size]\n<br />[size=3][color=#D4D4D8](If you only want sounds for New Firearms, you dont need to install Ultimate Sound Swap)[/color][/size]",
+        "Description": "[size=4][b]Description[/b][/size]\n<br />[color=#d4d4d8]This mod/addon replaces the ui sounds with cry of fear sounds, and firearm sounds with cs:go or cry of fear sounds too[/color]\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />\n<br />Install BepInEx,\n<br />Install Ultimate Sound Swap\n<br />(Optional, for New Firearms)\n<br />Install New Firearms\n<br />\n<br />Launch the game and BepInEx, Ultimate sound swap will load their respective folders\n<br />the Sounds folder can be found in BepInEx/Plugins after launching:\n<br />\n<br />(Casualties Unknown/BepInEx/Plugins/Sounds)\n<br />\n<br />New Firearms will come installed with the NewFirearms Folder\n<br />\n<br />(Casualties Unknown/BepInEx/Plugins/NewFirearms)\n<br />[size=3][color=#D4D4D8][img]https://staticdelivery.nexusmods.com/mods/8391/images/1151/1151-1795857241-3964123.png[/img][/color][/size]\n<br />(When asked to overwrite/replace the files in the NewFirearms folder, say yes)\n<br />\n<br />(The sounds may or may not work for New Firearms versions after 2.0.2)\n<br />[size=4][b]Main features[/b][/size]\n<br />[color=#d4d4d8]Replaces sounds for cooler feel[/color]\n<br />[size=4][b]Requirements[/b][/size]\n<br />\n<br />[size=3][color=#D4D4D8]BepInEx[/color][/size]\n<br />[size=3][color=#D4D4D8]Ultimate Sound Swap[/color][/size]\n<br />Optionally, New Firearms",
         "Author": "robloxmane4",
         "Links": {
             "Icon": "https://staticdelivery.nexusmods.com/mods/8391/images/1151/1151-1795857907-99799117.png",
             "NexusMods": "https://www.nexusmods.com/scavprototype/mods/1151"
         },
-        "DownloadUrl": "nexus://scavprototype/1151/3872",
+        "DownloadUrl": "nexus://scavprototype/1151/3960",
         "NexusGameDomain": "scavprototype",
         "NexusModId": 1151,
         "SourceName": "Nexus",
         "ContainsAdultContent": false,
-        "LastUpdated": "2026-11-28T09:25:33.000Z",
-        "ReleaseDate": "2026-11-28T09:24:07.000Z",
-        "SHA256": "ffce2476aa295c62b23813fca1d404d939952530f315b428b9d793a4e9d9cab5",
+        "LastUpdated": "2026-11-29T23:08:03.000Z",
+        "ReleaseDate": "2026-11-29T23:08:03.000Z",
+        "SHA256": "54b90779762482b379b1dd3ee5d92a880884d32e419328106054547e9a6aea0a",
         "dllSHA256s": {},
-        "downloadsSinceLatestVersion": 2,
+        "downloadsSinceLatestVersion": 0,
         "Dependencies": [],
-        "Changelogs": [],
+        "Changelogs": [
+            {
+                "Version": "1",
+                "Changelog": "- (Hopefully) fixed pistol shots for vanilla being too quiet\n- Added some support for Milky Recipes by mayzmae"
+            },
+            {
+                "Version": "2.01",
+                "Changelog": "- added makeshiftrifleshot sound"
+            }
+        ],
         "dllNames": [],
         "dllVersion": null,
         "dllVersions": {},
         "Statistics": {
             "Endorsements": 0,
-            "UniqueDownloads": 3,
-            "TotalDownloads": 3,
+            "UniqueDownloads": 21,
+            "TotalDownloads": 23,
             "TotalViews": null
         },
         "Images": [
@@ -1177,16 +1301,16 @@
         ],
         "nexusTags": [
             "Gameplay"
-        ],
-        "LastQuickCheck": "2026-11-28T11:04:54.177Z"
+        ]
     },
     {
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z",
         "Id": "nexus-1150",
         "Name": "Sandbox Menu",
-        "Version": "0.4",
-        "bepinexVersion": "0.4.0",
+        "Version": "0.5",
+        "bepinexVersion": "0.5.0",
         "bepinexPlugins": {
-            "local.sandboxmenu": "0.4.0"
+            "local.sandboxmenu": "0.5.0"
         },
         "Summary": "Sandbox Menu — удобное графическое меню для Casualties: Unknown, объединяющее возможности игровой консоли.",
         "Description": "[size=4][b]Installation instructions[/b][/size]\n<br />Установка\n<br />[list=1]\n<br />[*]Скачайте архив мода Sandbox Menu.[/*]\n<br />[*]Распакуйте архив.[/*]\n<br />[*]Найдите папку\n<br />[code]SandboxMenu[/code][/*]\n<br />[*]Переместите её в папку\n<br />[code]BepInEx&#92;plugins[/code][/*]\n<br />[/list]F8 - открыть меню",
@@ -1195,31 +1319,31 @@
             "Icon": "https://staticdelivery.nexusmods.com/mods/8391/images/1150/1150-1795851109-1428481257.png",
             "NexusMods": "https://www.nexusmods.com/scavprototype/mods/1150"
         },
-        "DownloadUrl": "nexus://scavprototype/1150/3871",
+        "DownloadUrl": "nexus://scavprototype/1150/3951",
         "NexusGameDomain": "scavprototype",
         "NexusModId": 1150,
         "SourceName": "Nexus",
         "ContainsAdultContent": false,
-        "LastUpdated": "2026-11-28T07:35:39.000Z",
-        "ReleaseDate": "2026-11-28T07:35:22.000Z",
-        "SHA256": "6b5b758bb668b27cc55b7eeff9b66d9d681a468ea334448e721633a51fe4538c",
+        "LastUpdated": "2026-11-29T18:45:16.000Z",
+        "ReleaseDate": "2026-11-29T18:45:16.000Z",
+        "SHA256": "3e6ff8902e109fe6d8e9dfb0e5a9bcc857ad1a8eda123464b8532d17c3a69fb1",
         "dllSHA256s": {
-            "SandboxMenu.dll": "41d5c7503cd322f88e74508f94fd1999598e52357e7cf9d0861922570fab1d91"
+            "SandboxMenu.dll": "834dccd19867a6e4c5a6a968b09f2586fd5ce6679190caf2d9b8730024e7f146"
         },
-        "downloadsSinceLatestVersion": 10,
+        "downloadsSinceLatestVersion": 5,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [
             "SandboxMenu.dll"
         ],
-        "dllVersion": "0.4.0",
+        "dllVersion": "0.5.0",
         "dllVersions": {
-            "SandboxMenu.dll": "0.4.0"
+            "SandboxMenu.dll": "0.5.0"
         },
         "Statistics": {
             "Endorsements": 0,
-            "UniqueDownloads": 10,
-            "TotalDownloads": 10,
+            "UniqueDownloads": 65,
+            "TotalDownloads": 74,
             "TotalViews": null
         },
         "Images": [
@@ -1229,8 +1353,7 @@
             "AI-Generated Content",
             "User Interface",
             "Utilities for Players"
-        ],
-        "LastQuickCheck": "2026-11-28T11:04:54.177Z"
+        ]
     },
     {
         "Id": "nexus-1149",
@@ -1260,7 +1383,7 @@
             "System.Data.SQLite.dll": "77dac4e1aa63161d6aff363030a801945d6b8d5b823a6b460b2c2be9ec38d3b7",
             "SQLite.Interop.dll": "1111916dc329a13bd627b2cd90c9b2263de9923fd0bb6059c69c52332f360c37"
         },
-        "downloadsSinceLatestVersion": 1,
+        "downloadsSinceLatestVersion": 7,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [
@@ -1285,7 +1408,7 @@
             "AI Assisted",
             "Chinese"
         ],
-        "LastQuickCheck": "2026-11-28T11:04:54.177Z"
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z"
     },
     {
         "Id": "nexus-1148",
@@ -1313,7 +1436,7 @@
         "dllSHA256s": {
             "KeyBoardMinigame.dll": "ce0e350f1af54f6cb79a60ddf5a4ca812f33fb8ed7aa2b51c889eb5fb810352b"
         },
-        "downloadsSinceLatestVersion": 3,
+        "downloadsSinceLatestVersion": 17,
         "Dependencies": [
             "nexus-115"
         ],
@@ -1341,7 +1464,7 @@
             "Quality of Life",
             "Utilities for Players"
         ],
-        "LastQuickCheck": "2026-11-28T11:04:54.177Z"
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z"
     },
     {
         "Id": "nexus-1147",
@@ -1369,7 +1492,7 @@
         "dllSHA256s": {
             "MedPanel.dll": "41ee752bb95fdeb748a70c4dac63cb665fc46545ac73fd522be5f201d87f0fe0"
         },
-        "downloadsSinceLatestVersion": 16,
+        "downloadsSinceLatestVersion": 119,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [
@@ -1392,7 +1515,7 @@
             "AI-Generated Content",
             "Quality of Life"
         ],
-        "LastQuickCheck": "2026-11-28T11:04:54.177Z"
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z"
     },
     {
         "Id": "nexus-1145",
@@ -1420,7 +1543,7 @@
         "dllSHA256s": {
             "HumanSpecies.dll": "ad6e2f79d56d1d4f68b8c3a489e20665331f126537863e242e6794da473d07fd"
         },
-        "downloadsSinceLatestVersion": 1,
+        "downloadsSinceLatestVersion": 61,
         "Dependencies": [
             "nexus-67",
             "nexus-115",
@@ -1457,7 +1580,7 @@
             "Visual Effects/Particles",
             "Voice Acting"
         ],
-        "LastQuickCheck": "2026-11-28T11:04:54.177Z"
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z"
     },
     {
         "Id": "nexus-1144",
@@ -1694,7 +1817,7 @@
         "dllSHA256s": {
             "TailBones.dll": "683f45ca7f1247edc23f55ab184bb8bf842e1ad1aa3597bbd54023443d8860cc"
         },
-        "downloadsSinceLatestVersion": 37,
+        "downloadsSinceLatestVersion": 85,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [
@@ -1718,7 +1841,7 @@
             "Animation - New",
             "User Interface"
         ],
-        "LastQuickCheck": "2026-11-28T11:04:54.177Z"
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z"
     },
     {
         "Id": "nexus-1125",
@@ -1746,7 +1869,7 @@
         "dllSHA256s": {
             "MBF.dll": "67daedabf2b317c3dc1a62c214d1757c4f13d48368e8996daf60ff6cb17fc750"
         },
-        "downloadsSinceLatestVersion": 5,
+        "downloadsSinceLatestVersion": 7,
         "Dependencies": [
             "nexus-115"
         ],
@@ -1771,7 +1894,7 @@
             "Bug Fixes",
             "Quality of Life"
         ],
-        "LastQuickCheck": "2026-11-29T17:17:54.060Z"
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z"
     },
     {
         "Id": "nexus-1124",
@@ -2058,7 +2181,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-11-28T11:04:54.177Z",
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z",
         "Id": "nexus-1118",
         "Name": "YETI (layer 6 boss)",
         "Version": "1.0.1",
@@ -2084,7 +2207,7 @@
         "dllSHA256s": {
             "INDEFEATABLESNOWYETI.dll": "61a8f58582eb86b1bd10dc85ac40d799dd13ead089c8c6c5edeec57c12117be0"
         },
-        "downloadsSinceLatestVersion": 7,
+        "downloadsSinceLatestVersion": 49,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -2161,65 +2284,72 @@
             "AI-Generated Content",
             "Quality of Life"
         ],
-        "LastQuickCheck": "2026-11-28T19:16:11.963Z"
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z"
     },
     {
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z",
         "Id": "nexus-1115",
         "Name": "Gun Holsters",
-        "Version": "1.0.0",
-        "bepinexVersion": "1.0.0",
+        "Version": "1.1.0",
+        "bepinexVersion": "1.1.0",
         "bepinexPlugins": {
-            "org.gunholsters": "1.0.0"
+            "org.gunholsters": "1.1.0"
         },
-        "Summary": "Adds three craftable pistol holsters with dedicated storage for a pistol and two spare magazines. Quickly draw and holster your weapon while moving, reduce carried weight, and listen to the cool sfx",
-        "Description": "[size=6][font=Trebuchet MS][b]Gun Holsters[/b][/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]Ever found yourself desperately trying to get your pistol out of your inventory while something very unpleasant was chasing you? Or wondered why you're carrying a perfectly good belt but somehow can't attach a little pistol holster to it???[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]There are already quite a few useful pieces of wearable equipment in Casualties: Unknown, but I always felt like something was missing when it came to carrying firearms. Having to dig through your inventory every time you want to get your pistol out isn't exactly convenient, especially when you have slightly more important things to worry about... like surviving.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]Gun Holsters[/b] adds functional thigh-mounted pistol holsters that let you carry your pistol and spare magazines, quickly draw your weapon without stopping, and put it away when you no longer need it. I've tried to make carrying a pistol a little more convenient... and stylish? :3[/font][/size]\n<br />\n<br />[size=5][font=Trebuchet MS][b]What's included?[/b][/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]Actual, functional pistol holsters![/b][/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]The mod introduces three new wearable items:\n<br />• [b]Pistol Holster (Black)[/b]\n<br />• [b]Pistol Holster (Tan)[/b]\n<br />• [b]Pistol Holster (Olive)[/b]\n<br />\n<br />All three variants work exactly the same way, so feel free to choose whichever one looks nicest with your equipment.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]Each holster has enough room for [b]one pistol and two spare pistol magazines[/b]. They're actual containers using the game's existing inventory system, rather than magical extra weapon slots. You can manually put items inside them, take them out, or leave a filled holster somewhere for later.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]Quickly draw your pistol without opening your inventory![/b][/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]With a holster equipped, you can press [b]H[/b] to quickly draw your stored pistol. Press the same key again while holding your pistol to put it back into the holster.\n<br />\n<br />And yes, you can do both while walking or running! There's no need to stop moving just to get your weapon out.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]Drawing your pistol requires an empty, functional hand on the same side as your holster. If you're already holding something else, the mod won't automatically throw that item on the ground just to make room for your pistol. I'd rather not have you accidentally lose something important because you pressed the wrong button...[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]The quick action also comes with its own drawing and holstering sounds, with individually adjustable volume levels.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]A little less encumbrance[/b][/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]Carrying your pistol and spare magazines in a properly fitted holster should be a little more comfortable than carrying them around loose, right?\n<br />\n<br />Items stored inside the holster receive a [b]60% encumbrance reduction[/b]. This doesn't change the actual weight of the weapon or its magazines, though. Once you take them out, their normal weight applies again.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]Here's a little example of how much encumbrance a fully loaded holster adds:\n<br />• Empty holster - 0.5u\n<br />• Pistol - 0.8u\n<br />• Two spare magazines - 0.6u\n<br />• Total without encumbrance reduction - 1.9u\n<br />• [b]Total with encumbrance reduction - 1.06u[/b]\n<br />\n<br />The holster itself still weighs the same, and its storage capacity isn't increased by the encumbrance reduction. No magically weightless weapons here![/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]Your pistol actually appears inside the holster![/b][/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]I didn't particularly like the idea of having a holster that always looks empty, even when there's a perfectly good pistol inside it. So the mod uses the original game's pistol sprites to visually display the weapon whenever it's stored inside the holster.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]The visualization takes the actual contents of the holster into account:\n<br />• Put a pistol inside, and it'll appear in the holster.\n<br />• Draw or remove the pistol, and the holster becomes visibly empty.\n<br />• Turn your character around, and the visualization adjusts accordingly.\n<br />• Drop a filled holster on the ground, and the pistol remains visible inside it.\n<br />• The displayed pistol sprite reflects its magazine and slide state.\n<br />\n<br />It's a relatively small visual detail, but I think it makes the equipment feel a whole lot more cool.[/font][/size]\n<br />[size=4][font=Trebuchet MS]You can also adjust the size and positioning of the displayed pistol through the config if you'd prefer it to sit a little differently inside the holster.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]You'll need a belt![/b][/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]The holster occupies the [b]thigh[/b] equipment slot and requires an equipped belt. After all, it needs something to attach to...\n<br />\n<br />If you remove your belt or it gets destroyed, your holster will fall to the ground along with whatever was stored inside it. Your pistol and magazines remain in the holster, so you can pick everything back up later.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]Finding and crafting holsters[/b][/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]Holsters can occasionally be found inside container crates while exploring the layers. I've tried to keep their spawn frequency relatively modest, so hopefully you won't end up finding more holsters than actual pistols...\n<br />\n<br />Can't find one? You can make your own! All three variants have their own recipes under [b]Crafting → Utilities[/b].[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]Crafting recipe:[/b]\n<br />• 3x Canvas\n<br />• 2x Rope\n<br />• 1x Chunk of Plastic\n<br />• 1x Scrap Metal\n<br />\n<br />[b]Crafting INT:[/b] 10[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]All three variants have the same material requirements![/font][/size]\n<br />\n<br />[size=5][font=Trebuchet MS][b]How do I even use this?[/b][/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]Equipping your holster[/b]\n<br />1. Find or craft any of the three pistol holsters.\n<br />2. Make sure you're wearing a belt.\n<br />3. Equip the holster in your inventory.\n<br />4. Put your pistol and up to two spare pistol magazines inside it.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]Drawing your pistol[/b]\n<br />1. Make sure that your main hand is empty.\n<br />2. Press [b]H[/b].\n<br />3. Done! Your pistol is now in your hand.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]Putting your pistol away[/b]\n<br />1. Hold your pistol in the appropriate hand.\n<br />2. Make sure there's room for it inside the holster.\n<br />3. Press [b]H[/b] again.\n<br />4. Your pistol is back inside the holster![/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]You can still use the normal inventory interactions if you'd rather move your pistol manually. The quick action is entirely optional.[/font][/size]\n<br />\n<br />[size=5][font=Trebuchet MS][b]Configuration[/b][/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]There are a few settings you can change through the BepInEx configuration file, located at [b]BepInEx/config/GunHolsters.cfg[/b]. This file is generated automatically after launching the game with the mod installed.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]Controls[/b][/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]QuickHolster[/b] - Changes the key used to quickly draw or holster your pistol. You can also use a combination of keys, such as H + LeftControl. Set to H by default.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]EnableQuickAction[/b] - Enables or disables the quick draw and holster keybind. If disabled, you can still use the holsters normally through the inventory. Enabled by default.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]Audio[/b][/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]DrawVolume[/b] - Controls the volume of the sound played when drawing your pistol.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]HolsterVolume[/b] - Controls the volume of the sound played when putting your pistol back into the holster.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]Both volume settings range from 0 to 1:\n<br />• 0 - Completely silent.\n<br />• 0.5 - Half volume.\n<br />• 1 - Full volume (default).\n<br />\n<br />Changing the volume doesn't affect how quickly you can draw or holster your weapon.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]UseGameSoundMixer[/b] - Controls whether the custom sounds use the game's sound mixer. I'd recommend leaving this enabled unless you specifically want the sounds to bypass it. Enabled by default.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]Visuals[/b][/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]HolsterSize[/b] - Changes the overall size of the holster. A value of 1 is the original size. Smaller values make it smaller, and larger values make it bigger. This also affects its collision size when dropped on the ground.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]StoredPistolSize[/b] - Changes the size of the pistol displayed inside the holster without affecting the actual weapon, its weight, or its size when held in your hand.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]StoredPistolOffsetX[/b] - Adjusts the horizontal position of the displayed pistol inside the holster.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]StoredPistolOffsetY[/b] - Adjusts how deep the pistol sits inside the holster. Smaller values move it further down, while larger values make more of the weapon visible.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]ShowStoredPistol[/b] - Enables or disables the additional pistol visualization on worn and dropped holsters. Disabling this doesn't remove the actual pistol from the container. Enabled by default.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]Feel free to experiment with the visual settings until everything looks the way you want it to! I'd recommend restarting the game after changing them. When playing multiplayer, use the same HolsterSize setting as the host.[/font][/size]\n<br />\n<br />[size=5][font=Trebuchet MS][b]Installation[/b][/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]You'll need [b]BepInEx 5[/b] and [b]CUCoreLib 1.1[/b] to use the mod.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]Step 1 - Install BepInEx[/b][/font][/size]\n<br />[size=4][font=Trebuchet MS]Already have BepInEx 5 installed? You can skip ahead!\n<br />1. Download [url=https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.4/BepInEx_win_x64_5.4.23.4.zip][b]BepInEx 5.4.23.4 (Windows x64)[/b][/url] from GitHub.\n<br />2. Locate your Casualties: Unknown installation directory. On Steam, right-click the game and select Manage → Browse local files.\n<br />3. Extract the downloaded archive directly into the folder containing CasualtiesUnknown.exe.\n<br />4. Start the game once and close it to let BepInEx initialize.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]You should now have a [b]BepInEx/plugins[/b] folder in your game directory.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]Using Linux with Proton?[/b] You may need the following Steam launch option:\n<br />WINEDLLOVERRIDES=\"winhttp=n,b\" %command%[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]Step 2 - Install CUCoreLib[/b][/font][/size]\n<br />[size=4][font=Trebuchet MS]The mod uses [b]CUCoreLib 1.1[/b] to register its custom holsters, crafting recipes, and various item properties. Install CUCoreLib following its own installation instructions. If you already have it, there's no need to install it again![/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]Step 3 - Install Gun Holsters[/b][/font][/size]\n<br />[size=4][font=Trebuchet MS]1. Download the latest version from the Files tab.\n<br />2. Extract the mod into your BepInEx/plugins folder.\n<br />3. Make sure GunHolsters.dll is present inside the plugins directory or its own subfolder.\n<br />4. Launch the game![/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]Updating[/b]\n<br />Remove the previous version's DLL and replace it with the newer one. Make sure you don't have multiple versions of the mod installed at once. Your existing configuration settings should be preserved.[/font][/size]\n<br />[size=4][font=Trebuchet MS](Backing up your save is still heavily recommended.)[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]Uninstalling[/b]\n<br />Remove GunHolsters.dll or its dedicated folder from BepInEx/plugins.\n<br />Since this mod introduces custom items, removing it during an existing playthrough may cause save-loading issues if the save still contains any of its holsters. Make sure to empty and remove any holsters from your inventory and equipment before uninstalling.\n<br />\n<br />[b]I strongly recommend backing up your save before installing, updating, or removing the mod.[/b][/font][/size]\n<br />\n<br />[size=5][font=Trebuchet MS][b]Compatibility &amp; things to know[/b][/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]Casualties: Together[/b][/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]Multiplayer is supported![/b] The mod is compatible with Casualties: Together (v5.5.5). So yes, you can finally run around the layers with your friends and your matching little pistol holsters! :3[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]Multiplayer compatibility received quite a bit of attention during development, so it should be running properly, hopefully...[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]All players, including the host, must have the same version of Gun Holsters installed.[/b] Everyone will also need CUCoreLib.[/font][/size][size=4][font=Trebuchet MS]\n<br />\n<br />While multiplayer compatibility has been extensively playtested, occasional bugs or synchronization issues may still occur. If you encounter anything unusual, please report it in the [b]Bugs[/b] section! If possible, include steps to reproduce the issue and BepInEx logs from both the host and the affected client.\n<br />\n<br />Compatibility with future versions of Casualties: Together isn't guaranteed, though.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]Other mods[/b][/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]Gun Holsters uses the game's existing inventory, equipment, crafting, weight, and save systems wherever possible. I've tried to keep unnecessary changes to the original game to a minimum.\n<br />\n<br />However, other mods that heavily modify inventory interactions, wearable equipment could potentially cause conflicts. If something looks or behaves a little weird, feel free to report it![/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]A few of my other mods![/b][/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]Oh, and if you enjoy little immersive additions like this, you might also like some of my other mods!\n<br />\n<br />[url=https://www.nexusmods.com/scavprototype/mods/1080][b]Bottles... Now with caps![/b][/url] - Adds actual removable bottle caps to supported liquid containers, allowing you to protect your precious drinking water from unwanted environmental liquids.\n<br />\n<br />[url=https://www.nexusmods.com/scavprototype/mods/1074][b]Item Descriptions: Expanded[/b][/url] - Adds unique character-specific item descriptions for Expie, Milky, and Dune, along with useful gameplay information, little usage guides, and additional details about various items.\n<br />\n<br />Feel free to check them out if you're interested! &lt;3\n<br />\n<br />[b]Both are entirely optional[/b], and you don't need either of them to use Gun Holsters.[/font][/size]\n<br />\n<br />[size=5][font=Trebuchet MS][b]Found a bug or have a suggestion?[/b][/font][/size]\n<br />[size=4][font=Trebuchet MS]\n<br />Feel free to leave a comment or report it in the [b]Bugs[/b] section! When reporting a bug, please include a brief description of the issue, your game and mod versions, and steps to reproduce it. If possible, attach your [b]BepInEx/LogOutput.log[/b] and mention any other installed mods.\n<br />\n<br />This will help me identify and fix the issue more efficiently.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]Suggestions, feedback, and ideas for future improvements are always welcome! I hope you enjoy your holsters as much as I enjoyed making them. &lt;3[/font][/size]",
+        "Summary": "Adds six craftable pistol holsters and a gun sling for rifles and shotguns. Carry your weapons with reduced encumbrance, quickly draw and stow them while moving, and enjoy custom animations, satisfying sfx, as well as larping...",
+        "Description": "[size=6][font=Trebuchet MS][b]Gun Holsters[/b][/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]Ever found yourself desperately trying to get your pistol out of your inventory while something very unpleasant was chasing you? Or wished you could carry your rifle on your back instead of constantly holding it?\n<br />\n<br />[b]Gun Holsters[/b] adds functional pistol holsters and a gun sling, allowing you to carry your firearms more comfortably, quickly draw and stow them while moving, and actually see the weapons you're carrying.\n<br />\n<br />A little more convenient, immersive... and stylish? :3[/font][/size]\n<br />\n<br />[size=5][font=Trebuchet MS][b]What's included?[/b][/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]Belt-mounted Pistol Holsters[/b]\n<br />\n<br />Available in Black, Tan, and Olive. They're lightweight, relatively cheap to craft, and attach directly to your belt.\n<br />If your belt is removed or destroyed, the holster will fall to the ground with its contents safely inside.&#92;[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]• Base value: 14\n<br />• Empty weight: 0.35u\n<br />• Encumbrance reduction: 40%\n<br />• Requires an equipped belt.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]Strapped Pistol Holsters[/b]\n<br />\n<br />Don't have a belt? I've got you covered!\n<br />Also available in Black, Tan, and Olive, these holsters attach directly to your thigh using their own black straps that fit your character's skin.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]• Base value: 18\n<br />• Empty weight: 0.5u\n<br />• Encumbrance reduction: 30%\n<br />• No belt required.[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]Gun sling[/b]\n<br />\n<br />Allows you to carry one Rifle or Shotgun on your back while keeping your hands free. It can be worn alongside your backpack and pistol holster.\n<br />And yes, your weapon actually appears on your back![/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]• Base value: 11\n<br />• Empty weight: 0.25u\n<br />• Storage capacity: 2u\n<br />• Encumbrance reduction: 15%\n<br />• No belt required.[/font][/size]\n<br />\n<br />[size=5][font=Trebuchet MS][b]Quick actions, animations &amp; sounds[/b][/font][/size]\n<br />[size=4][font=Trebuchet MS]\n<br />• [b]H[/b] - Draw or holster your pistol.\n<br />• [b]J[/b] - Draw or stow your rifle or shotgun.\n<br />\n<br />Both keybinds are fully configurable ofcccc.\n<br />\n<br />Drawing requires an empty, functional hand. For pistol holsters, select the hand on the same side as the holster. The mod won't automatically drop whatever you're already holding.\n<br />\n<br />You can draw and stow weapons while walking or running, with custom animations and sound effects.\n<br />\n<br />Wait until the drawing animation finishes before firing. If you held the attack button during the animation, press it again once your weapon is ready.\n<br />\n<br />Normal inventory interactions are still available if you'd prefer to move your weapons manually.[/font][/size]\n<br />\n<br />[size=5][font=Trebuchet MS][b]Your weapons actually appear on your character![/b][/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]This mod uses the original game's weapon sprites to display your stored firearms.\n<br />\n<br />• Pistols are visible inside worn and dropped holsters.\n<br />• Their appearance reflects the magazine and slide state.\n<br />• Rifles and shotguns are displayed on your character's back.\n<br />• Weapon visuals adjust to your character's orientation and movement.\n<br />\n<br />It's a little detail, but I think it makes carrying firearms a whole lot cooler. :3[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][size=5][b]Finding &amp; crafting equipment[/b][/size][/font][/size]\n<br />[size=4][font=Trebuchet MS]\n<br />All six pistol holsters and the gun sling can occasionally be found in container crates or purchased from the first trader.\n<br />Their crafting recipes are available under [b]Crafting → Utilities[/b].[/font][/size]\n<br />[size=4][font=Trebuchet MS]\n<br />[b]Belt-mounted Pistol Holster (All 3 colors)[/b]\n<br />• 2x Canvas\n<br />• 1x Rope\n<br />• 1x Chunk of Plastic\n<br />[b]Tools:[/b] None\n<br />[b]Crafting INT:[/b] 8[/font][/size]\n<br />[size=4][font=Trebuchet MS]\n<br />[b]Strapped Pistol Holster (All 3 colors)[/b]\n<br />• 3x Canvas\n<br />• 2x Rope\n<br />• 1x Chunk of Plastic\n<br />• 1x Scrap Metal\n<br />[b]Tools:[/b] Cutting 1 (consumes tool durability)\n<br />[b]Crafting INT:[/b] 10[/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]Gun sling[/b][/font][/size]\n<br />[size=4][font=Trebuchet MS]• 2x Canvas\n<br />• 1x Rope\n<br />• 1x String\n<br />• 1x Scrap Metal[b]\n<br />Tools: [/b]Cutting 1 (consumes tool durability)[b]\n<br />Crafting INT: [/b]8[/font][/size]\n<br />\n<br />[size=5][font=Trebuchet MS][b]Configuration[/b][/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]Settings are available in [b]BepInEx/config/GunHolsters.cfg[/b], generated automatically after launching the game.\n<br />\n<br />[b]Controls &amp; animations[/b]\n<br />• QuickHolster - Pistol quick action (H by default).\n<br />• QuickSling - Gun sling quick action (J by default).\n<br />• EnableQuickAction - Enables or disables quick actions.\n<br />• EnableHolsterAnimations - Enables or disables animations.\n<br />\n<br />[b]Audio[/b]\n<br />• DrawVolume - Drawing sound volume (0-1).\n<br />• HolsterVolume - Holstering sound volume (0-1).\n<br />• UseGameSoundMixer - Uses the game's sound mixer.\n<br />\n<br />[b]Visuals[/b]\n<br />• HolsterSize - Adjusts holster size.\n<br />• StoredPistolOffsetX - Adjusts horizontal pistol positioning.\n<br />• StoredPistolOffsetY - Adjusts vertical pistol positioning.\n<br />• ShowStoredPistol - Toggles stored pistol visualization.\n<br />\n<br />StoredPistolSize is now a legacy setting, as pistols retain their original dimensions.\n<br />\n<br />I'd recommend restarting the game after changing these settings. Multiplayer users should use the same HolsterSize as the host.[/font][/size]\n<br />\n<br />[size=5][font=Trebuchet MS][b]Installation[/b][/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]Requirements:[/b]\n<br />• [url=https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.4/BepInEx_win_x64_5.4.23.4.zip]BepInEx 5[/url]\n<br />• CUCoreLib 1.1\n<br />\n<br />1. Extract BepInEx into your game directory and launch the game once.\n<br />2. Install CUCoreLib following its installation instructions.\n<br />3. Download Gun Holsters and extract it into BepInEx/plugins.\n<br />4. Launch the game!\n<br />\n<br />[b]Linux / Proton launch option:[/b]\n<br />WINEDLLOVERRIDES=\"winhttp=n,b\" %command%\n<br />\n<br />[b]Updating:[/b] Replace the old GunHolsters.dll with the new one. Don't keep multiple versions installed.\n<br />\n<br />[b]Uninstalling:[/b] Removing the mod during an existing playthrough may cause save-loading issues due to custom items and recipes.\n<br />\n<br />[b]Always back up your saves before installing, updating, or removing the mod.[/b][/font][/size]\n<br />\n<br />[size=5][font=Trebuchet MS][b]Multiplayer &amp; compatibility[/b][/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][b]Casualties: Together (v5.5.5) is supported![/b] [/font][/size][size=2][font=Trebuchet MS]Hopefully...[/font][/size][size=4][font=Trebuchet MS]\n<br />So yes, you can run around the layers with your friends and your matching little holsters! :3\n<br />All players, including the host, must have matching versions of Gun Holsters and CUCoreLib installed.\n<br />Mods that heavily modify inventory interactions, wearable equipment, animations, or weapon handling may cause conflicts. Compatibility with future versions of Together isn't guaranteed.[/font][/size]\n<br />\n<br />[size=5][font=Trebuchet MS][b]A few of my other mods![/b][/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS][url=https://www.nexusmods.com/scavprototype/mods/1080][b]Bottles... Now with caps![/b][/url] - Adds removable bottle caps to protect your precious drinking water from unwanted environmental liquids.\n<br />\n<br />[url=https://www.nexusmods.com/scavprototype/mods/1074][b]Item Descriptions: Expanded[/b][/url] - Adds character-specific item descriptions, useful gameplay information, and little usage guides.\n<br />\n<br />Both are entirely optional. Feel free to check them out! [/font][/size]\n<br />\n<br />[size=5][font=Trebuchet MS][b]Found a bug or have a suggestion?[/b][/font][/size]\n<br />\n<br />[size=4][font=Trebuchet MS]Feel free to leave a comment or report it in the Bugs section![/font][/size]\n<br />[size=4][font=Trebuchet MS]\n<br />Please include your game and mod versions, steps to reproduce the issue, and BepInEx/LogOutput.log. For multiplayer bugs, logs from both the host and affected client are particularly helpful.\n<br />\n<br />Suggestions and feedback are always welcome.[/font][/size]",
         "Author": "sillyhistoria",
         "Links": {
-            "Icon": "https://staticdelivery.nexusmods.com/mods/8391/images/1115/1115-1795663232-315649818.png",
+            "Icon": "https://staticdelivery.nexusmods.com/mods/8391/images/1115/1115-1795861479-316179155.png",
             "NexusMods": "https://www.nexusmods.com/scavprototype/mods/1115"
         },
-        "DownloadUrl": "nexus://scavprototype/1115/3767",
+        "DownloadUrl": "nexus://scavprototype/1115/3877",
         "NexusGameDomain": "scavprototype",
         "NexusModId": 1115,
         "SourceName": "Nexus",
         "ContainsAdultContent": false,
-        "LastUpdated": "2026-11-26T03:45:03.000Z",
-        "ReleaseDate": "2026-11-26T03:37:20.000Z",
-        "SHA256": "bb67ddaf5d5f63e16e795ef0971e3323729d76d157640224559529d4c52c41f7",
+        "LastUpdated": "2026-11-28T11:23:07.000Z",
+        "ReleaseDate": "2026-11-28T11:23:07.000Z",
+        "SHA256": "50691bddc2175c7f8a95ef1f270fb463bce39bb1f79750f7aa5c57abeea692cb",
         "dllSHA256s": {
-            "GunHolsters.dll": "dca91101b5c751eec640995d37121f1aab843a6adacf3989308e316d7181aaac"
+            "GunHolsters.dll": "57a3628a52355601679f436f8f5c0a3c7ecb3c4149b615d46a40b270b8a88ed5"
         },
-        "downloadsSinceLatestVersion": 52,
+        "downloadsSinceLatestVersion": 128,
         "Dependencies": [
             "nexus-115",
             "nexus-341"
         ],
-        "Changelogs": [],
+        "Changelogs": [
+            {
+                "Version": "1.1.0",
+                "Changelog": "- Added craftable strapped pistol holsters in black, tan, and olive that can be worn without a belt.\n- Added craftable gun sling, allowing you to carry a shotgun or rifle alongside your pistol holster.\n- Added pistol draw and stow animations.\n- Rebalanced pistol holsters, including their crafting recipes, value, weight, and weight reduction.\n- Improved the visual appearance of holstered pistols.\n- Improved item recovery when loading older single-player saves."
+            }
+        ],
         "dllNames": [
             "GunHolsters.dll"
         ],
-        "dllVersion": "1.0.0",
+        "dllVersion": "1.1.0",
         "dllVersions": {
-            "GunHolsters.dll": "1.0.0"
+            "GunHolsters.dll": "1.1.0"
         },
         "Statistics": {
-            "Endorsements": 0,
-            "UniqueDownloads": 7,
-            "TotalDownloads": 7,
+            "Endorsements": 2,
+            "UniqueDownloads": 255,
+            "TotalDownloads": 283,
             "TotalViews": null
         },
         "Images": [
+            "https://staticdelivery.nexusmods.com/mods/8391/images/1115/1115-1795861479-316179155.png",
             "https://staticdelivery.nexusmods.com/mods/8391/images/1115/1115-1795663232-315649818.png"
         ],
         "nexusTags": [
+            "AI Assisted",
             "Gameplay",
             "Quality of Life",
             "Utilities for Players"
-        ],
-        "LastQuickCheck": "2026-11-28T11:04:54.177Z"
+        ]
     },
     {
-        "LastQuickCheck": "2026-11-28T11:04:54.177Z",
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z",
         "Id": "nexus-1114",
         "Name": "Terraria Unkown",
         "Version": "1.2",
@@ -2245,7 +2375,7 @@
         "dllSHA256s": {
             "TerrariaUnknown.dll": "c22429be613f71f4823cc91d512202c3fc96ace5c5fe996be70758bb4a6af3c6"
         },
-        "downloadsSinceLatestVersion": 3,
+        "downloadsSinceLatestVersion": 5,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -2286,7 +2416,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-11-28T11:04:54.177Z",
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z",
         "Id": "nexus-1112",
         "Name": "Ilmenite Extraction",
         "Version": "1",
@@ -2312,7 +2442,7 @@
         "dllSHA256s": {
             "IlmeniteExtraction.dll": "18dfa72e4b48712c7071cfe1851243d3c173ee82affd3bab18c4f154fd383496"
         },
-        "downloadsSinceLatestVersion": 6,
+        "downloadsSinceLatestVersion": 17,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -2668,7 +2798,7 @@
         "LastQuickCheck": "2026-11-28T23:54:57.889Z"
     },
     {
-        "LastQuickCheck": "2026-11-28T19:16:11.963Z",
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z",
         "Id": "nexus-1105",
         "Name": "Bulk Ammo Loading (AmmoPress)",
         "Version": "1",
@@ -2694,7 +2824,7 @@
         "dllSHA256s": {
             "AmmoPress.dll": "b5527f0e43eb7372f20f53b3bd761bd8ad4c0ecc0166a34d86f64af1dc123325"
         },
-        "downloadsSinceLatestVersion": 7,
+        "downloadsSinceLatestVersion": 16,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -2730,7 +2860,7 @@
         "LastNotifiedChangelogVersion": "2"
     },
     {
-        "LastQuickCheck": "2026-11-28T19:16:11.963Z",
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z",
         "LastNotifiedChangelogVersion": "4",
         "Id": "nexus-1104",
         "Name": "Drug Expansion (DietDrug)",
@@ -2757,7 +2887,7 @@
         "dllSHA256s": {
             "DietDrug.dll": "93fa028852dfbb2f6dda0ef0578f86d5af0ec453a6cbe6e7d64ab81dbd6810e6"
         },
-        "downloadsSinceLatestVersion": 3,
+        "downloadsSinceLatestVersion": 6,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -2986,7 +3116,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-11-28T19:16:11.963Z",
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z",
         "Id": "nexus-1098",
         "Name": "Not Enough Items",
         "Version": "0.1.37",
@@ -3095,7 +3225,7 @@
         "LastQuickCheck": "2026-11-28T23:54:57.889Z"
     },
     {
-        "LastQuickCheck": "2026-11-28T19:16:11.963Z",
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z",
         "Id": "nexus-1091",
         "Name": "DS Tool Extension",
         "Version": "1.3.14",
@@ -3121,7 +3251,7 @@
         "dllSHA256s": {
             "DS Tool Extension.dll": "402814021d43285f4855a4697ecaeb26ecb8ded84469cc9e386685f470b529ca"
         },
-        "downloadsSinceLatestVersion": 1,
+        "downloadsSinceLatestVersion": 9,
         "Dependencies": [
             "nexus-341"
         ],
@@ -3246,7 +3376,7 @@
         "dllSHA256s": {
             "Unchipper.dll": "aeb8fd6e8c6d6636b72addfab4141962051908833dfb8656e20d25317bb37953"
         },
-        "downloadsSinceLatestVersion": 26,
+        "downloadsSinceLatestVersion": 101,
         "Dependencies": [
             "nexus-341"
         ],
@@ -3275,7 +3405,7 @@
         "nexusTags": [
             "Gameplay"
         ],
-        "LastQuickCheck": "2026-11-28T11:04:54.177Z"
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z"
     },
     {
         "LastQuickCheck": "2026-11-29T17:17:54.060Z",
@@ -3351,34 +3481,34 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-11-28T11:04:54.177Z",
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z",
         "LastNotifiedChangelogVersion": "1",
         "Id": "nexus-1087",
         "Name": "CustomPlayerSpeech - Personality Customizer",
-        "Version": "1.3",
-        "bepinexVersion": "0.6.1",
+        "Version": "1.4",
+        "bepinexVersion": "1.4.0",
         "bepinexPlugins": {
-            "local.casualtiesunknown.customplayerspeech": "0.6.1",
-            "local.casualtiesunknown.customplayerspeech.audio": "0.6.0"
+            "local.casualtiesunknown.customplayerspeech": "1.4.0",
+            "local.casualtiesunknown.customplayerspeech.audio": "1.4.0"
         },
         "Summary": "A mod that lets you change your character's dialogue lines, speech sounds, and add your own bark/pain sounds (Casualties Together compatibility tested and working)",
         "Description": "[size=4][i][b]WARNING!!![/b][/i][/size]\n<br />[size=2][i][b]Some updates may alter the file structure of the personality folders — please check out the example personality folder after each update![/b][/i][/size]\n<br />\n<br />[size=2][i][b]Current features:[/b][/i][/size]\n<br />[list]\n<br />[*][size=2]Custom dialogue editing[/size][/*]\n<br />[*][size=2]Custom speech font colors[/size][/*]\n<br />[*][size=2]Custom pain/bark sounds[/size][/*]\n<br />[*][size=2]Custom speech blip sounds[/size][/*]\n<br />[*][size=2]Audio sharing between modded clients[/size][/*]\n<br />[*][size=2]In-game menu with personality selection, validation checks and options.[/size][/*]\n<br />[/list][size=2][i][b]Planned features:[/b][/i][/size]\n<br />\n<br />[list]\n<br />[*][size=2]An option to randomize a personality for a run[/size][/*]\n<br />[*][size=2]Sawian-specific personalities[/size][/*]\n<br />[*][size=2]Support for Gunsaw Genetics[/size][/*]\n<br />[*][size=2]Changing hugging dialogue in Casualties Together[/size][/*]\n<br />[*][size=2]Per-player audio muting/volume settings[/size][/*]\n<br />[/list][size=4][b]Description[/b][/size]\n<br />\n<br />Wanna add some personality to your custom character? I gotchu.\n<br />\n<br />What this mod does:\n<br />\n<br />1. [b]Custom situation-specific dialogue[/b] — you can write your own dialogue on how your character reacts to eating, sleeping, getting hurt, etc. It uses the game's default dialogue system and overwrites the lines spoken with your own. This feature is also compatible with Casualties Together and confirmed to be working [b]even if other players don't have the mod installed.[/b]\n<br />\n<br />[b]2. Custom text colors [/b]— you can also change your character's text color. (this is only shared between modded clients)\n<br />\n<br />[b]3.[/b] [b]Custom voice blips, bark and pain sounds [/b]— the mod has three folders for your custom sounds, any file format is accepted (also only shared between modded clients)\n<br />\n<br />You can disable other people's custom sounds in the in-game menu. \n<br />\n<br />[img width=426]https://staticdelivery.nexusmods.com/mods/8391/images/1087/1087-1795653089-1488235410.gif[/img]\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />\n<br />[color=#D4D4D8]1. Copy the BepInEx folder into your Casualties Unknown folder. [/color]\n<br />\n<br />[color=#D4D4D8]2. Open the folder [b][i]Casualties Unknown&#92;BepInEx&#92;plugins&#92;CustomPlayerSpeech[/i][/b][/color]\n<br />\n<br />3. Read [b]HOWTOUSE.TXT [/b]for further instructions.\n<br />\n<br />[size=4][b]Requirements[/b][/size]\n<br />[color=#D4D4D8]BepInEx: [url=https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.5/BepInEx_win_x64_5.4.23.5.zip]https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.5/BepInEx_win_x64_5.4.23.5.zip[/url][/color]\n<br />[color=#D4D4D8]Casualties Together: [url=https://github.com/creaturefeaturelarry/casualties-together]https://github.com/creaturefeaturelarry/casualties-together[/url] [b][i](OPTIONAL - For custom player sprites)[/i][/b][/color]",
-        "Author": "Sash101",
+        "Author": "eidacoda",
         "Links": {
             "Icon": "https://staticdelivery.nexusmods.com/mods/8391/images/1087/1087-1795650193-264109309.png",
             "NexusMods": "https://www.nexusmods.com/scavprototype/mods/1087"
         },
-        "DownloadUrl": "nexus://scavprototype/1087/3873",
+        "DownloadUrl": "nexus://scavprototype/1087/3959",
         "NexusGameDomain": "scavprototype",
         "NexusModId": 1087,
         "SourceName": "Nexus",
         "ContainsAdultContent": false,
-        "LastUpdated": "2026-11-28T10:48:36.000Z",
-        "ReleaseDate": "2026-11-28T10:48:36.000Z",
-        "SHA256": "b84fe1581aec80a68a6cbe9e994334b3133a18a7176847a4bfd8d80d866c7d32",
+        "LastUpdated": "2026-11-29T22:56:00.000Z",
+        "ReleaseDate": "2026-11-29T22:56:00.000Z",
+        "SHA256": "ddd5a1b58f17335cbf4f86b140e9f2b7f22a47cbb778f549b7e44ad150e81928",
         "dllSHA256s": {
-            "CustomPlayerSpeech.dll": "52de66a7086701e87785663b303315811f877264b99e051113b82aa5dfde9fea",
-            "CustomPlayerSpeech.TogetherAudio.dll": "fa1f0be9a22326e9bba435507ff99d75e9d95e28d32b58ee10900387051ed89f",
+            "CustomPlayerSpeech.dll": "4573346f7c5db2cd8dd44bec32f61276afd35b8bceb4a16c4a2745a3818f7222",
+            "CustomPlayerSpeech.TogetherAudio.dll": "8e20dded7c29ca910d268705de9ff3ca3fbfa52ca2e7eab30eb1fcb99bfcdfb8",
             "libsndfile_x64.dll": "22518c16f9d13eda5ae5adf999c4740d7d16cc2d6b178b36dd4ac2f759a38559"
         },
         "downloadsSinceLatestVersion": 0,
@@ -3399,6 +3529,10 @@
             {
                 "Version": "1.3",
                 "Changelog": "- Added custom dialogue colors, shared between modded players. Set textcolor in personality.json. The host and receiving players need the updated mod.\n- Added support for WAV, MP3, FLAC, and AIFF/AIF alongside OGG Vorbis. Other formats are automatically converted to OGG in the background and cached for reuse.\n- Moved typesounds into CustomTypeSounds. You can now add multiple files with any names; each speech blip randomly picks one.\n- Added access to the personality menu mid-run. The default key is F8, rebindable in the menu.\n- Added automatic compatibility updates: missing supported fields in personality.json are filled in without overwriting existing values.\n- Added in-menu validation. Invalid personalities appear in red with an explanation of what failed in personality.json or speech.json, hopefully reducing user-produced errors.\n- Fixed clicks passing through the personality menu and activating main-menu buttons underneath."
+            },
+            {
+                "Version": "1.4",
+                "Changelog": "- Fixed a bug with the personality button being on top of other overlays - it now stays in the main menu\n- Fixed a bug with the personality descriptions being cut off if they have multiple lines\n- Fixed the menu's visuals being different when casualties together is installed\n- Added version numbers to the menu\n- Added the text color preview to the personality menu\n- Added new .json file - moodles.json, which lets you change the name and descriptions of moodles"
             }
         ],
         "dllNames": [
@@ -3406,15 +3540,15 @@
             "CustomPlayerSpeech.TogetherAudio.dll",
             "libsndfile_x64.dll"
         ],
-        "dllVersion": "0.6.1",
+        "dllVersion": "1.4.0",
         "dllVersions": {
-            "CustomPlayerSpeech.dll": "0.6.1",
-            "CustomPlayerSpeech.TogetherAudio.dll": "0.6.0"
+            "CustomPlayerSpeech.dll": "1.4.0",
+            "CustomPlayerSpeech.TogetherAudio.dll": "1.4.0"
         },
         "Statistics": {
-            "Endorsements": 4,
-            "UniqueDownloads": 274,
-            "TotalDownloads": 348,
+            "Endorsements": 5,
+            "UniqueDownloads": 369,
+            "TotalDownloads": 521,
             "TotalViews": null
         },
         "Images": [
@@ -3702,7 +3836,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-11-28T19:16:11.963Z",
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z",
         "Id": "nexus-1081",
         "Name": "Starter Kits",
         "Version": "1.1.1",
@@ -3728,7 +3862,7 @@
         "dllSHA256s": {
             "StarterKits.dll": "a8d9cbcd87e71b62e3f5a2c67697675e49f57d14bb5b4e6752a7fd2baa269c45"
         },
-        "downloadsSinceLatestVersion": 73,
+        "downloadsSinceLatestVersion": 99,
         "Dependencies": [
             "nexus-115"
         ],
@@ -4789,7 +4923,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-11-28T19:16:11.963Z",
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z",
         "LastNotifiedChangelogVersion": "1.7.2",
         "Id": "nexus-1060",
         "Name": "DDExcNet-CUmodM and MPfix",
@@ -4827,7 +4961,7 @@
             "DDEN.UnitListMgr.dll": "2c21df794e84ed3b31495c251e98a352a7222c454d3bda1be2e56e56577080a7",
             "DDExcNet-CUmodM.dll": "cac584cad2f6c04915f7fd95c556c7968ea9d68e16334b64ad077ce22d0f28dd"
         },
-        "downloadsSinceLatestVersion": 10,
+        "downloadsSinceLatestVersion": 14,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -4937,7 +5071,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-11-28T19:16:11.963Z",
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z",
         "Id": "nexus-1058",
         "Name": "CU Mod Manager",
         "Version": "1.2.0",
@@ -4959,7 +5093,7 @@
         "ReleaseDate": "2026-11-26T23:26:56.000Z",
         "SHA256": "922913dc8d01ca34e5ce619e58b50e12678d3d252875b49617281d9576d247d2",
         "dllSHA256s": {},
-        "downloadsSinceLatestVersion": 449,
+        "downloadsSinceLatestVersion": 750,
         "Dependencies": [
             "nexus-115"
         ],
@@ -5059,7 +5193,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-11-28T11:04:54.177Z",
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z",
         "Id": "nexus-1055",
         "Name": "Casualties Unknown Russifier",
         "Version": "1",
@@ -5085,7 +5219,7 @@
         "dllSHA256s": {
             "CURussifier.dll": "088fc7fc082b09c133cbba60bd790383d3cc1b1a5402fb1fd2a7ef804c3ab9ff"
         },
-        "downloadsSinceLatestVersion": 47,
+        "downloadsSinceLatestVersion": 98,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [
@@ -7323,7 +7457,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-11-28T19:16:11.963Z",
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z",
         "Id": "nexus-1005",
         "Name": "HightLight",
         "Version": "1",
@@ -7349,7 +7483,7 @@
         "dllSHA256s": {
             "Highlight.dll": "d0a259ec86b2f1bd3a2288f05d91a3eaa3f413ac0b6559310be2ac09cde5b7cc"
         },
-        "downloadsSinceLatestVersion": 326,
+        "downloadsSinceLatestVersion": 342,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [
@@ -8348,7 +8482,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-11-28T19:16:11.963Z",
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z",
         "LastNotifiedChangelogVersion": "5",
         "Id": "nexus-984",
         "Name": "Rosary mod",
@@ -8375,7 +8509,7 @@
         "dllSHA256s": {
             "RosaryMod.dll": "2f13918ef96bced439f6fe2a3198ce478b2e92053dd41daca36a75111e5a09a0"
         },
-        "downloadsSinceLatestVersion": 11,
+        "downloadsSinceLatestVersion": 19,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -9138,7 +9272,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-11-28T19:16:11.963Z",
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z",
         "LastNotifiedChangelogVersion": "1.1.4",
         "Id": "nexus-970",
         "Name": "Meta-knowledge sawians (Beta)",
@@ -9161,7 +9295,7 @@
         "ReleaseDate": "2026-11-22T03:33:29.000Z",
         "SHA256": "202dccde034841f196bbdeb03f4e5cfb7bbeed19c7b980b7d524ef2722b52595",
         "dllSHA256s": {},
-        "downloadsSinceLatestVersion": 31,
+        "downloadsSinceLatestVersion": 32,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -9216,7 +9350,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-11-28T11:04:54.177Z",
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z",
         "Id": "nexus-969",
         "Name": "Made in Abyss___Casualties Unknown",
         "Version": "1.0.0",
@@ -9238,7 +9372,7 @@
         "ReleaseDate": "2026-11-28T11:01:27.000Z",
         "SHA256": "da07247282631569c88b8b7963437a86259371c99a6550e0e2d32ae9f5fe7cae",
         "dllSHA256s": {},
-        "downloadsSinceLatestVersion": 0,
+        "downloadsSinceLatestVersion": 3,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -10209,7 +10343,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-11-28T19:16:11.963Z",
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z",
         "Id": "nexus-934",
         "Name": "(Character mod) Olivide(cultist)V2.9 -Adapted to the multiplayer mod v5.5.5-",
         "Version": "2.9",
@@ -10237,7 +10371,7 @@
             "CU.CustomCharacter.dll": "60b4afd5c5c2608f757ff456bd8c191f4adc4f96804983c241dc7b44b97b8e8c",
             "OlivideNet.dll": "c4816890d72a24a358624bf14381fcb91473aeb9b9391d010858c6eed4055a18"
         },
-        "downloadsSinceLatestVersion": 85,
+        "downloadsSinceLatestVersion": 119,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -11053,7 +11187,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-11-28T11:04:54.177Z",
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z",
         "Id": "nexus-918",
         "Name": "BepInEx(pie) for Casualties Unknown",
         "Version": "1",
@@ -11090,7 +11224,7 @@
             "MonoMod.RuntimeDetour.dll": "40e49bb314391cd7bddc2644f8553eeba92c194b940836b103df16955c464e0c",
             "MonoMod.Utils.dll": "9d1495f147ac93c4f81f84538c1a326e8f8a6aefc78d6289d798f3ce1162c5e9"
         },
-        "downloadsSinceLatestVersion": 1455,
+        "downloadsSinceLatestVersion": 2218,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -15066,10 +15200,10 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-11-29T08:06:47.392Z",
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z",
         "Id": "nexus-838",
         "Name": "ODM Gear",
-        "Version": "1.4.2",
+        "Version": "1.4.3",
         "bepinexVersion": "1.0.0",
         "bepinexPlugins": {
             "net.cucorelib": "1.1",
@@ -15082,19 +15216,19 @@
             "Icon": "https://staticdelivery.nexusmods.com/mods/8391/images/838/838-1795729072-2083243015.png",
             "NexusMods": "https://www.nexusmods.com/scavprototype/mods/838"
         },
-        "DownloadUrl": "nexus://scavprototype/838/3804",
+        "DownloadUrl": "nexus://scavprototype/838/3958",
         "NexusGameDomain": "scavprototype",
         "NexusModId": 838,
         "SourceName": "Nexus",
         "ContainsAdultContent": false,
-        "LastUpdated": "2026-11-26T21:42:44.000Z",
-        "ReleaseDate": "2026-11-26T21:42:40.000Z",
-        "SHA256": "9788d2ea28e60c1b17c7f5a7e47853cf00dcaed7b2fa6a4cdc47883bef429bfe",
+        "LastUpdated": "2026-11-29T22:04:01.000Z",
+        "ReleaseDate": "2026-11-29T22:03:57.000Z",
+        "SHA256": "135a32ccf9fa3a60858143c3095b7378001aa171ffd700ff96790de173c329db",
         "dllSHA256s": {
             "CUCoreLib.dll": "c0f064260b2671d02bf802c460aa346c6b858ec9269f2ff93439ebabaa940aa3",
-            "ODM Gear mod.dll": "fa2a32351c0af7f48ab0b4ef133d6f3d3ec8e1462f6f8afc31e6ad2914f77601"
+            "ODM Gear mod.dll": "9c6563ba3bd72c1a3553001bf7221500a175c98f6705e796f0e0c42e1f6ae34d"
         },
-        "downloadsSinceLatestVersion": 5,
+        "downloadsSinceLatestVersion": 0,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [
@@ -15108,8 +15242,8 @@
         },
         "Statistics": {
             "Endorsements": 0,
-            "UniqueDownloads": 68,
-            "TotalDownloads": 96,
+            "UniqueDownloads": 76,
+            "TotalDownloads": 108,
             "TotalViews": null
         },
         "Images": [
@@ -17320,7 +17454,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-11-28T19:16:11.963Z",
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z",
         "Id": "nexus-782",
         "Name": "Lavender-tinted Recipes",
         "Version": "0.8-2",
@@ -17342,7 +17476,7 @@
         "ReleaseDate": "2026-11-28T17:33:51.000Z",
         "SHA256": "28293d6ef35a773748c103407f7eeca239226a07d6b62805e450dbc49a964a4b",
         "dllSHA256s": {},
-        "downloadsSinceLatestVersion": 4,
+        "downloadsSinceLatestVersion": 13,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -28988,13 +29122,13 @@
         "nexusTags": []
     },
     {
-        "LastQuickCheck": "2026-11-29T17:17:54.060Z",
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z",
         "Id": "nexus-521",
         "Name": "Unchipped Skills Panel",
-        "Version": "1.1.0",
-        "bepinexVersion": "1.1.0",
+        "Version": "2.0.0",
+        "bepinexVersion": "2.0.0",
         "bepinexPlugins": {
-            "zsoltzso.unchippedskillspanel": "1.1.0"
+            "zsoltzso.unchippedskillspanel": "2.0.0"
         },
         "Summary": "Simply makes it so unchipped(or solar struck) doesn't take away the skills panel.",
         "Description": "[size=4]Installation[/size]\n<br />[list]\n<br />[*]Download the file. (UnchippedSkillsPanel.zip)[/*]\n<br />[*]Extract into the BepInEx plugins folder. [/*]\n<br />[/list]The console will show if the mod is installed.\n<br />\n<br />[size=4]Compatibility[/size]\n<br />[size=4][img width=221]https://staticdelivery.nexusmods.com/mods/8391/images/521/521-1785780653-718357408.png[/img][/size]\n<br />",
@@ -29003,19 +29137,21 @@
             "Icon": "https://staticdelivery.nexusmods.com/mods/8391/images/521/521-1786639214-582319180.png",
             "NexusMods": "https://www.nexusmods.com/scavprototype/mods/521"
         },
-        "DownloadUrl": "nexus://scavprototype/521/1598",
+        "DownloadUrl": "nexus://scavprototype/521/3961",
         "NexusGameDomain": "scavprototype",
         "NexusModId": 521,
         "SourceName": "Nexus",
         "ContainsAdultContent": false,
-        "LastUpdated": "2026-08-05T09:28:19.000Z",
-        "ReleaseDate": "2026-08-05T09:28:18.000Z",
-        "SHA256": "649ebd8bf249ae2395ce6561b8a146f19bc72b7fe25f4ce74a6a3f347f213bb5",
+        "LastUpdated": "2026-11-29T23:26:07.000Z",
+        "ReleaseDate": "2026-11-29T23:26:07.000Z",
+        "SHA256": "27a0ba4d1c127576261f42c2c3e4d1538a82a8212fdada84e510bf9d25e54170",
         "dllSHA256s": {
-            "UnchippedSkillsPanel.dll": "394940e3a59fad4f31b4e333539c608c1c9fb0d69310e1faa16ff0b4dc0627cb"
+            "UnchippedSkillsPanel.dll": "0907df9b6ad5bee3ac43d0aead8da54b7d07f580154f803392bdd691c7111b78"
         },
-        "downloadsSinceLatestVersion": 221,
-        "Dependencies": [],
+        "downloadsSinceLatestVersion": 0,
+        "Dependencies": [
+            "nexus-341"
+        ],
         "Changelogs": [
             {
                 "Version": "1",
@@ -29024,19 +29160,23 @@
             {
                 "Version": "1.1.0",
                 "Changelog": "- it did not, infact, just work\n- Fixed this only working when the unchipped command is used to become unchipped, rather than run settings.\n- (while making i was testing it with that and it worked fine so i assumed it was fine and it wasnt, sorry about that.)"
+            },
+            {
+                "Version": "2.0.0",
+                "Changelog": "- Added settings for toggling the mod, depth meter, and bullet icon (always or only when playing milky).\n- The depth meter and bullet icon are left disabled by default."
             }
         ],
         "dllNames": [
             "UnchippedSkillsPanel.dll"
         ],
-        "dllVersion": "1.1.0",
+        "dllVersion": "2.0.0",
         "dllVersions": {
-            "UnchippedSkillsPanel.dll": "1.1.0"
+            "UnchippedSkillsPanel.dll": "2.0.0"
         },
         "Statistics": {
-            "Endorsements": 4,
-            "UniqueDownloads": 167,
-            "TotalDownloads": 207,
+            "Endorsements": 6,
+            "UniqueDownloads": 190,
+            "TotalDownloads": 235,
             "TotalViews": null
         },
         "Images": [
@@ -35985,11 +36125,11 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-11-29T17:17:54.060Z",
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z",
         "LastNotifiedChangelogVersion": "7",
         "Id": "nexus-368",
         "Name": "(update)exp Intelligence Enhancement Program",
-        "Version": "8",
+        "Version": "9.1",
         "bepinexVersion": "1.0.0",
         "bepinexPlugins": {
             "com.aiser.omnimod": "1.0.0"
@@ -36001,18 +36141,18 @@
             "Icon": "https://staticdelivery.nexusmods.com/mods/8391/images/368/368-1782659982-1514105306.png",
             "NexusMods": "https://www.nexusmods.com/scavprototype/mods/368"
         },
-        "DownloadUrl": "nexus://scavprototype/368/3770",
+        "DownloadUrl": "nexus://scavprototype/368/3955",
         "NexusGameDomain": "scavprototype",
         "NexusModId": 368,
         "SourceName": "Nexus",
         "ContainsAdultContent": false,
-        "LastUpdated": "2026-11-26T05:34:57.000Z",
-        "ReleaseDate": "2026-11-26T05:34:57.000Z",
-        "SHA256": "c875024f140c263455cc5c2f8d80ad05d4dc89584351682b35a53c79ae6ac804",
+        "LastUpdated": "2026-11-29T21:29:45.000Z",
+        "ReleaseDate": "2026-11-29T21:29:20.000Z",
+        "SHA256": "892cd0559be08623eaf8bde6e98482f56a5296082b447cd815ab0ab7089bfb10",
         "dllSHA256s": {
-            "AiserOmniMod.dll": "396743319cf0213a78750149e98f92eb0ff6a8327cf5f5473a903830f787511f"
+            "AiserOmniMod.dll": "8ee56788b0352e5c2c3a0b3d262099cf2377809e84466311c6d17b9bcf828ed1"
         },
-        "downloadsSinceLatestVersion": 70,
+        "downloadsSinceLatestVersion": 7,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -36026,6 +36166,18 @@
             {
                 "Version": "7",
                 "Changelog": "- Fixed the issue where textures turned into 滚木.\n- Removed the texture folder, manual download required.\n- Fixed something.\n- Removed the texture folder, manual download required.\n- Fixed something."
+            },
+            {
+                "Version": "9",
+                "Changelog": "- Fixed the issue where mounted body armor did not protect against shrapnel\n- Now, titanium repair kits can repair mounted body armor and body armor\n- Fixed the issue where the anti-materiel rifle's magazine was fully loaded by default after crafting"
+            },
+            {
+                "Version": "8.2",
+                "Changelog": "- Fixed the issue where mounted body armor did not protect against shrapnel\n- Now, titanium repair kits can repair mounted body armor and body armor\n- Fixed the issue where the anti-materiel rifle's magazine was fully loaded by default after crafting"
+            },
+            {
+                "Version": "9.1",
+                "Changelog": "- Fixed a bug where the bulletproof vest's shrapnel protection did not work properly against shrapnel caused by projectiles."
             }
         ],
         "dllNames": [
@@ -36036,9 +36188,9 @@
             "AiserOmniMod.dll": "1.0.0"
         },
         "Statistics": {
-            "Endorsements": 34,
-            "UniqueDownloads": 636,
-            "TotalDownloads": 1456,
+            "Endorsements": 36,
+            "UniqueDownloads": 673,
+            "TotalDownloads": 1560,
             "TotalViews": null
         },
         "Images": [
@@ -36845,13 +36997,13 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-11-29T08:06:47.392Z",
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z",
         "Id": "nexus-347",
         "Name": "Refill Jetpack with Oil",
         "Version": "1",
-        "bepinexVersion": "1.4.0",
+        "bepinexVersion": "1.5.2",
         "bepinexPlugins": {
-            "com.Elysian.JetpackRefuel": "1.4.0"
+            "com.Elysian.JetpackRefuel": "1.5.2"
         },
         "Summary": "Refuel Jetpacks using oil",
         "Description": "[color=#ff7700][size=4][b]Description[/b][/size][/color]\n<br />Jetpack Refuel adds a new way to maintain your Jetpack.\n<br />Hold CTRL and drag an oil-filled liquid container onto a Jetpack to open a fuel transfer window. Transfer oil into the Jetpack to restore its condition.\n<br />The amount of durability restored depends on how much oil is transferred.\n<br />\n<br />Current balance:\n<br />100 mL of oil = 10% Jetpack condition restored\n<br />\n<br />[b][color=#ff7700][size=4]Installation instructions[/size][/color][/b]\n<br />1. Install [url=https://github.com/BepInEx/BepInEx/releases/][b]BepInEx[/b][/url] and Mod\n<br />2. Extract \"Refill_Jetpack_with_Oil.dll\" into:\n<br />[code]Casualties Unknown Demo&#92;BepInEx&#92;plugins&#92;Refill_Jetpack_with_Oil.dll[/code]3. Launch the game.\n<br />\n<br />[color=#ff7700][size=4][b]Main features[/b][/size][/color]\n<br />[list]\n<br />[*][color=#D4D4D8]Refuel Jetpacks using Oil.[/color][/*]\n<br />[*][color=#D4D4D8]You can change the hold key bindings in Settings -&gt; Controls.[/color][/*]\n<br />[*][color=#D4D4D8]Added support for multiple languages (EN / KR / JP / CN / TW / RU).[/color][/*]\n<br />[/list]\n<br />[color=#ff7700][size=4][b]To refuel a Jetpack:[/b][/size][/color]\n<br />[list]\n<br />[*][color=#D4D4D8][color=#D4D4D8]Fill a liquid container with oil.[/color][/color][/*]\n<br />[*][color=#D4D4D8][color=#D4D4D8]Hold CTRL.[/color][/color][/*]\n<br />[*][color=#D4D4D8][color=#D4D4D8]Drag the oil container onto the Jetpack.[/color][/color][/*]\n<br />[/list][b][color=#ff7700][size=4][Multiplay][/size][/color]\n<br />if you want to use this mod on the client side in multiplayer, the host must have the mod installed.\n<br />but if only the host installs the mod, clients can still play without any issues, but the mod features won't function for them.[/b]\n<br />\n<br />If you run into any issues with larger groups or find any bugs, please leave a post and let me know! xd\n<br />\n<br />[color=#ff7700][size=4][b]Requirements[/b][/size][/color]\n<br />[size=4][b][color=#ffffff]• [/color][/b][/size][b][color=#d4d4d8][url=https://github.com/BepInEx/BepInEx/releases/]BepInEx[/url][/color][/b][color=#d4d4d8] For mods![/color]\n<br />\n<br />\n<br />\n<br />[color=#d4d4d8]Mod idea &amp; Request by.Ohyaji[/color]",
@@ -36860,18 +37012,18 @@
             "Icon": "https://staticdelivery.nexusmods.com/mods/8391/images/347/347-1782303666-519440307.png",
             "NexusMods": "https://www.nexusmods.com/scavprototype/mods/347"
         },
-        "DownloadUrl": "nexus://scavprototype/347/3167",
+        "DownloadUrl": "nexus://scavprototype/347/3953",
         "NexusGameDomain": "scavprototype",
         "NexusModId": 347,
         "SourceName": "Nexus",
         "ContainsAdultContent": false,
-        "LastUpdated": "2026-11-14T06:33:22.000Z",
-        "ReleaseDate": "2026-11-14T06:33:22.000Z",
-        "SHA256": "13a93a59d2df6da3c095154ee434f8eddd786f56e5688ecea1d81a5f8090c7a6",
+        "LastUpdated": "2026-11-29T20:28:16.000Z",
+        "ReleaseDate": "2026-11-29T20:28:16.000Z",
+        "SHA256": "a3b9e7806165b64b109d4cd18d970b03396e1b4d0bc6aa3a85dcae168a472353",
         "dllSHA256s": {
-            "Refill_Jetpack_with_Oil.dll": "f2597eb52d040453fc86644a3d661f1e060b87dde6a9ccbd1077942f8680fe54"
+            "Refill_Jetpack_with_Oil.dll": "8edd3de606bfa2fffdfaa768edbb8295087ac51618caa64c2cc2a3f42c84f5fb"
         },
-        "downloadsSinceLatestVersion": 270,
+        "downloadsSinceLatestVersion": 3,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -36881,19 +37033,27 @@
             {
                 "Version": "7",
                 "Changelog": "- v5.0 compatibility patch for the MP update."
+            },
+            {
+                "Version": "8",
+                "Changelog": "- Fixed single-player jetpack refueling when CU:Together is loaded with multiplayer disabled.\n- Fixed the jetpack refuel keybind going missing from the Input tab when another mod loads the game settings first.\n- [New] Added Refined Oil and recipe"
+            },
+            {
+                "Version": "10",
+                "Changelog": "- Fixed single-player jetpack refueling when CU:Together is loaded with multiplayer disabled.\n- Fixed the jetpack refuel keybind going missing from the Input tab when another mod loads the game settings first.\n- [New] Added Refined Oil and recipe"
             }
         ],
         "dllNames": [
             "Refill_Jetpack_with_Oil.dll"
         ],
-        "dllVersion": "1.4.0",
+        "dllVersion": "1.5.2",
         "dllVersions": {
-            "Refill_Jetpack_with_Oil.dll": "1.4.0"
+            "Refill_Jetpack_with_Oil.dll": "1.5.2"
         },
         "Statistics": {
-            "Endorsements": 34,
-            "UniqueDownloads": 802,
-            "TotalDownloads": 1363,
+            "Endorsements": 36,
+            "UniqueDownloads": 876,
+            "TotalDownloads": 1479,
             "TotalViews": null
         },
         "Images": [
@@ -36902,7 +37062,8 @@
         "nexusTags": [
             "AI Assisted",
             "Quality of Life"
-        ]
+        ],
+        "LastNotifiedChangelogVersion": "10"
     },
     {
         "LastQuickCheck": "2026-11-29T08:06:47.392Z",
@@ -41489,7 +41650,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-11-29T08:06:47.392Z",
+        "LastQuickCheck": "2026-11-29T23:28:18.680Z",
         "Id": "nexus-161",
         "Name": "More (custom)dialogs (630 New DIalogs) 3 languages",
         "Version": "1.4.4.62",
@@ -41504,18 +41665,18 @@
             "Icon": "https://staticdelivery.nexusmods.com/mods/8391/images/161/161-1780589331-1135661131.png",
             "NexusMods": "https://www.nexusmods.com/scavprototype/mods/161"
         },
-        "DownloadUrl": "nexus://scavprototype/161/2678",
+        "DownloadUrl": "nexus://scavprototype/161/3954",
         "NexusGameDomain": "scavprototype",
         "NexusModId": 161,
         "SourceName": "Nexus",
         "ContainsAdultContent": false,
-        "LastUpdated": "2026-10-22T19:13:09.000Z",
-        "ReleaseDate": "2026-10-22T19:13:09.000Z",
-        "SHA256": "c1506368b56eb33c8b54eb5a30fd80534b01217934b6fed934a03430a95a13a7",
+        "LastUpdated": "2026-11-29T20:32:07.000Z",
+        "ReleaseDate": "2026-11-29T20:32:07.000Z",
+        "SHA256": "8f577ce98c7602adc8be267b13007fb56a01505899dabb6dfc00bf954ae6d279",
         "dllSHA256s": {
-            "MoreDialogues.dll": "8d2a69b32286155b45aabfa358ff8f5e89431847f00e7a967f88b4294e965ab7"
+            "MoreDialogues.dll": "3e76f4551a958ed3472915f8594ec17f9594daab639d41294e30e45ec11e136e"
         },
-        "downloadsSinceLatestVersion": 269,
+        "downloadsSinceLatestVersion": 5,
         "Dependencies": [
             "nexus-432"
         ],
@@ -41528,9 +41689,9 @@
             "MoreDialogues.dll": "2.0.0.0"
         },
         "Statistics": {
-            "Endorsements": 60,
-            "UniqueDownloads": 1108,
-            "TotalDownloads": 1896,
+            "Endorsements": 61,
+            "UniqueDownloads": 1161,
+            "TotalDownloads": 1967,
             "TotalViews": null
         },
         "Images": [

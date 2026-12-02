@@ -231,6 +231,57 @@
         ]
     },
     {
+        "Id": "thunderstore-Grey_Planet_Live_Feed-CasUnknown_Twitch_Integration",
+        "Name": "CasUnknown_Twitch_Integration",
+        "Version": "0.3.0",
+        "bepinexVersion": "0.3.0",
+        "bepinexPlugins": {
+            "Nexivyffulf.TwitchIntegration": "0.3.0"
+        },
+        "Summary": "Allow your chat to mess with you with currently 21 unique, highly customizable types of redeems. They range from giving you an item, to randomising all the liquids in the game. Will your chat be nice to you?",
+        "Description": "#### **Installation:**\n\nAdd it to \"...BepInEx/plugins\". Preferably in its own folder for organization.\n\n\n\n#### **Usage:**\n\nTo enable, find the setting in the settings menu under gameplay. Pressing the button will open a webpage. There authorize \"Grey Planet Live Feed\". You will be asked to log into Twitch if you are not already. You need to be a twitch affiliate for this mod to work (and have custom redeems in the first place.)\n\n\n\nTo skip having to open a new page and login/authorize again, you can press \"stay logged in\", which will save an OAuth key for next time on successful login. The redeems will only be read if you are loaded in. Any redeemed on pause will go off when you un-pause.\n\n\n\nIt is recommended to look below and set up your own redeems before using this mod, though my demo template will work, it does not contain every redeem, and the costs may not match what you want. As an extra, you can mass refund these in Twitch to give your viewers back their points.\n\n\n\n###### Commands:\n\n\n\n*TI\\_TestRedeem \\<redeem syntax>*\n\nAllows you to see what a redeem will do without the need of an actual channel point reward, you still need to at least be connected to Twitch. You don't have to be a Twitch affiliate.\n\n\n\n*TI\\_ResetRedeems*\n\nClears the permanent redeem effects, like swaped keybinds, fake strokify, and randomised liquids.\n\n\n\n*TI\\_RefreshRedeems*\n\nUpdates your current redeems on your channel with the list in Redeems.txt.\n\n\n\n\n\n##### **Adding redemptions:**\n\nLook at \"Redeems.txt\" in there you will see redeems laid out with keywords at the end. They will work but you really should make your own. They follow the pattern (Title):(prompt):(cost):(delay):(redeem syntax). Prompt is the name for the description. The title and prompt can be anything you want as long as they don't contain ':'(and don't break Twitch's rules). Add it to the list here and on connect a matching one will appear on your channel, when you connect to Twitch. They will be removed when you either press the connect button again or close the game. You can configure them to disable instead if you want to add pictures and colours to them. Disabled redeems are hidden from your audience. Note you can only have 50 channel point rewards on your channel.\n\n\n<details>\n <summary>Detailed list of redeems</summary>\n**amputate *\\<soup>***<br>\n&emsp;a random limb segment will be amputated, if one is already partly dismembered, it will be chosen instead. You have 4 seconds to prepare yourself<br>\n&emsp;&emsp;optional soup: add this if you want your amputated segment to be turned into soup\n\n\n\n**braindamage**<br>\n&emsp;causes a random brain damage effect to play\n\n\n\n**command *\\<command>***<br>\n&emsp;runs the specified command, it can still disable achievements\n\n\n\n**disfigure**<br>\n&emsp;causes you to loose one of your 2 eyes or jaw\n\n\n\n**drainbatteries**<br>\n    drains all your batteries by 33%\n\n\n\n**earthquake**<br>\n    causes an earthquake to trigger, respects the rules of earthquakes\n\n\n\n**feed *\\<hunger> \\<thirst>***<br>\n    gives the respective values, can be negative\n\n\n\n**give *\\<item/random> \\<category>***<br>\n    gives the player the item, or a random one if \"random\"<br>\n        optional category: if random, you can add a category to make it be from a specific pool:<br>\n            medical: medical items not including drugs<br>\n            food: processed food specifically<br>\n            water: drinkable containers, like Iced Tea<br>\n            tool: cutting, hammering, digging, excludes all titanium<br>\n            drug: drugs<br>\n            container: item container, bags<br>\n            utility: misc items, lock picking kit, light bulb<br>\n            custom: items excluded from above, ranges from foliage and Geo-fruit to the titanium items\n\n\n\n**heal**<br>\n    slightly heals you, same as crystals\n\n\n\n**light *\\<level/random>***<br>\n    this is the ambient light setting as a reminder of it's values: none, enough, bright, or random, which swaps it off your current one\n\n\n\n**opiate *\\<opiate> \\<tolerance> \\<antagonist>***<br>\n    adds to your opiate reception, you can use all 3 to tailor how you want it to act<br>\n        opiate: how much opiates are in your system, this being negative is not the same as antagonist<br>\n        tolerance: how much tolerance you have, set equal to opiate to make it a slow reveal<br>\n        antagonist: opiate antagonist, it is approximately 8 to 1 effectiveness<br>\n\n\n\n**playmusic \\<song/random>**<br>\n    plays the song, include the full name including file extension, or set to random for a random song\n\n\n\n**randomiseliquids \\[values...]**<br>\n    randomises all liquids in the game, include all that you want to happen in values, will reset when you start a run<br>\n        dangerous: include dangerous liquids<br>\n        localename: displayed name and description<br>\n        valueperliter: fair market value<br>\n        ondrink: what it does on drink<br>\n        onhealthuse: what it does when used on your body<br>\n        healthusable: if it can be used on your body<br>\n        injectable: if you are supposed to inject it for the effect<br>\n        injectionsickness: sickness for injecting<br>\n        qualities: crafting qualities\n\n\n\n**spawnelder *\\<fake>***<br>\n    spawns a thornbackelder 100 units away from you in a random direction, just in range to horrify but can't see you yet<br>\n        optional fake: add fake to just horrify, it will also steal the title of the real redeem if you have it\n\n\n\n**spawnenemy *\\[enemy(s)...]***<br>\n    will spawn the enemy somewhere nearby, add multiple in a row to have it select one at random\n\n\n\n**strokify *\\<fake>***<br>\n    starts a stroke<br>\n        optional fake: will instead all the expie's speech used the braindamaged filter for 5 minutes, copies title\n\n\n\n**swaphands**<br>\n    swap your current main hand, you won't get the message\n\n\n\n**swapkeybinds *\\<primary>***<br>\n    swaps 2 of your keybinds (including modded) with each other, does not touch primary keys by default<br>\n        optional primary: adds your movement keys, jump, attack, and interact to the pool of keys that can changed\n\n\n\n**teleport**<br>\n    teleports you, same as the crystal, it is not my fault if this disintegrates you\n\n\n\n**trip**<br>\n    forces you into a ragdoll\n\n\n\n**unchipped**<br>\n    toggles unchipped mode\n</details>\n\n\n\n##### **Config:**\n\nIf you don't trust me with adding and removing these redeems, you can disable it in the config file found in \"...BepInEx/configs\".\nThere you will also find a setting to have redeems be disabled instead of being removed.\nThis is so you can add any pictures or custom colours along with anything else I don't support in Redeems.txt.\nThe only thing that has to match in Redeems.txt is the title.\n\nThere is also 3 other entries that I store stuff in, please don't try to break them.\n\n\n\n##### **Github:**\n\nFor suggestions, bug reporting, or looking at the source code.<br>\nhttps://github.com/Nexivyffulf/CasUnkownTwitchIntegration",
+        "Author": "Grey_Planet_Live_Feed",
+        "Links": {
+            "Icon": "https://ccdn.thunderstore.io/live/repository/icons/Grey_Planet_Live_Feed-CasUnknown_Twitch_Integration-0.3.0.png",
+            "Thunderstore": "https://thunderstore.io/c/casualties-unknown/p/Grey_Planet_Live_Feed/CasUnknown_Twitch_Integration/",
+            "Website": "https://github.com/Nexivyffulf/CasUnkownTwitchIntegration"
+        },
+        "DownloadUrl": "https://thunderstore.io/package/download/Grey_Planet_Live_Feed/CasUnknown_Twitch_Integration/0.3.0/",
+        "ThunderstoreFullName": "Grey_Planet_Live_Feed-CasUnknown_Twitch_Integration",
+        "Uuid4": "971d5580-4181-4182-b3c5-e874e39cb33f",
+        "SourceName": "Thunderstore",
+        "ContainsAdultContent": false,
+        "LastUpdated": "2026-12-01T00:29:09.793498Z",
+        "ReleaseDate": "2026-11-21T08:08:41.672515Z",
+        "SHA256": "e67a5e7302a60cd791ba052ec9a0d186be4c71ef0827b379ed1e8d52462e7136",
+        "FileSizeBytes": 1625083,
+        "dllSHA256s": {
+            "TwitchIntegration.dll": "4be0a622b4209bc40a2bfb80a99f67b3eed233a9dd6cbb54d779db521aa4f5f1"
+        },
+        "downloadsSinceLatestVersion": 3,
+        "Dependencies": [
+            "BepInEx-BepInExPack-5.4.2305"
+        ],
+        "Changelogs": [],
+        "dllNames": [
+            "TwitchIntegration.dll"
+        ],
+        "dllVersion": "0.3.0",
+        "dllVersions": {
+            "TwitchIntegration.dll": "0.3.0"
+        },
+        "Statistics": {
+            "TotalDownloads": 6,
+            "Rating": 0
+        },
+        "Images": [
+            "https://ccdn.thunderstore.io/live/repository/icons/Grey_Planet_Live_Feed-CasUnknown_Twitch_Integration-0.3.0.png"
+        ],
+        "tags": [
+            "Mods"
+        ]
+    },
+    {
         "Id": "thunderstore-Herobrinee-Prosthetics_mod",
         "Name": "Prosthetics_mod",
         "Version": "1.1.7",
@@ -957,6 +1008,57 @@
         ]
     },
     {
+        "Id": "thunderstore-MoodReimagined-MoodReimagined",
+        "Name": "MoodReimagined",
+        "Version": "2.2.0",
+        "bepinexVersion": "2.2",
+        "bepinexPlugins": {
+            "com.milky50262.moodreimagined": "2.2"
+        },
+        "Summary": "A CU mod that makes moodles feel freshers and more diverse.",
+        "Description": "<div align=\"center\">\n\n# Mood Reimagined\n\n<img src=\"https://cdn.discordapp.com/emojis/1528098690881949938.webp\" />\n\n</div>\n\n---\n\n## Overview\n\n**Mood Reimagined** is a Casualties Unknown Moodle resprite mod.\n\nIt changes the looks of the moodles to have different sprites for each stage of severity, adding a more diverse feel to the game while keeping its natural game look.\n\n---\n\n## Features\n\nAdds different moodle sprites for mostly every moodle and stage of its severity.\n\nA couple of moodles have not been changed and are listed below:\n- Sleep\n- Last stand\n- Prosthetics\n- Cargo Embedded\n\n---\n\n## Installation\n\n1. Download the Zip file and open it.\n2. Drag and drop `Moodreimagined.dll` into your `plugins` folder in `BepInEx`.\n3. It's as simple as that.\n\n> **Requirement:** Requires **CuCoreLib**, which is also included.\n\n---\n\n## Q&A\n\n**Q: Some moodles are showing the wrong icon.**  \n**A:** You probably downloaded an older version of the mod that had that bug, try updating the mod.\n\n**Q: Can I use the code to make my own mod like this one?**  \n**A:** Yes, absolutely! Just make sure to credit this mod. Be aware that any current bugs in this mod will apply to yours unless you fix them (if you manage to fix them, PLEASE inform me).\n\n**Q: I don't like some of the moodles, how do I disable them?**  \n**A:** There isn't a feature to do so, but you can download the source code, remove the moodles you don't like, and recompile it.\n\n---\n\n## Compatibility\n\n### Compatible with:\n- Most mods that don't change moodles.\n- Multiplayer *(this mod is client-sided, I think)*.\n- Somewhat compatible with [Resprite](https://nexusmods.com).\n- Should be compatible with Translation mods.\n- Stated to be compatible with [Old Moodles Reused](https://nexusmods.com).\n- Maybe compatible with [One Too Many Moodles](https://nexusmods.com) *(untested)*.\n\n### Not compatible with:\n- [Resintro's Moodles](https://nexusmods.com)\n- Other moodle mods.\n- [No More Moodles](https://nexusmods.com) *(pretty self-explanatory, why does it even exist)*\n- Probably not compatible with [Dynamic Moodles](https://nexusmods.com).\n\n---\n\n## Credits\n\n**Thank you to these people for making this possible:**\n\n- **Resintro's moodles** – This is the mod that inspired me to make this.\n- **x1theproto_71311** – Amazing person who made all the moodles seen in this mod.\n- **Jimmy_king** – Best person to have ever walked the Grey Planet; they are the one who made the code for the mod.\n- **masterchief312** – For fixing the bugs with the mod.\n- **YOU GUYS** – Thank you for trying out the mod! It's amazing to see people enjoy our work.",
+        "Author": "MoodReimagined",
+        "Links": {
+            "Icon": "https://ccdn.thunderstore.io/live/repository/icons/MoodReimagined-MoodReimagined-2.2.0.png",
+            "Thunderstore": "https://thunderstore.io/c/casualties-unknown/p/MoodReimagined/MoodReimagined/",
+            "Website": "https://github.com/Milky50262/MoodReimagined"
+        },
+        "DownloadUrl": "https://thunderstore.io/package/download/MoodReimagined/MoodReimagined/2.2.0/",
+        "ThunderstoreFullName": "MoodReimagined-MoodReimagined",
+        "Uuid4": "359790a1-3cfc-40a3-af83-f445b47e72b0",
+        "SourceName": "Thunderstore",
+        "ContainsAdultContent": false,
+        "LastUpdated": "2026-12-01T08:17:54.380296Z",
+        "ReleaseDate": "2026-12-01T08:17:51.071483Z",
+        "SHA256": "fef022023b211e2548470c3b9e1f6bab428a3f98672d5a2339db5edad0629dab",
+        "FileSizeBytes": 220101,
+        "dllSHA256s": {
+            "MoodReimagined.dll": "65daf0a9c82ea8599ab94438796e7e2cc4204eafd09c21461775b0b9a3c82825"
+        },
+        "downloadsSinceLatestVersion": 13,
+        "Dependencies": [
+            "Jimmyking-CUCoreLib-1.1.0"
+        ],
+        "Changelogs": [],
+        "dllNames": [
+            "MoodReimagined.dll"
+        ],
+        "dllVersion": "2.2",
+        "dllVersions": {
+            "MoodReimagined.dll": "2.2"
+        },
+        "Statistics": {
+            "TotalDownloads": 13,
+            "Rating": 0
+        },
+        "Images": [
+            "https://ccdn.thunderstore.io/live/repository/icons/MoodReimagined-MoodReimagined-2.2.0.png"
+        ],
+        "tags": [
+            "Mods"
+        ]
+    },
+    {
         "Id": "thunderstore-Piggy-BetterBagInventory",
         "Name": "BetterBagInventory",
         "Version": "1.0.0",
@@ -1070,32 +1172,32 @@
     {
         "Id": "thunderstore-SuzuAy-SaveManager",
         "Name": "SaveManager",
-        "Version": "0.4.6",
-        "bepinexVersion": "0.4.6",
+        "Version": "0.7.4",
+        "bepinexVersion": "0.7.3",
         "bepinexPlugins": {
-            "suzuay.savemanager": "0.4.6"
+            "suzuay.savemanager": "0.7.3"
         },
-        "Summary": "SM - unlimited save slots for Casualties Unknown. Save anytime with F5, pick any slot from a native settings tab, sandbox & multiplayer aware.",
-        "Description": "# SM (Save Manager)\n\n给 **Casualties Unknown** 加**无上限存档槽**的 BepInEx 5 插件。\nUnlimited save slots for **Casualties Unknown** — a BepInEx 5 plugin.\n\n[中文](#中文) · [English](#english) · [License](#license)\n\n---\n\n## 中文\n\n### 简介\n\n原版只有一个续关点 `save.sv`，而且**读档成功后就把文件删掉**。SM 把每次存档拍成独立快照：游戏里随时按 `F5` 存，设置菜单里多出一个「存档」分页可以挑任意一档读，档数没有上限，游戏外也能直接拖文件换档。界面全部用游戏原生 prefab 拼，和设置菜单其它页一个样。\n\n### 功能\n\n- **无上限存档槽**：每次存档一个独立文件夹，自动命名（`2026-11-22_1534_D1`）\n- **游戏内随时存档**：`F5`，不用回主菜单\n- **设置菜单第 6 个分页「存档」**：左侧操作栏 + 右侧可滚动存档列表，行/字体/边框/音效都是游戏原生的\n- **ESC 暂停菜单的圆形存档按钮**：白线圆环 + 软盘图标，点一下直达存档分页，弹出动画与原生按钮一致\n- **游戏内直接读档**：解除暂停 → 回主菜单 → 铺档 → 继续，回到该层开头\n- **沙盒档 / 实机档双向隔离**：沙盒里只看得到沙盒档，反之亦然，跨模式读取会被拒绝\n- **联机兼容**：把 [CasualtiesTogether](https://github.com/creaturefeaturelarry/casualties-together) 的 `mp_save\\`（每个玩家的 `STEAM_<id>\\save.sv`、`mp_rules.json`）整目录收进槽里\n- **覆盖前自动留上一档**，可一键回滚\n- **所有开关都能在游戏里改**（存档页 →「存档选项与设置 ▸」独立子页），改完立即写盘，下次启动保持\n- **控制台命令**，方便脚本化\n\n### 安装\n\n需要 **BepInEx 5.4.23.x**（`netstandard2.1`）。\n\n- **Thunderstore**：[**SuzuAy-SaveManager**](https://thunderstore.io/c/casualties-unknown/p/SuzuAy/SaveManager/)（社区 Casualties: Unknown）\n- **Gale**：Gale 是 Thunderstore 客户端，在 Mods 页搜 `SaveManager` 即可（或直接装上面的包）\n- **手动**：\n\n```\n<游戏目录>\\BepInEx\\plugins\\SaveManager\\SaveManager.dll\n```\n\n启动后 `BepInEx\\LogOutput.log` 里应能看到 `设置页已注册「存档」分页`。\n\n### 使用\n\n| 键 | 作用 |\n|---|---|\n| `F5` | 存档到新槽（自动命名） |\n| `F8` | 打开设置 →「存档」分页（游戏内会先自动暂停） |\n| `F9` | 读最近一档（按当前模式取） |\n\n也可以走原生路径：`Esc` 暂停 → 设置 → 点「存档」。\n\n存档页布局：\n\n```\n┌──────────────┬──────────────────────────────────────────┐\n│ ＋ 新建存档   │ 已选：2026-11-22_1534_D1                 │\n│ 读取最近一档  │ ┌ 新名字 ──────────────────────────────┐ │\n│ 打开文件夹    │ └──────────────────────────────────────┘ │\n│ 读取此档      │ 共 4 档（无上限，按时间倒序）             │\n│ 回滚上一档    │ ▶ 2026-11-22_1621_D1  D1 · 0m28s · 4件 · 联机 │\n│ 删除此档      │   2026-11-22_1610_D1  D1 · 1m22s · 0件 · 沙盒 │\n│ 存档设置 ▸    │   …（右侧列表可滚轮/拖拽滚动）            │\n└──────────────┴──────────────────────────────────────────┘\n```\n\n控制台命令：\n\n```\ncssave [名字]      存一个新槽（不写名字=自动命名）\ncslots             列出所有槽\ncsload <槽名>      读这个槽（回主菜单流程）\ncsslots            打开设置里的「存档」分页\ncsdir              打开存档目录\ncsdel <槽名>       删除\ncsrename <旧> <新>  改名\ncsrollback <槽名>   回滚到该槽的 backup/\ncsexport <槽名>     把槽铺成游戏当前的 save.sv\n```\n\n### 存档放在哪\n\n```\n%USERPROFILE%\\AppData\\LocalLow\\Orsoniks\\CasualtiesUnknown\\SaveSlots\\\n  <槽名>\\\n    meta.json     元数据（时间/层数/存活/角色/件数/模式/沙盒/作弊/玩家）\n    save.sv       单人存档（原版格式，gzip + JSON）\n    mp\\           联机存档（存在时才有）\n    backup\\       覆盖同名槽之前的上一档\n```\n\n不进游戏换档：\n\n1. 关掉游戏\n2. `SaveSlots\\<槽名>\\save.sv` 覆盖到 `...\\Orsoniks\\CasualtiesUnknown\\save.sv`\n3. 联机档：`SaveSlots\\<槽名>\\mp\\` 整个覆盖到 `...\\CasualtiesUnknown\\mp_save\\`\n4. 开游戏 → 主菜单点「继续」\n\n### 配置\n\n`BepInEx\\config\\suzuay.savemanager.cfg`（也能在游戏「存档设置」子页改，重启后保持）\n\n| 键 | 默认 | 说明 |\n|---|---|---|\n| `ExperimentalInGameLoad` | `true` | 游戏内直接读档 |\n| `AutoSave.Enabled` / `Minutes` | `false` / `5` | 定时自动存档 |\n| `MarkCheatedSave` | `false` | 存档标记 cheated（成就关闭到重启） |\n| `SandboxNoCheatMark` | `true` | 沙盒里不标作弊 |\n| `AllowInMultiplayer` | `true` | 联机时允许存读档 |\n| `KeepLastBackup` | `true` | 覆盖同名槽前保留上一档 |\n| `BypassTutorialGate` | `true` | 没做完基础教程也能读档 |\n| `SlotRootOverride` | 空 | 自定义存档根目录 |\n| `QuickSave` / `QuickLoad` / `Panel` | `F5` / `F9` / `F8` | 键位 |\n\n### 已知限制\n\n1. **读档回到当前层的开头**：原版 `save.sv` 只存身体/物品/世界数值，不含地图布局与玩家坐标，地图每层随机重新生成（原版 `saveandquit` 同样如此）\n2. **深度 ≥ 9（WHERE WE MUST REACH 及之后）**：原版不许存档，本插件绕过控制台检查直接调 `SaveGame()`，但读回来是否正常未验证，别在终点层存\n3. **联机**：只负责整目录搬运 `mp_save\\`，多人局细节取决于 CasualtiesTogether 本身\n4. **成就**：`MarkCheatedSave` 默认关；打开后按原版语义「成就关闭到重启」\n\n### 兼容性\n\n| 项 | 版本 |\n|---|---|\n| 游戏 | Casualties Unknown（Unity **2022.3.62f3**，Mono） |\n| BepInEx | 5.4.23.x（`netstandard2.1`） |\n| HarmonyX | 随 BepInEx 一起（`0Harmony.dll`） |\n| 联机模组 | CasualtiesTogether（`mp_save\\` 格式） |\n\n### 构建\n\n```powershell\ngit clone https://github.com/SuzuAy/SaveManager\ncd SaveManager\nCopy-Item local.props.example local.props   # 填自己的游戏路径\ndotnet build SaveManager.csproj -c Release\n```\n\n`local.props` 填两个路径：`GameRoot`（游戏根目录，含 `CasualtiesUnknown_Data\\Managed`）、`GaleProfileBepInEx`（BepInEx 目录，含 `core\\` 与 `plugins\\`）。编完自动把 DLL 拷到 `plugins\\SaveManager\\`。\n\n也可以直接命令行覆盖：\n\n```powershell\ndotnet build -c Release -p:GameRoot=\"D:\\Games\\Casualties Unknown\" -p:GaleProfileBepInEx=\"D:\\Games\\Casualties Unknown\\BepInEx\"\n```\n\n---\n\n## English\n\n### What it is\n\nVanilla *Casualties Unknown* keeps a single resume point (`save.sv`) and **deletes it once you load it**. SM snapshots every save into its own folder: press `F5` anytime, open the new **Save** tab in the settings menu to load any slot — unlimited slots — and you can swap files on disk while the game is closed. The UI is built from the game's own prefabs, so it matches the rest of the settings menu.\n\n### Features\n\n- **Unlimited slots**, auto-named (`2026-11-22_1534_D1`)\n- **Save anytime in-game** with `F5`\n- **Native \"Save\" tab** (6th settings page): left action column + scrollable slot list\n- **In-game load**: unpause → main menu → restore files → continue (back to the start of the current layer)\n- **Sandbox / normal saves are isolated** from each other; cross-loading is refused\n- **Multiplayer aware**: captures the whole `mp_save\\` folder used by [CasualtiesTogether](https://github.com/creaturefeaturelarry/casualties-together) (per-player `STEAM_<id>\\save.sv`, `mp_rules.json`)\n- **Keeps the previous version** of a slot before overwriting; one-click rollback\n- **All options editable in-game** (Save → \"Save options ▸\" sub-page) and persisted to the config\n- **Console commands** for scripting\n\n### Install\n\nRequires **BepInEx 5.4.23.x** (`netstandard2.1`).\n\n- **Thunderstore**: [**SuzuAy-SaveManager**](https://thunderstore.io/c/casualties-unknown/p/SuzuAy/SaveManager/) (community Casualties: Unknown)\n- **Gale**: Gale *is* a Thunderstore client — search `SaveManager` on the Mods page\n- **Manual**: drop the DLL at `<GameDir>\\BepInEx\\plugins\\SaveManager\\SaveManager.dll`\n\n### Keys\n\n`F5` save · `F8` open the Save tab · `F9` load the most recent slot of the current mode\n\n```\ncssave [name]   cslots   csload <slot>   csslots   csdir\ncsdel <slot>    csrename <old> <new>    csrollback <slot>    csexport <slot>\n```\n\n### Save location\n\n```\n%USERPROFILE%\\AppData\\LocalLow\\Orsoniks\\CasualtiesUnknown\\SaveSlots\\<slot>\\\n    meta.json   save.sv   mp\\   backup\\\n```\n\nTo swap a slot outside the game: copy `<slot>\\save.sv` over `...\\CasualtiesUnknown\\save.sv` (and `<slot>\\mp\\` over `...\\CasualtiesUnknown\\mp_save\\` for multiplayer saves), then launch the game and press Continue.\n\n### Known limitations\n\n1. Loading returns you to the **beginning of the current layer** — vanilla saves contain no map layout or player position\n2. Depth ≥ 9 layers cannot be saved in vanilla; this mod bypasses that check but loading such a save is untested\n3. Multiplayer handling is limited to copying `mp_save\\`; the rest is up to CasualtiesTogether\n4. `MarkCheatedSave` is off by default; enabling it disables achievements until restart\n\n---\n\n## License\n\n**MIT License, Copyright (c) 2026 SuzuAy.** The full, legally binding text is in [LICENSE](LICENSE); the summary below is only a convenience and the LICENSE file wins.\n\n**You may** use, copy, modify, merge, publish, distribute, sublicense and/or sell copies of the software; use it in videos, modpacks and on servers, commercial or not.\n\n**You must** keep the copyright notice and this permission notice in all copies or substantial portions of the software.\n\n**No warranty** — the software is provided *as is*, without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose and non-infringement. In no event shall the authors be liable for any claim, damages or other liability arising from the software or its use.\n\n**Scope & third parties** — this repository contains only original plugin source code. It does **not** ship, unpack or redistribute the game, BepInEx, HarmonyX, Unity, TextMeshPro or any other third-party asset; those are referenced at compile time only.\n\n**No affiliation** — SM is an unofficial fan-made mod. It is not affiliated with, endorsed by, or supported by the developers or publishers of *Casualties Unknown*, Thunderstore, Gale, or the CasualtiesTogether mod.\n\n**Your risk** — save files and mods can fail. Back up your saves (`%LocalLow%\\Orsoniks\\CasualtiesUnknown\\`) before using save-manipulating tools.",
+        "Summary": "SM - unlimited save slots for Casualties Unknown: F5 saves anytime, a standalone slot window (main menu, ESC, F8) with batch management, and reloads that rebuild the same map. 10 UI languages. Works with QoL Unknown & CasualtiesTogether.",
+        "Description": "# SM (Save Manager)\n\n给 **Casualties Unknown** 加**无上限存档槽**的 BepInEx 5 插件。\nUnlimited save slots for **Casualties Unknown** — a BepInEx 5 plugin.\n\n[中文](#中文) · [English](#english) · [License](#license)\n\n---\n\n## 中文\n\n### 简介\n\n原版只有一个续关点 `save.sv`，而且**读档成功后就把文件删掉**。SM 把每次存档拍成独立快照：游戏里随时按 `F5` 存，档数没有上限；主菜单图标、ESC 圆形按钮或 `F8` 打开独立存档窗口，挑任意一档读回来。独立种子模式下同一存档读多少次都是同一张地图（层数、地形、液体都还原成保存时的样子）。界面全部用游戏原生 prefab 拼，支持十种语言。\n\n兼容 **[QoL Unknown](https://thunderstore.io/c/casualties-unknown/p/Jimmyking/QoL_Unknown/)** 与 **[CasualtiesTogether](https://thunderstore.io/c/casualties-unknown/p/CasualtiesTogether/CasualtiesTogether/)**：QoL 接管种子生成时按它的 provider 还原，联机时把 `mp_save\\` 整目录收进槽里。\n\n### 功能\n\n- **无上限存档槽**：每次存档一个独立文件夹，自动命名（`2026-11-22_1534_D1`）\n- **游戏内随时存档**：`F5`，不用回主菜单\n- **存档页是独立窗口**（不在设置菜单里）：ESC 圆形按钮、主菜单右上角的圆形图标、`F8` 都能打开它\n- **主菜单存档图标**：右上角圆形软盘按钮，没进游戏也能先管理存档\n- **删除有二次确认**：点「删除此档」先变红提示，再点一次才真删；支持**批量管理**（当前模式存档可「全选」「反选」，多选后「删除所选」）\n- **保存并退出到主菜单**：游戏内一键存档后直接回主菜单（ESC 里的开门图标按钮，可在「界面」里关掉）\n- **ESC 暂停菜单的圆形存档按钮**：白线圆环 + 软盘图标，点一下打开独立存档窗口，弹出动画与原生按钮一致\n- **独立存档窗口**：借用游戏设置窗口的外壳（边框/返回按钮原生），隐藏分页栏与「重置为默认」，内容就是存档页\n- **设置页可折叠 + 原版控件**：行为 / 存档标记 / 其它 / 界面 分区可折叠，开关是右侧复选框、间隔是数字框、语言是一行一种的列表\n- **10 种界面语言**：简体中文 / 繁體中文 / English / 日本語 / 한국어 / Русский / Deutsch / Français / Español / Português，默认「跟随游戏」；点「语言」行会展开一长条选项 + **搜索框**（可输入中文 / 英文 / 本地名筛），选完即时切换\n- **游戏内直接读档**：解除暂停 → 回主菜单 → 铺档 → 继续，回到该层开头\n- **沙盒档 / 实机档双向隔离**：沙盒里只看得到沙盒档，反之亦然，跨模式读取会被拒绝\n- **QoL Unknown 兼容**：QoL 接管世界种子时按它的 provider 记录与还原，菜单里多出的存档入口跟 QoL 布局对齐\n- **联机兼容**：把 [CasualtiesTogether](https://thunderstore.io/c/casualties-unknown/p/CasualtiesTogether/CasualtiesTogether/) 的 `mp_save\\`（每个玩家的 `STEAM_<id>\\save.sv`、`mp_rules.json`）整目录收进槽里\n- **覆盖前自动留上一档**，可一键回滚\n- **所有开关都能在游戏里改**（存档页 →「存档选项与设置 ▸」独立子页），改完立即写盘，下次启动保持\n- **控制台命令**，方便脚本化\n\n### 项目结构\n\n```\nsrc/\n  Plugin.cs   Log.cs            入口 / 配置项 / 动作（存·读·读档流程）\n  Core/      Paths Lang LangTable Icons Sandbox Ui FsUtil\n  Slots/     SlotMeta SlotStore SlotBackup SaveProbe\n  Ui/        SaveWindow SavePage(.Rows/.Slots/.Options) MenuButton PauseButton\n  Game/      ContinueFix Patches（热键 + 控制台命令）\n```\n\n### 安装\n\n需要 **BepInEx 5.4.23.x**（`netstandard2.1`）。\n\n- **Thunderstore**：[**SuzuAy-SaveManager**](https://thunderstore.io/c/casualties-unknown/p/SuzuAy/SaveManager/)（社区 Casualties: Unknown）\n- **Gale**：Gale 是 Thunderstore 客户端，在 Mods 页搜 `SaveManager` 即可（或直接装上面的包）\n- **手动**：\n\n```\n<游戏目录>\\BepInEx\\plugins\\SaveManager\\SaveManager.dll\n```\n\n启动后 `BepInEx\\LogOutput.log` 里应能看到 `设置页已注册「存档」分页`。\n\n### 使用\n\n| 键 | 作用 |\n|---|---|\n| `F5` | 存档到新槽（自动命名） |\n| `F8` | 打开设置 →「存档」分页（游戏内会先自动暂停） |\n| `F9` | 读最近一档（按当前模式取） |\n\n也可以走原生路径：`Esc` 暂停 → 设置 → 点「存档」。\n\n存档页布局：\n\n```\n┌──────────────┬──────────────────────────────────────────┐\n│ ＋ 新建存档   │ 已选：2026-11-22_1534_D1                 │\n│ 读取最近一档  │ ┌ 新名字 ──────────────────────────────┐ │\n│ 打开文件夹    │ └──────────────────────────────────────┘ │\n│ 读取此档      │ 共 4 档（无上限，按时间倒序）             │\n│ 回滚上一档    │ ▶ 2026-11-22_1621_D1  D1 · 0m28s · 4件 · 联机 │\n│ 删除此档      │   2026-11-22_1610_D1  D1 · 1m22s · 0件 · 沙盒 │\n│ 存档设置 ▸    │   …（右侧列表可滚轮/拖拽滚动）            │\n└──────────────┴──────────────────────────────────────────┘\n```\n\n控制台命令：\n\n```\ncssave [名字]      存一个新槽（不写名字=自动命名）\ncslots             列出所有槽\ncsload <槽名>      读这个槽（回主菜单流程）\ncsslots            打开设置里的「存档」分页\ncsdir              打开存档目录\ncsdel <槽名>       删除\ncsrename <旧> <新>  改名\ncsrollback <槽名>   回滚到该槽的 backup/\ncsexport <槽名>     把槽铺成游戏当前的 save.sv\n```\n\n### 存档放在哪\n\n```\n%USERPROFILE%\\AppData\\LocalLow\\Orsoniks\\CasualtiesUnknown\\SaveSlots\\\n  <槽名>\\\n    meta.json     元数据（时间/层数/存活/角色/件数/模式/沙盒/作弊/玩家）\n    save.sv       单人存档（原版格式，gzip + JSON）\n    mp\\           联机存档（存在时才有）\n    backup\\       覆盖同名槽之前的上一档\n```\n\n不进游戏换档：\n\n1. 关掉游戏\n2. `SaveSlots\\<槽名>\\save.sv` 覆盖到 `...\\Orsoniks\\CasualtiesUnknown\\save.sv`\n3. 联机档：`SaveSlots\\<槽名>\\mp\\` 整个覆盖到 `...\\CasualtiesUnknown\\mp_save\\`\n4. 开游戏 → 主菜单点「继续」\n\n### 配置\n\n`BepInEx\\config\\suzuay.savemanager.cfg`（也能在游戏「存档设置」子页改，重启后保持）\n\n| 键 | 默认 | 说明 |\n|---|---|---|\n| `ExperimentalInGameLoad` | `true` | 游戏内直接读档 |\n| `AutoSave.Enabled` / `Minutes` | `false` / `5` | 定时自动存档 |\n| `MarkCheatedSave` | `false` | 存档标记 cheated（成就关闭到重启） |\n| `SandboxNoCheatMark` | `true` | 沙盒里不标作弊 |\n| `AllowInMultiplayer` | `true` | 联机时允许存读档 |\n| `KeepLastBackup` | `true` | 覆盖同名槽前保留上一档 |\n| `BypassTutorialGate` | `true` | 没做完基础教程也能读档 |\n| `SlotRootOverride` | 空 | 自定义存档根目录 |\n| `QuickSave` / `QuickLoad` / `Panel` | `F5` / `F9` / `F8` | 键位 |\n\n### 已知限制\n\n1. **地图还原只在独立种子模式内保证**：原版 `save.sv` 不存地图布局，SM 用独立种子重建同一张图（已实机逐格比对地形与液体）。跟随原版生成时仍会每层重新随机。\n2. **深度 ≥ 9（WHERE WE MUST REACH 及之后）**：原版不许存档，本插件绕过控制台检查直接调 `SaveGame()`，但读回来是否正常未验证，别在终点层存\n3. **联机**：只负责整目录搬运 `mp_save\\`，多人局细节取决于 CasualtiesTogether 本身\n4. **成就**：`MarkCheatedSave` 默认关；打开后按原版语义「成就关闭到重启」\n\n### 兼容性\n\n| 项 | 版本 |\n|---|---|\n| 游戏 | Casualties Unknown（Unity **2022.3.62f3**，Mono） |\n| BepInEx | 5.4.23.x（`netstandard2.1`） |\n| HarmonyX | 随 BepInEx 一起（`0Harmony.dll`） |\n| 联机模组 | CasualtiesTogether（`mp_save\\` 格式） |\n| 种子模组 | QoL Unknown（`Jimmyking-QoL_Unknown`，provider = QoL 时按它还原） |\n\n### 构建\n\n```powershell\ngit clone https://github.com/SuzuAy/SaveManager\ncd SaveManager\nCopy-Item local.props.example local.props   # 填自己的游戏路径\ndotnet build SaveManager.csproj -c Release\n```\n\n`local.props` 填两个路径：`GameRoot`（游戏根目录，含 `CasualtiesUnknown_Data\\Managed`）、`GaleProfileBepInEx`（BepInEx 目录，含 `core\\` 与 `plugins\\`）。编完自动把 DLL 拷到 `plugins\\SaveManager\\`。\n\n也可以直接命令行覆盖：\n\n```powershell\ndotnet build -c Release -p:GameRoot=\"D:\\Games\\Casualties Unknown\" -p:GaleProfileBepInEx=\"D:\\Games\\Casualties Unknown\\BepInEx\"\n```\n\n---\n\n## English\n\n### What it is\n\nVanilla *Casualties Unknown* keeps a single resume point (`save.sv`) and **deletes it once you load it**. SM snapshots every save into its own folder: press `F5` anytime, unlimited slots, and open the standalone slot window from the main-menu icon, the round ESC button or `F8` to load any of them. In independently seeded mode the same slot rebuilds the same map every time — layer, terrain and fluid all come back as they were saved. The UI is built from the game's own prefabs and ships in 10 languages.\n\nWorks alongside **[QoL Unknown](https://thunderstore.io/c/casualties-unknown/p/Jimmyking/QoL_Unknown/)** and **[CasualtiesTogether](https://thunderstore.io/c/casualties-unknown/p/CasualtiesTogether/CasualtiesTogether/)**: when QoL owns world seeding, its provider is recorded and restored, and multiplayer saves take the whole `mp_save\\` folder with them.\n\n### Features\n\n- **Unlimited slots**, auto-named (`2026-11-22_1534_D1`)\n- **Save anytime in-game** with `F5`\n- **Standalone save window** (not a settings tab): main-menu icon, round ESC buttons and `F8` all open it; left action column + scrollable slot list\n- **Batch management** with select-all / invert-selection and two-step delete confirmation\n- **In-game load**: unpause → main menu → restore files → continue\n- **Same map every reload** (independently seeded mode): layer depth and the full fluid grid are stored with the slot\n- **Sandbox / normal saves are isolated** from each other; cross-loading is refused\n- **QoL Unknown aware**: when QoL owns world seeding, its provider is recorded with the slot and restored on load\n- **Multiplayer aware**: captures the whole `mp_save\\` folder used by [CasualtiesTogether](https://thunderstore.io/c/casualties-unknown/p/CasualtiesTogether/CasualtiesTogether/) (per-player `STEAM_<id>\\save.sv`, `mp_rules.json`)\n- **Keeps the previous version** of a slot before overwriting; one-click rollback\n- **All options editable in-game** (Save → \"Save options ▸\" sub-page) and persisted to the config\n- **10 UI languages**: 简体中文 · 繁體中文 · English · 日本語 · 한국어 · Русский · Deutsch · Français · Español · Português, default \"Follow game\"; pick one in the Interface section, it applies instantly\n- **Console commands** for scripting\n\n### Install\n\nRequires **BepInEx 5.4.23.x** (`netstandard2.1`).\n\n- **Thunderstore**: [**SuzuAy-SaveManager**](https://thunderstore.io/c/casualties-unknown/p/SuzuAy/SaveManager/) (community Casualties: Unknown)\n- **Gale**: Gale *is* a Thunderstore client — search `SaveManager` on the Mods page\n- **Manual**: drop the DLL at `<GameDir>\\BepInEx\\plugins\\SaveManager\\SaveManager.dll`\n\n### Keys\n\n`F5` save · `F8` open the Save tab · `F9` load the most recent slot of the current mode\n\n```\ncssave [name]   cslots   csload <slot>   csslots   csdir\ncsdel <slot>    csrename <old> <new>    csrollback <slot>    csexport <slot>\n```\n\n### Save location\n\n```\n%USERPROFILE%\\AppData\\LocalLow\\Orsoniks\\CasualtiesUnknown\\SaveSlots\\<slot>\\\n    meta.json   save.sv   mp\\   backup\\\n```\n\nTo swap a slot outside the game: copy `<slot>\\save.sv` over `...\\CasualtiesUnknown\\save.sv` (and `<slot>\\mp\\` over `...\\CasualtiesUnknown\\mp_save\\` for multiplayer saves), then launch the game and press Continue.\n\n### Known limitations\n\n1. **Map reconstruction is only guaranteed in independently seeded mode** — vanilla saves carry no map layout, so SM rebuilds the map from its own seed (terrain and fluid compared cell by cell in game). With vanilla generation each layer is randomised again.\n2. Depth ≥ 9 layers cannot be saved in vanilla; this mod bypasses that check but loading such a save is untested\n3. Multiplayer handling is limited to copying `mp_save\\`; the rest is up to CasualtiesTogether\n4. `MarkCheatedSave` is off by default; enabling it disables achievements until restart\n\n---\n\n## License\n\n**MIT License, Copyright (c) 2026 SuzuAy.** The full, legally binding text is in [LICENSE](LICENSE); the summary below is only a convenience and the LICENSE file wins.\n\n**You may** use, copy, modify, merge, publish, distribute, sublicense and/or sell copies of the software; use it in videos, modpacks and on servers, commercial or not.\n\n**You must** keep the copyright notice and this permission notice in all copies or substantial portions of the software.\n\n**No warranty** — the software is provided *as is*, without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose and non-infringement. In no event shall the authors be liable for any claim, damages or other liability arising from the software or its use.\n\n**Scope & third parties** — this repository contains only original plugin source code. It does **not** ship, unpack or redistribute the game, BepInEx, HarmonyX, Unity, TextMeshPro or any other third-party asset; those are referenced at compile time only.\n\n**No affiliation** — SM is an unofficial fan-made mod. It is not affiliated with, endorsed by, or supported by the developers or publishers of *Casualties Unknown*, Thunderstore, Gale, or the CasualtiesTogether mod.\n\n**Your risk** — save files and mods can fail. Back up your saves (`%LocalLow%\\Orsoniks\\CasualtiesUnknown\\`) before using save-manipulating tools.",
         "Author": "SuzuAy",
         "Links": {
-            "Icon": "https://ccdn.thunderstore.io/live/repository/icons/SuzuAy-SaveManager-0.4.6.png",
+            "Icon": "https://ccdn.thunderstore.io/live/repository/icons/SuzuAy-SaveManager-0.7.4.png",
             "Thunderstore": "https://thunderstore.io/c/casualties-unknown/p/SuzuAy/SaveManager/",
             "Website": "https://github.com/SuzuAy/SaveManager"
         },
-        "DownloadUrl": "https://thunderstore.io/package/download/SuzuAy/SaveManager/0.4.6/",
+        "DownloadUrl": "https://thunderstore.io/package/download/SuzuAy/SaveManager/0.7.4/",
         "ThunderstoreFullName": "SuzuAy-SaveManager",
-        "Uuid4": "874cc2cd-afa8-408a-84d8-975f59c3f030",
+        "Uuid4": "1d386c60-890c-40bf-81a1-f1694a62ad39",
         "SourceName": "Thunderstore",
         "ContainsAdultContent": false,
-        "LastUpdated": "2026-11-22T14:56:35.395796Z",
+        "LastUpdated": "2026-12-01T15:13:10.119167Z",
         "ReleaseDate": "2026-11-22T10:12:50.916466Z",
-        "SHA256": "2d952d8a2d36f8930e97c823b968d17c7f142acfb91eaa89f05f08bf900a3bf6",
-        "FileSizeBytes": 39594,
+        "SHA256": "40aa8dd4549709cde8ddaf07db511ec7cca7058823e58951ba19dacde5f37039",
+        "FileSizeBytes": 87381,
         "dllSHA256s": {
-            "SaveManager.dll": "6afeb85347014b03719591e7ebb05af2d2c673ffd690ea10bfd5ff3642b10188"
+            "SaveManager.dll": "6164ad6b5667711f3955952dcdff5d49a54280ec3d2f3e6de1d75cef27735524"
         },
-        "downloadsSinceLatestVersion": 2,
+        "downloadsSinceLatestVersion": 43,
         "Dependencies": [
             "BepInEx-BepInExPack-5.4.2305"
         ],
@@ -1103,71 +1205,80 @@
             {
                 "Version": "0.4.6",
                 "Changelog": "## 0.4.6\n\n- **修「存档页和原版「画面」设置行叠在一起」**：`SettingsMenu.Start` 会先渲染默认的 Video 分页行，独立窗口里之前没清掉 ⇒ 现在进窗前把 `spawnedSettings`（反射）与 `content` 下的残留子物体一并销毁\n- 日志新增 `存档窗口：已清空原版设置行`"
+            },
+            {
+                "Version": "0.7.4",
+                "Changelog": "## 0.7.4 — 双语日志\n\n### 新增 / Added\n- 变更日志改为中英双语，并按「新增 / 修复 / 优化」重新整理。\n- Changelog is now bilingual and reorganised into Added / Fixed / Improved sections.\n\n> 无功能变更，仅打包内容（Thunderstore 的日志随版本走，所以发一个新版本）。\n> No functional changes; package contents only, because Thunderstore ships the changelog with each version."
             }
         ],
         "dllNames": [
             "SaveManager.dll"
         ],
-        "dllVersion": "0.4.6",
+        "dllVersion": "0.7.3",
         "dllVersions": {
-            "SaveManager.dll": "0.4.6"
+            "SaveManager.dll": "0.7.3"
         },
         "Statistics": {
-            "TotalDownloads": 16,
+            "TotalDownloads": 416,
             "Rating": 0
         },
         "Images": [
-            "https://ccdn.thunderstore.io/live/repository/icons/SuzuAy-SaveManager-0.4.6.png"
+            "https://ccdn.thunderstore.io/live/repository/icons/SuzuAy-SaveManager-0.7.4.png"
         ],
         "tags": []
     },
     {
         "Id": "thunderstore-Turianel_mod_team-CasualtiesPrepared",
         "Name": "CasualtiesPrepared",
-        "Version": "1.1.0",
-        "bepinexVersion": "1.1.0",
+        "Version": "1.2.0",
+        "bepinexVersion": "1.2.0",
         "bepinexPlugins": {
-            "com.casprepared.loadout": "1.1.0"
+            "com.casprepared.loadout": "1.2.0"
         },
         "Summary": "Addon for Casualties: Together loadout menu once per campaign.",
-        "Description": "#### **PREPARE YOURSELF, LITTLE FRIEND!**\n\n##### **What is it?**\n\n**Addon for CU multiplayer mod (Casualties: Together). After spawning, each player gets a loadout menu once per campaign. They pick items within a budget, and the game delivers them in a temporary supply crate.**\n\n##### **How to install?**\n\nInstall with a mod manager, or unpack the CasPrepared folder into /bepinex/plugins.\n\nThe host and every player need the same CasPrepared version. A player with another version sees the host as having no mod.\n\n##### **Main features**\n\n* Loadout menu. Searchable item catalog with categories, a selection list, the budget and the loadout cost. The Spawn button is blocked when the cost exceeds the budget.\n* Presets. Save loadouts under your own names and load them in one click. Each preset shows its cost at the current host's prices.\n* Prices. Each item costs its trader price times a host-adjustable multiplier (default 1.0).\n* Item rules. The host can set custom prices, hide items and add items that traders do not sell. Players get the rules automatically.\n* Host-authoritative. Every purchase is a request to the host over Casualties: Together. The host validates it and spawns the items at the player's position.\n* Supply crate. Items arrive in a temporary crate that cannot be carried or worn. It decays after 5 minutes by default, and its contents drop on the floor.\n* Once per campaign. The host records players by SteamID, and the records are saved with the campaign.\n* Spawn window. The menu closes after a time limit (can be turned off) or when the player moves too far from the spawn point.\n* Achievements stay enabled.\n* Server settings toggle. A checkbox in Together's Server settings turns the mod on or off.\n\n##### **Console commands**\n\nAll commands go through one console command: casprep \\[command] \\[value]. Tab completes command names and item ids. casprep help lists everything.\n\n|Command|Description|\n|-|-|\n|casprep menu|Open or close the loadout menu (default key F6)|\n|casprep enable \\[on/off]|Turn the mod on or off for sessions you host|\n|casprep budget \\[n]|Loadout budget per player (default 100)|\n|casprep mult \\[x]|Price multiplier (default 1.0)|\n|casprep window \\[sec/off]|Seconds the menu stays available after spawn; 0 or off removes the limit (default 300)|\n|casprep radius \\[tiles]|Maximum distance from spawn before the menu closes (default 100)|\n|casprep cratetime \\[sec]|Supply crate lifetime (default 300)|\n|casprep status|Show settings and list players with their loadout state|\n|casprep reset \\[player/all]|Let a player pick a loadout again|\n|casprep cheats|Show whether cheat rules allow casprep giveloadout|\n|casprep giveloadout \\[player]|Open the menu again; needs sv\\_cheats (and AllowClientCheatCommands for clients)|\n|casprep setprice \\[item] \\[price]|Custom base price per unit, before the multiplier|\n|casprep resetprice \\[item/all]|Back to the trader price|\n|casprep ban \\[item]|Hide an item from the list|\n|casprep unban \\[item/all]|Show a hidden item again|\n|casprep additem \\[item] \\[price]|Add an item that traders do not sell|\n|casprep removeitem \\[item]|Remove an added item|\n|casprep items|List custom prices, hidden and added items|\n\nSettings are locked during a running campaign unless sv\\_cheats is on.\n\n##### **Requirements**\n\nBepInEx\n\nCUCoreLib\n\nCasualties: Together\n\n##### **Special thanks to:**\n\nOrsoniks For such awesome game;\n\nCU:Together and CUCoreLib devs For letting us playing with friends.",
+        "Description": "#### **PREPARE YOURSELF, LITTLE FRIEND!**\n\n##### **What is it?**\n\n**Addon for CU multiplayer mod (Casualties: Together). After spawning, each player gets a loadout menu once per campaign. They pick items within a budget, and the game delivers them in a temporary supply crate.**\n\n##### **How to install?**\n\nInstall with a mod manager, or unpack the CasPrepared folder into /bepinex/plugins.\n\nThe host and every player need the same CasPrepared version (1.2 does not work with 1.1). A player with another version sees the host as having no mod.\n\n##### **Main features**\n\n* Loadout menu. Searchable item catalog with categories, a selection list, the budget and the loadout cost. The Spawn button is blocked when the cost exceeds the budget.\n* Presets. Save loadouts under your own names and load them in one click. Each preset shows its cost at the current host's prices.\n* Prices. Each item costs its trader price times a host-adjustable multiplier (default 1.0).\n* Item rules. The host can set custom prices, hide items and add items that traders do not sell. Players get the rules automatically.\n* Item list editor. EDIT in the loadout window (host with sv\\_cheats on, or the sandbox): hide and show items, set prices, add items, hide everything to build a list from scratch, import and export lists.\n* Settings menu. Every setting has a row in the game's settings menu (CasPrepared tab).\n* Random item condition (optional). Items arrive worn, sometimes wet, with magazines and bottles partly filled.\n* Quickstart support. A run that starts deeper (QoL Unknown's Quickstart) gives every player a random crate worth the budget.\n* Every N layers (optional). The menu opens again every N layers with its own budget.\n* Updates. A notice in the main menu when a new version is out (mod managers: update there).\n* Host-authoritative. Every purchase is a request to the host over Casualties: Together. The host validates it and spawns the items at the player's position.\n* Supply crate. Items arrive in a temporary crate that cannot be carried or worn. It decays after 5 minutes by default, and its contents drop on the floor.\n* Once per campaign. The host records players by SteamID, and the records are saved with the campaign.\n* Spawn window. The menu closes after a time limit (can be turned off) or when the player moves too far from the spawn point.\n* Achievements stay enabled.\n* Server settings toggle. A checkbox in Together's Server settings turns the mod on or off.\n\n##### **Console commands**\n\nAll commands go through one console command: casprep \\[command] \\[value]. Tab completes command names and item ids. casprep help lists everything.\n\n|Command|Description|\n|-|-|\n|casprep menu|Open or close the loadout menu (default key F6)|\n|casprep enable \\[on/off]|Turn the mod on or off for sessions you host|\n|casprep budget \\[n]|Loadout budget per player (default 100)|\n|casprep mult \\[x]|Price multiplier (default 1.0)|\n|casprep window \\[sec/off]|Seconds the menu stays available after spawn; 0 or off removes the limit (default 300)|\n|casprep radius \\[tiles]|Maximum distance from spawn before the menu closes (default 100)|\n|casprep cratetime \\[sec]|Supply crate lifetime (default 300)|\n|casprep status|Show settings and list players with their loadout state|\n|casprep reset \\[player/all]|Let a player pick a loadout again|\n|casprep cheats|Show whether cheat rules allow casprep giveloadout|\n|casprep giveloadout \\[player]|Open the menu again; needs sv\\_cheats (and AllowClientCheatCommands for clients)|\n|casprep update \\[check/install]|Look for a new release, or download and install it|\n|casprep setprice \\[item] \\[price]|Custom base price per unit, before the multiplier|\n|casprep resetprice \\[item/all]|Back to the trader price|\n|casprep ban \\[item/all]|Hide an item; all hides every trader item|\n|casprep unban \\[item/all]|Show a hidden item again; all shows every item|\n|casprep additem \\[item] \\[price]|Add an item that traders do not sell|\n|casprep removeitem \\[item]|Remove an added item|\n|casprep items|List custom prices, hidden and added items|\n|casprep provider \\[casprepared/starterkits]|With Starter Kits installed: which mod gives the starting items|\n|casprep skphysical \\[on/off]|With Starter Kits installed: let it apply traits and body while CasPrepared gives the items|\n\nSettings are locked during a running campaign unless sv\\_cheats is on.\n\n##### **Starter Kits compatibility**\n\nWorks together with Starter Kits by McShootUrFace. In multiplayer each mod works only when the host has it. With both on the host, the host decides who gives the items, and whether Starter Kits may still apply traits and body. Needs Starter Kits 1.2.0 or newer.\n\n##### **Requirements**\n\nBepInEx\n\nCUCoreLib\n\nCasualties: Together\n\n##### **Special thanks to:**\n\nOrsoniks For such awesome game;\n\nCU:Together and CUCoreLib devs For letting us playing with friends.",
         "Author": "Turianel_mod_team",
         "Links": {
-            "Icon": "https://ccdn.thunderstore.io/live/repository/icons/Turianel_mod_team-CasualtiesPrepared-1.1.0.png",
+            "Icon": "https://ccdn.thunderstore.io/live/repository/icons/Turianel_mod_team-CasualtiesPrepared-1.2.0.png",
             "Thunderstore": "https://thunderstore.io/c/casualties-unknown/p/Turianel_mod_team/CasualtiesPrepared/",
             "Website": "https://github.com/Turianel/Casualties-Prepared"
         },
-        "DownloadUrl": "https://thunderstore.io/package/download/Turianel_mod_team/CasualtiesPrepared/1.1.0/",
+        "DownloadUrl": "https://thunderstore.io/package/download/Turianel_mod_team/CasualtiesPrepared/1.2.0/",
         "ThunderstoreFullName": "Turianel_mod_team-CasualtiesPrepared",
-        "Uuid4": "0bdb162a-145f-45d2-8a2a-faf257544f26",
+        "Uuid4": "44253c50-52f9-4d50-9fdd-33d8fbde5b80",
         "SourceName": "Thunderstore",
         "ContainsAdultContent": false,
-        "LastUpdated": "2026-11-25T03:40:30.688021Z",
+        "LastUpdated": "2026-12-01T14:08:03.444495Z",
         "ReleaseDate": "2026-11-20T20:59:01.155856Z",
-        "SHA256": "e2809266540b3bda585e295c9bb9f734b1576b5a96206c7766716b210fb2bdca",
-        "FileSizeBytes": 80284,
+        "SHA256": "68891789e79d4e00aa31fe45a04303a6fb94b0d77fac231fc30033b00a5adfe4",
+        "FileSizeBytes": 100083,
         "dllSHA256s": {
-            "CasPrepared.dll": "834ef25dcce15d6831d9c91b5848d98eae7ea873de7bd53869e8345c9c1dbd74"
+            "CasPrepared.dll": "3ff88124ba096c8b3fca874b0c7302bb2d0a275505bfa5e580b5b9dddf3e610c"
         },
-        "downloadsSinceLatestVersion": 2,
+        "downloadsSinceLatestVersion": 15,
         "Dependencies": [
             "BepInEx-BepInExPack-5.4.2305",
             "CasualtiesTogether-CasualtiesTogether-5.5.4"
         ],
-        "Changelogs": [],
+        "Changelogs": [
+            {
+                "Version": "1.2.0",
+                "Changelog": "## 1.2.0\n\n- Settings tab in the game's settings menu.\n- Item list editor in the loadout window (host with sv_cheats, sandbox, or a single-player run with cheats): hide and show items, change prices, add items traders don't sell. Lists can be exported and imported.\n- Random item condition (optional): durability, wetness, ammo and liquid levels.\n- (Requested Feature) QoL Unknown Quickstart support: a random crate within the budget appears under your feet.\n- (Requested Feature) Resupply every N layers (optional), with its own budget.\n- Updates from inside the game.\n- Slightly larger windows for translations and readability.\n- Russian and Simplified Chinese translations.\n- Starter Kits 1.2.0+ compatibility: choose which mod gives the starting items.\n- Multiplayer: everyone needs 1.2.\n- Fix: the mod no longer depends on BepInEx's HideManagerGameObject setting."
+            }
+        ],
         "dllNames": [
             "CasPrepared.dll"
         ],
-        "dllVersion": "1.1.0",
+        "dllVersion": "1.2.0",
         "dllVersions": {
-            "CasPrepared.dll": "1.1.0"
+            "CasPrepared.dll": "1.2.0"
         },
         "Statistics": {
-            "TotalDownloads": 151,
-            "Rating": 0
+            "TotalDownloads": 337,
+            "Rating": 1
         },
         "Images": [
-            "https://ccdn.thunderstore.io/live/repository/icons/Turianel_mod_team-CasualtiesPrepared-1.1.0.png"
+            "https://ccdn.thunderstore.io/live/repository/icons/Turianel_mod_team-CasualtiesPrepared-1.2.0.png"
         ],
         "tags": [
             "Mods",
@@ -1177,49 +1288,54 @@
     {
         "Id": "thunderstore-Turianel_mod_team-CasualtiesPreparedStandalone",
         "Name": "CasualtiesPreparedStandalone",
-        "Version": "1.1.0",
-        "bepinexVersion": "1.1.0",
+        "Version": "1.2.0",
+        "bepinexVersion": "1.2.0",
         "bepinexPlugins": {
-            "com.casprepared.standalone": "1.1.0"
+            "com.casprepared.standalone": "1.2.0"
         },
         "Summary": "Single-player loadout menu once per run. No Casualties: Together needed.",
-        "Description": "#### **PREPARE YOURSELF, LITTLE FRIEND!**\n\n##### **What is it?**\n\n**Single-player version of Casualties: Prepared. After spawning in a new run, you get a loadout menu once per run. Pick items within a budget, and the game delivers them in a temporary supply crate.**\n\n##### **How to install?**\n\nInstall with a mod manager, or unpack the CasPreparedStandalone folder into /bepinex/plugins.\n\nDo not install it together with the multiplayer version of CasPrepared: remove /bepinex/plugins/CasPrepared first.\n\n##### **Main features**\n\n* Loadout menu. Searchable item catalog with categories, a selection list, the budget and the loadout cost. The Spawn button is blocked when the cost exceeds the budget.\n* Presets. Save loadouts under your own names and load them in one click.\n* Prices. Each item costs its trader price times an adjustable multiplier (default 1.0).\n* Item rules. Set custom prices, hide items and add items that traders do not sell.\n* Supply crate. Items arrive in a temporary crate that cannot be carried or worn. It decays after 5 minutes by default, and its contents drop on the floor.\n* Once per run. The record is saved with the run, so reloading does not give a second loadout.\n* Spawn window. No time limit: the menu closes when you move too far from the spawn point or die.\n* On/off switch on the character select screen.\n* Achievements stay enabled.\n* No Casualties: Together needed.\n\n##### **Console commands**\n\nAll commands go through one console command: casprep \\[command] \\[value]. Tab completes command names and item ids. casprep help lists everything.\n\n|Command|Description|\n|-|-|\n|casprep menu|Open or close the loadout menu (default key F6)|\n|casprep enable \\[on/off]|Turn the mod on or off (main menu only)|\n|casprep budget \\[n]|Loadout budget (default 100)|\n|casprep mult \\[x]|Price multiplier (default 1.0)|\n|casprep radius \\[tiles]|Maximum distance from spawn before the menu closes (default 100)|\n|casprep cratetime \\[sec]|Supply crate lifetime (default 300)|\n|casprep status|Show settings and the loadout state of this run|\n|casprep setprice \\[item] \\[price]|Custom base price per unit, before the multiplier|\n|casprep resetprice \\[item/all]|Back to the trader price|\n|casprep ban \\[item]|Hide an item from the list|\n|casprep unban \\[item/all]|Show a hidden item again|\n|casprep additem \\[item] \\[price]|Add an item that traders do not sell|\n|casprep removeitem \\[item]|Remove an added item|\n|casprep items|List custom prices, hidden and added items|\n\nSettings and item rules can be changed only outside a run.\n\n##### **Requirements**\n\nBepInEx\n\nCUCoreLib\n\n##### **Special thanks to:**\n\nOrsoniks For such awesome game;\n\nCUCoreLib devs For the modding library.",
+        "Description": "#### **PREPARE YOURSELF, LITTLE FRIEND!**\n\n##### **What is it?**\n\n**Single-player version of Casualties: Prepared. After spawning in a new run, you get a loadout menu once per run. Pick items within a budget, and the game delivers them in a temporary supply crate.**\n\n**The standalone build is frozen: it gets compatibility updates only. For richer single-player starts (traits, body, kit editor), try Starter Kits by McShootUrFace.**\n\n##### **How to install?**\n\nInstall with a mod manager, or unpack the CasPreparedStandalone folder into /bepinex/plugins.\n\nDo not install it together with the multiplayer version of CasPrepared: remove /bepinex/plugins/CasPrepared first.\n\n##### **Main features**\n\n* Loadout menu. Searchable item catalog with categories, a selection list, the budget and the loadout cost. The Spawn button is blocked when the cost exceeds the budget.\n* Presets. Save loadouts under your own names and load them in one click.\n* Prices. Each item costs its trader price times an adjustable multiplier (default 1.0).\n* Item rules. Set custom prices, hide items and add items that traders do not sell.\n* Item list editor. EDIT in the loadout window (sandbox, or a run after using cheats): hide and show items, set prices, add items, hide everything, import and export lists.\n* Settings menu. Every setting has a row in the game's settings menu (CasPrepared tab).\n* Random item condition (optional), Quickstart support (random crate when the run starts deeper), and a new purchase every N layers (optional).\n* Updates. A notice in the main menu when a new version is out.\n* Supply crate. Items arrive in a temporary crate that cannot be carried or worn. It decays after 5 minutes by default, and its contents drop on the floor.\n* Once per run. The record is saved with the run, so reloading does not give a second loadout.\n* Spawn window. No time limit: the menu closes when you move too far from the spawn point or die.\n* Switch on the character select screen: on/off, or with Starter Kits installed, who gives the items (CasPrepared items can be combined with Starter Kits traits and body; needs Starter Kits 1.2.0 or newer).\n* Achievements stay enabled.\n* No Casualties: Together needed.\n\n##### **Console commands**\n\nAll commands go through one console command: casprep \\[command] \\[value]. Tab completes command names and item ids. casprep help lists everything.\n\n|Command|Description|\n|-|-|\n|casprep menu|Open or close the loadout menu (default key F6)|\n|casprep enable \\[on/off]|Turn the mod on or off (main menu only)|\n|casprep budget \\[n]|Loadout budget (default 100)|\n|casprep mult \\[x]|Price multiplier (default 1.0)|\n|casprep radius \\[tiles]|Maximum distance from spawn before the menu closes (default 100)|\n|casprep cratetime \\[sec]|Supply crate lifetime (default 300)|\n|casprep status|Show settings and the loadout state of this run|\n|casprep setprice \\[item] \\[price]|Custom base price per unit, before the multiplier|\n|casprep resetprice \\[item/all]|Back to the trader price|\n|casprep ban \\[item/all]|Hide an item; all hides every trader item|\n|casprep unban \\[item/all]|Show a hidden item again; all shows every item|\n|casprep additem \\[item] \\[price]|Add an item that traders do not sell|\n|casprep removeitem \\[item]|Remove an added item|\n|casprep items|List custom prices, hidden and added items|\n|casprep update \\[check/install]|Look for a new release, or download and install it|\n|casprep provider \\[casprepared/starterkits]|With Starter Kits installed: which mod gives the starting items|\n|casprep skphysical \\[on/off]|With Starter Kits installed: let it apply traits and body while CasPrepared gives the items|\n\nSettings and item rules can be changed only outside a run.\n\n##### **Requirements**\n\nBepInEx\n\nCUCoreLib\n\n##### **Special thanks to:**\n\nOrsoniks For such awesome game;\n\nCUCoreLib devs For the modding library.",
         "Author": "Turianel_mod_team",
         "Links": {
-            "Icon": "https://ccdn.thunderstore.io/live/repository/icons/Turianel_mod_team-CasualtiesPreparedStandalone-1.1.0.png",
+            "Icon": "https://ccdn.thunderstore.io/live/repository/icons/Turianel_mod_team-CasualtiesPreparedStandalone-1.2.0.png",
             "Thunderstore": "https://thunderstore.io/c/casualties-unknown/p/Turianel_mod_team/CasualtiesPreparedStandalone/",
             "Website": "https://github.com/Turianel/Casualties-Prepared"
         },
-        "DownloadUrl": "https://thunderstore.io/package/download/Turianel_mod_team/CasualtiesPreparedStandalone/1.1.0/",
+        "DownloadUrl": "https://thunderstore.io/package/download/Turianel_mod_team/CasualtiesPreparedStandalone/1.2.0/",
         "ThunderstoreFullName": "Turianel_mod_team-CasualtiesPreparedStandalone",
-        "Uuid4": "4e5f189a-018c-4c9c-8e71-eeafd77767c0",
+        "Uuid4": "87dd4a3d-ad9e-4498-827d-ff5df4f73dcb",
         "SourceName": "Thunderstore",
         "ContainsAdultContent": false,
-        "LastUpdated": "2026-11-25T03:40:41.258784Z",
+        "LastUpdated": "2026-12-01T14:08:29.446711Z",
         "ReleaseDate": "2026-11-21T20:13:30.432933Z",
-        "SHA256": "f23da19404dd6efdca99c083335fdea00fb752f1b829317ece6f7d5e78ef6436",
-        "FileSizeBytes": 71528,
+        "SHA256": "e1b8a9bd45f57ac67ab5323d1cf197a97bec5f02ce1c1fb7dfd82e8bf0c4bf12",
+        "FileSizeBytes": 92379,
         "dllSHA256s": {
-            "CasPreparedStandalone.dll": "01ea4b4461959589f69883300e51cc7043073f629b4eb0633a40b3508d3eb606"
+            "CasPreparedStandalone.dll": "b570212349ee3870777b17a9986fa9635c38b45447cb2868f74cd1168fe21e7c"
         },
-        "downloadsSinceLatestVersion": 0,
+        "downloadsSinceLatestVersion": 13,
         "Dependencies": [
             "BepInEx-BepInExPack-5.4.2305"
         ],
-        "Changelogs": [],
+        "Changelogs": [
+            {
+                "Version": "1.2.0",
+                "Changelog": "## 1.2.0\n\n- Settings tab in the game's settings menu.\n- Item list editor in the loadout window (host with sv_cheats, sandbox, or a single-player run with cheats): hide and show items, change prices, add items traders don't sell. Lists can be exported and imported.\n- Random item condition (optional): durability, wetness, ammo and liquid levels.\n- (Requested Feature) QoL Unknown Quickstart support: a random crate within the budget appears under your feet.\n- (Requested Feature) Resupply every N layers (optional), with its own budget.\n- Updates from inside the game.\n- Slightly larger windows for translations and readability.\n- Russian and Simplified Chinese translations.\n- Starter Kits 1.2.0+ compatibility: choose which mod gives the starting items.\n- Fix: the mod no longer depends on BepInEx's HideManagerGameObject setting."
+            }
+        ],
         "dllNames": [
             "CasPreparedStandalone.dll"
         ],
-        "dllVersion": "1.1.0",
+        "dllVersion": "1.2.0",
         "dllVersions": {
-            "CasPreparedStandalone.dll": "1.1.0"
+            "CasPreparedStandalone.dll": "1.2.0"
         },
         "Statistics": {
-            "TotalDownloads": 78,
+            "TotalDownloads": 214,
             "Rating": 0
         },
         "Images": [
-            "https://ccdn.thunderstore.io/live/repository/icons/Turianel_mod_team-CasualtiesPreparedStandalone-1.1.0.png"
+            "https://ccdn.thunderstore.io/live/repository/icons/Turianel_mod_team-CasualtiesPreparedStandalone-1.2.0.png"
         ],
         "tags": [
             "Mods",

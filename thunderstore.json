@@ -1170,6 +1170,59 @@
         "tags": []
     },
     {
+        "Id": "thunderstore-SeedofLight-Poster",
+        "Name": "Poster",
+        "Version": "1.0.1",
+        "bepinexVersion": "1.0.0",
+        "bepinexPlugins": {
+            "org.seedoflight.poster": "1.0.0"
+        },
+        "Summary": "Adds a poster to display images.",
+        "Description": "# Description\nAdds a craftable poster to the game\n\n# Installation instructions\nExtract Poster.7z and put Poster.dll in BepInEx\\plugins<br>\nRun game with plugin installed to finish installation\n\n# Main features\nPlace any png or jpg files in Casualties Unknown/Posters and relaunch for them to be used by the item<br>\nImages should ideally not be smaller than 512x512 and not bigger than 1024x1024.<br>\nThe poster item can be crafted with 3 canvas and 25 ml of Bio-chem.\n\n# Requirements\nDepends on [CUCoreLib](https://thunderstore.io/c/casualties-unknown/p/Jimmyking/CUCoreLib/)\n\n# Shout outs\nIdea inspired by Voices of the Void",
+        "Author": "SeedofLight",
+        "Links": {
+            "Icon": "https://ccdn.thunderstore.io/live/repository/icons/SeedofLight-Poster-1.0.1.png",
+            "Thunderstore": "https://thunderstore.io/c/casualties-unknown/p/SeedofLight/Poster/",
+            "Website": "https://github.com/Orin8168/CU-Poster"
+        },
+        "DownloadUrl": "https://thunderstore.io/package/download/SeedofLight/Poster/1.0.1/",
+        "ThunderstoreFullName": "SeedofLight-Poster",
+        "Uuid4": "83895c28-d6d0-4417-9fe1-22d13702257d",
+        "SourceName": "Thunderstore",
+        "ContainsAdultContent": false,
+        "LastUpdated": "2026-12-02T20:10:56.706971Z",
+        "ReleaseDate": "2026-12-02T20:10:54.145731Z",
+        "SHA256": "6f4394f7411e5c195e6dc1a85e20057a5b1787ac3c8ad632922f50d24123affb",
+        "FileSizeBytes": 46061,
+        "dllSHA256s": {
+            "Poster.dll": "127210de510cf6dbe0bd2b857efac176f8ec46f87cf393851189dcce60a3c2e0"
+        },
+        "downloadsSinceLatestVersion": 13,
+        "Dependencies": [
+            "BepInEx-BepInExPack-5.4.2305",
+            "Jimmyking-CUCoreLib-1.1.0"
+        ],
+        "Changelogs": [],
+        "dllNames": [
+            "Poster.dll"
+        ],
+        "dllVersion": "1.0.0",
+        "dllVersions": {
+            "Poster.dll": "1.0.0"
+        },
+        "Statistics": {
+            "TotalDownloads": 13,
+            "Rating": 0
+        },
+        "Images": [
+            "https://ccdn.thunderstore.io/live/repository/icons/SeedofLight-Poster-1.0.1.png"
+        ],
+        "tags": [
+            "Mods",
+            "Misc"
+        ]
+    },
+    {
         "Id": "thunderstore-SuzuAy-SaveManager",
         "Name": "SaveManager",
         "Version": "0.7.4",
@@ -1336,6 +1389,59 @@
         },
         "Images": [
             "https://ccdn.thunderstore.io/live/repository/icons/Turianel_mod_team-CasualtiesPreparedStandalone-1.2.0.png"
+        ],
+        "tags": [
+            "Mods",
+            "AI Generated"
+        ]
+    },
+    {
+        "Id": "thunderstore-Turianel_mod_team-DailySeeds",
+        "Name": "DailySeeds",
+        "Version": "0.2.1",
+        "bepinexVersion": "0.2.1",
+        "bepinexPlugins": {
+            "dailyseeds.cu": "0.2.1"
+        },
+        "Summary": "Daily and Weekly seeded runs: everyone plays the same world and competes on an online leaderboard.",
+        "Description": "# Daily Seeds\n\nEveryone plays the same world and competes on a shared online leaderboard.\n\n- **Daily**: a new world every day (UTC). One attempt per difficulty.\n- **Weekly**: a new world every Monday (UTC). Unlimited attempts; your best run counts.\n\nEach difficulty preset (Tough, Relaxed, Paradise, Desolate, Unchipped, Endless) has its own world and its own leaderboard.\n\nPublic leaderboard: <https://dailyseeds.dailyseeds-server.workers.dev/leaderboard>\n\n> **Public alpha.** Expect bugs, and leaderboards may be reset while testing. Please report problems on [GitHub](https://github.com/Turianel/Daily-Seeds/issues) and attach `BepInEx/LogOutput.log`.\n\n## Requirements\n\n- Steam version of the game: the leaderboard signs you in with Steam. Without a connection you can still play offline, but those runs are not ranked.\n- **QoL Unknown** (installed automatically as a dependency): it generates the seeded world.\n- Optional: **Casualties: Together** for multiplayer seeded runs. Only the host needs Daily Seeds.\n\n## How to play\n\n1. On the main menu, click the **Daily Seeds** sign.\n2. Pick **Daily** or **Weekly**, then a difficulty, then press **Next**.\n3. Choose a character and press **Start**.\n\nThe right side shows the leaderboard; click a row to see that run's mods and layers. **? How it works** opens the in-game guide.\n\nYou can continue a seeded run with the normal save and exit at the end of a layer. Continue before the period ends and keep the same mods.\n\n## Score\n\n| | Points |\n|---|---|\n| Depth on the way down (layers 1 to 10) | +10 per metre |\n| Finishing layer 10 | +20000 |\n| Reaching an ending (the credits) | +2000 |\n| In-game time | −1 per second |\n\n## Leaderboards\n\n1. **Solo or Multiplayer.**\n2. **Daily or Weekly.**\n3. **Vanilla, Prepared or Modded.** Vanilla: no mods that change the game (libraries, approved fixes and QoL Unknown with its default gameplay options are fine). Prepared: loadout mods. Modded: any other gameplay mod. Mods the server does not know yet count as Modded until they are reviewed.\n4. **Difficulty.**\n\nA run is not ranked if cheats were used, the run settings differ from the preset, an older save was loaded, or mods changed during the run.\n\n## Data sent to the server\n\nYour SteamID (only to confirm you own the game, never shown), your Steam name and avatar (shown on the leaderboard), the list of installed mods, the game version, the run statistics and a fingerprint of each generated layer. Nothing else.",
+        "Author": "Turianel_mod_team",
+        "Links": {
+            "Icon": "https://ccdn.thunderstore.io/live/repository/icons/Turianel_mod_team-DailySeeds-0.2.1.png",
+            "Thunderstore": "https://thunderstore.io/c/casualties-unknown/p/Turianel_mod_team/DailySeeds/",
+            "Website": "https://github.com/Turianel/Daily-Seeds"
+        },
+        "DownloadUrl": "https://thunderstore.io/package/download/Turianel_mod_team/DailySeeds/0.2.1/",
+        "ThunderstoreFullName": "Turianel_mod_team-DailySeeds",
+        "Uuid4": "fda85f34-cee9-4dbd-b754-bb0f6a2efd6d",
+        "SourceName": "Thunderstore",
+        "ContainsAdultContent": false,
+        "LastUpdated": "2026-12-03T00:06:15.441709Z",
+        "ReleaseDate": "2026-12-02T23:56:15.438783Z",
+        "SHA256": "00000da0b9355ebc81c89e1fab5f8a8f03c21c9aab9d8dc5cd58d7f55c9d8f15",
+        "FileSizeBytes": 110874,
+        "dllSHA256s": {
+            "DailySeeds.dll": "c45c06324cde5b3afbda59858f8c889a311f66e0338565a11b07be1860bb604b"
+        },
+        "downloadsSinceLatestVersion": 4,
+        "Dependencies": [
+            "BepInEx-BepInExPack-5.4.2305",
+            "Jimmyking-QoL_Unknown-1.1.5"
+        ],
+        "Changelogs": [],
+        "dllNames": [
+            "DailySeeds.dll"
+        ],
+        "dllVersion": "0.2.1",
+        "dllVersions": {
+            "DailySeeds.dll": "0.2.1"
+        },
+        "Statistics": {
+            "TotalDownloads": 7,
+            "Rating": 0
+        },
+        "Images": [
+            "https://ccdn.thunderstore.io/live/repository/icons/Turianel_mod_team-DailySeeds-0.2.1.png"
         ],
         "tags": [
             "Mods",

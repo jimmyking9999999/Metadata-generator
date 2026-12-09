@@ -55,7 +55,66 @@
         "nexusTags": [
             "AI-Generated Content"
         ],
-        "LastQuickCheck": "2026-12-09T13:32:39.802Z"
+        "LastQuickCheck": "2026-12-09T13:53:39.430Z"
+    },
+    {
+        "Id": "nexus-1349",
+        "Name": "Multiplayer Version Bridge",
+        "Version": "1.0.0",
+        "bepinexVersion": "1.0.0",
+        "bepinexPlugins": {
+            "com.jimmyking.mpversionbridge": "1.0.0"
+        },
+        "Summary": "Client-only for multiplayer, letting you join servers running a different multiplayer version from yours. The host doesn't need to install anything!",
+        "Description": "[center][size=6][color=#f6b26b][b][color=#FF8C1A]M[/color][color=#FF9124]u[/color][color=#FF962E]l[/color][color=#FF9B38]t[/color][color=#FFA042]i[/color][color=#FFA54C]p[/color][color=#FFAA56]l[/color][color=#FFAF60]a[/color][color=#FFB46A]y[/color][color=#FFB974]e[/color][color=#FFBE7E]r[/color] [color=#FFC388]V[/color][color=#FFC891]e[/color][color=#FFCD9B]r[/color][color=#FFD2A5]s[/color][color=#FFD7AF]i[/color][color=#FFDCB9]o[/color][color=#FFE1C3]n[/color] [color=#FFE6CD]B[/color][color=#FFEBD7]r[/color][color=#FFF0E1]i[/color][color=#FFF5EB]d[/color][color=#FFFAF5]g[/color][color=#FFFFFF]e[/color][/b][/color][/size][/center]\n<br />[center][img]https://i.postimg.cc/3xv4wFYP/mvb.png[/img][/center]\n<br />\n<br />[b][color=#f6b26b][size=4]Multiplayer Version Bridge [/size][/color][/b]is a client-only add-on for Casualties Together multiplayer mod, letting you join lobbies running a different (both older and newer) multiplayer mod version from yours. The host doesn't need to install anything!\n<br />\n<br />Normally the server browser greys out every lobby that doesn't match your exact version, and the host refuses you with \"Version mismatch.\" or \"Game file hashes do not match.\" This mod allows you to play with mismatched versions.\n<br />\n<br />That is, your v5.5 build with this mod allows you to join [b]v5.4 [/b]lobbies as well as [b]v5.6 [/b]lobbies. (and any other version!)\n<br />\n<br />This mod provides a small limited amount of backfill for joining older lobbies, to prevent crashes.\n<br />[line]\n<br />\n<br />[size=4][b]Limitations, please read![/b][/size]\n<br />[list]\n<br />[*][b][color=#ffffff][size=4]Getting in is not the same as working well[/size][/color]![/b] This mod gets you past the version check, but if two versions send different network messages you can get errors, desyncs, missing items or disconnects. Versions close to yours (e.g. [font=Courier New]5.5.6[/font] to [font=Courier New]5.5.7[/font]) are much more likely to work. [/*]\n<br />[*][b]Custom multiplayer build hosts:[/b] if you or a host runs a self-built or fork build of the MP mod, you'll be refused unless you/they turn off [i]Verify Game Hash[/i].[/*]\n<br />[*]Demo &lt;-&gt; Fullgame is [b]not supported [/b]and will never be supported (due to technical limitations)[/*]\n<br />[*]New versions may take a moment to propagate and work. This is to prevent people from from heading into playtest builds and ruining the data :([/*]\n<br />[/list][center][img]https://i.postimg.cc/76YSbJBV/img-2026-12-09-06-10-56.png[/img][/center]\n<br />[center][color=#999999][size=2](before)[/size][/color][/center]\n<br />[center][/center]\n<br />[center][img]https://i.postimg.cc/NFZXNJQr/img-2026-12-09-06-11-25.png[/img][/center]\n<br />[center][color=#999999][size=2](after)[/size][/color][/center]\n<br />\n<br />\n<br />[size=4][b]Bug reports[/b][/size]\n<br />If something breaks while you're on a different version than the host, do! not! report! it! \n<br />\n<br />Again, do not report issues using mismatched versions to the Casualties Together developers. Mismatched versions aren't something they support.\n<br />\n<br /> If I see you with this mod joining another server version and making a bug report on the C:T github or discord server, I'm bapping you in the snoot, and not in the warm fuzzy way &gt;:(\n<br />\n<br />Feel free to report it here, but it's most likely something that won't be fixed (just update multiplayer, awaa...)\n<br />[line]\n<br />[center][img width=212]https://i.postimg.cc/J0HDBNjT/img-2026-12-09-06-12-46.png[/img][img width=404]https://staticdelivery.nexusmods.com/mods/8391/images/1349/1349-1796818412-1008460389.png[/img][img]https://staticdelivery.nexusmods.com/mods/8391/images/1349/1349-1796818690-495433472.png[/img] (lie)[/center]\n<br />[center][/center]\n<br />",
+        "Author": "Jimmyking9999999",
+        "Links": {
+            "Icon": "https://staticdelivery.nexusmods.com/mods/8391/images/1349/1349-1796816854-1644809042.png",
+            "NexusMods": "https://www.nexusmods.com/scavprototype/mods/1349"
+        },
+        "DownloadUrl": "nexus://scavprototype/1349/4409",
+        "NexusGameDomain": "scavprototype",
+        "NexusModId": 1349,
+        "SourceName": "Nexus",
+        "ContainsAdultContent": false,
+        "LastUpdated": "2026-12-09T13:28:35.000Z",
+        "ReleaseDate": "2026-12-09T13:24:21.000Z",
+        "SHA256": "c52190775a192137043f9f53121784289db4a0b9a676776b4b097f6811f7b2ea",
+        "dllSHA256s": {
+            "MultiplayerVersionBridge.dll": "01949b4c96f94ed06cccf91f84e8c8939db232882bf036be116c217b29040f1f"
+        },
+        "downloadsSinceLatestVersion": 2,
+        "Dependencies": [
+            "nexus-341",
+            "nexus-918"
+        ],
+        "Changelogs": [
+            {
+                "Version": "1.0.0",
+                "Changelog": "- Initial release!"
+            }
+        ],
+        "dllNames": [
+            "MultiplayerVersionBridge.dll"
+        ],
+        "dllVersion": "1.0.0",
+        "dllVersions": {
+            "MultiplayerVersionBridge.dll": "1.0.0"
+        },
+        "Statistics": {
+            "Endorsements": 0,
+            "UniqueDownloads": 1,
+            "TotalDownloads": 1,
+            "TotalViews": null
+        },
+        "Images": [
+            "https://staticdelivery.nexusmods.com/mods/8391/images/1349/1349-1796816854-1644809042.png"
+        ],
+        "nexusTags": [
+            "Performance Optimization",
+            "Utilities for Players"
+        ],
+        "LastQuickCheck": "2026-12-09T13:53:39.430Z"
     },
     {
         "Id": "nexus-1313",
@@ -108,7 +167,7 @@
             "https://staticdelivery.nexusmods.com/mods/8391/images/1313/1313-1796797349-186694847.png"
         ],
         "nexusTags": [],
-        "LastQuickCheck": "2026-12-09T13:32:39.802Z"
+        "LastQuickCheck": "2026-12-09T13:53:39.430Z"
     },
     {
         "Id": "nexus-1310",
@@ -159,7 +218,7 @@
             "AI-Generated Content",
             "Quality of Life"
         ],
-        "LastQuickCheck": "2026-12-09T13:32:39.802Z"
+        "LastQuickCheck": "2026-12-09T13:53:39.430Z"
     },
     {
         "Id": "nexus-1309",
@@ -209,10 +268,10 @@
         "nexusTags": [
             "Gameplay"
         ],
-        "LastQuickCheck": "2026-12-09T13:32:39.802Z"
+        "LastQuickCheck": "2026-12-09T13:53:39.430Z"
     },
     {
-        "LastQuickCheck": "2026-12-09T13:32:39.802Z",
+        "LastQuickCheck": "2026-12-09T13:53:39.430Z",
         "Id": "nexus-1307",
         "Name": "Loop Breaker",
         "Version": "1.0.1",
@@ -271,7 +330,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-09T13:32:39.802Z",
+        "LastQuickCheck": "2026-12-09T13:53:39.430Z",
         "Id": "nexus-1306",
         "Name": "Cyberfurs QOL",
         "Version": "1.2.0",
@@ -334,6 +393,7 @@
             "https://staticdelivery.nexusmods.com/mods/8391/images/1306/1306-1796755483-1285211121.png"
         ],
         "nexusTags": [
+            "AI Assisted",
             "English",
             "Quality of Life",
             "Unbalanced"
@@ -387,10 +447,10 @@
             "https://staticdelivery.nexusmods.com/mods/8391/images/1305/1305-1796747072-1722737914.png"
         ],
         "nexusTags": [],
-        "LastQuickCheck": "2026-12-09T13:32:39.802Z"
+        "LastQuickCheck": "2026-12-09T13:53:39.430Z"
     },
     {
-        "LastQuickCheck": "2026-12-09T13:32:39.802Z",
+        "LastQuickCheck": "2026-12-09T13:53:39.430Z",
         "Id": "nexus-1304",
         "Name": "Just Enough Survivors",
         "Version": "2",
@@ -416,7 +476,7 @@
         "dllSHA256s": {
             "JustEnoughSurvivors.dll": "0ab78d4ccd2f5cfc3a3e3e07fb10ef2ceb6123fe636333d6bb8ae6d95b4b278b"
         },
-        "downloadsSinceLatestVersion": 21,
+        "downloadsSinceLatestVersion": 22,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -730,7 +790,7 @@
         "LastQuickCheck": "2026-12-08T22:46:05.591Z"
     },
     {
-        "LastQuickCheck": "2026-12-09T13:32:39.802Z",
+        "LastQuickCheck": "2026-12-09T13:53:39.430Z",
         "Id": "nexus-1297",
         "Name": "Casualties Alone",
         "Version": "1",
@@ -756,7 +816,7 @@
         "dllSHA256s": {
             "CasualtiesAlone.dll": "f4b4e03d020b88252d2fb5d15e32a5f9877013d193fe3989238e42395ef63abd"
         },
-        "downloadsSinceLatestVersion": 7,
+        "downloadsSinceLatestVersion": 9,
         "Dependencies": [
             "nexus-115",
             "nexus-341"
@@ -1099,7 +1159,7 @@
         "LastQuickCheck": "2026-12-09T07:19:13.098Z"
     },
     {
-        "LastQuickCheck": "2026-12-09T13:32:39.802Z",
+        "LastQuickCheck": "2026-12-09T13:53:39.430Z",
         "Id": "nexus-1288",
         "Name": "Welding Smelting and Soldering",
         "Version": "1.1.0",
@@ -1125,7 +1185,7 @@
         "dllSHA256s": {
             "WeldingSmeltingSoldering.dll": "82671f34afd4a29d2090d31a9f6ab6d398b7782dfa619f0e0d5a1b43ad96cdae"
         },
-        "downloadsSinceLatestVersion": 2,
+        "downloadsSinceLatestVersion": 3,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -8501,7 +8561,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-09T13:32:39.802Z",
+        "LastQuickCheck": "2026-12-09T13:53:39.430Z",
         "LastNotifiedChangelogVersion": "1.4.3",
         "Id": "nexus-1091",
         "Name": "DS Tool Extension",
@@ -10188,7 +10248,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-09T13:32:39.802Z",
+        "LastQuickCheck": "2026-12-09T13:53:39.430Z",
         "Id": "nexus-1062",
         "Name": "Realistic Liquid Transfer",
         "Version": "0.3",
@@ -19967,7 +20027,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-09T13:32:39.802Z",
+        "LastQuickCheck": "2026-12-09T13:53:39.430Z",
         "LastNotifiedChangelogVersion": "6",
         "Id": "nexus-853",
         "Name": "Pickup Milky",
@@ -46259,7 +46319,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-09T13:32:39.802Z",
+        "LastQuickCheck": "2026-12-09T13:53:39.430Z",
         "LastNotifiedChangelogVersion": "18",
         "Id": "nexus-205",
         "Name": "Magazine Merge",

@@ -1358,6 +1358,58 @@
         ]
     },
     {
+        "Id": "thunderstore-MakMods-Pogostick",
+        "Name": "Pogostick",
+        "Version": "1.6.9",
+        "bepinexVersion": "1.6.9",
+        "bepinexPlugins": {
+            "com.MakWoodhuntress.Pogostick": "1.6.9"
+        },
+        "Summary": "Mod adds simple Pogostick, made due to a bug!",
+        "Description": "Hi.\r\nThis Mod was made thanks to stupid bug i encountered making a proper mod.\r\nCode can be found:\r\nhttps://github.com/MakWoodhunter/Pogostick-CAS-U/tree/main",
+        "Author": "MakMods",
+        "Links": {
+            "Icon": "https://ccdn.thunderstore.io/live/repository/icons/MakMods-Pogostick-1.6.9.png",
+            "Thunderstore": "https://thunderstore.io/c/casualties-unknown/p/MakMods/Pogostick/",
+            "Website": "https://github.com/MakWoodhunter/Pogostick-CAS-U/tree/main"
+        },
+        "DownloadUrl": "https://thunderstore.io/package/download/MakMods/Pogostick/1.6.9/",
+        "ThunderstoreFullName": "MakMods-Pogostick",
+        "Uuid4": "359807cf-46ad-475f-8fc7-8dfc2c2a702c",
+        "SourceName": "Thunderstore",
+        "ContainsAdultContent": false,
+        "LastUpdated": "2026-12-11T22:57:33.246420Z",
+        "ReleaseDate": "2026-12-11T22:57:31.320364Z",
+        "SHA256": "a81ad7a4a7b752031e6096005041e46e2fd48092a862c617e7c04ff178adcf74",
+        "FileSizeBytes": 26839,
+        "dllSHA256s": {
+            "Pogostick.dll": "05160953a4a1f0c0a99fa7d1bd1b6f02bd2dcbc9d32b4bffd8bb23b1a56afbc3"
+        },
+        "downloadsSinceLatestVersion": 6,
+        "Dependencies": [
+            "BepInEx-BepInExPack-5.4.2305"
+        ],
+        "Changelogs": [],
+        "dllNames": [
+            "Pogostick.dll"
+        ],
+        "dllVersion": "1.6.9",
+        "dllVersions": {
+            "Pogostick.dll": "1.6.9"
+        },
+        "Statistics": {
+            "TotalDownloads": 6,
+            "Rating": 0
+        },
+        "Images": [
+            "https://ccdn.thunderstore.io/live/repository/icons/MakMods-Pogostick-1.6.9.png"
+        ],
+        "tags": [
+            "Tools",
+            "Misc"
+        ]
+    },
+    {
         "Id": "thunderstore-mayzmae-ItWasYourFault",
         "Name": "ItWasYourFault",
         "Version": "1.0.2",
@@ -2154,30 +2206,30 @@
     {
         "Id": "thunderstore-SpicyWolfens-WeldingSmeltingSoldering",
         "Name": "WeldingSmeltingSoldering",
-        "Version": "1.1.1",
-        "bepinexVersion": "1.1.1",
+        "Version": "1.2.1",
+        "bepinexVersion": "1.2.1",
         "bepinexPlugins": {
-            "com.Wolfenspice.WeldingSmeltingSoldering": "1.1.1"
+            "com.Wolfenspice.WeldingSmeltingSoldering": "1.2.1"
         },
         "Summary": "Adds welding, smelting, and soldering mechanics.",
         "Description": "# Welding, Smelting, and Soldering\r\n\r\nAdds new items, recipes, and minigames to make crafting and using advanced technology more immersive.\r\n\r\n## Overview\r\n\r\nAdds three new crafting qualities: **Soldering**, **Forge**, and **Welding**.\r\n\r\nSeveral recipes now additionally require **Soldering** and **Heat Source**.\r\n\r\nRefining scrap, copper, and titanium now requires **Forge** and **Hammering**.\r\n\r\nItems that require refined Scrap or Titanium now require **Welding**. This mod adds an electric welder, and the mini laser drill now has an alternate mode where it can operate as a welding tool. This consumer-focused revision of the mini laser drill also makes it slightly lighter and easier to come across.\r\n\r\n## Requirements\r\n\r\nSupports only the full release of **Casualties Unknown**. Compatibility has only been verified with game version 1.0.2.\r\n\r\nRequires BepInEx version 5.4.21 or later with BepInEx installed in .../Casualties Unknown/BepInEx/plugins (in the full steam release folder).\r\n\r\nRequires CUCoreLib v1.2 or greater.\r\n\r\n## Installation\r\n\r\nInstall `WeldingSmeltingSoldering.dll` and additional localization files in the BepInEx plugins directory:\r\n\r\n```text\r\nCasualties Unknown/\r\n└── BepInEx/\r\n    └── plugins/\r\n        └── WeldingSmeltingSoldering/\r\n            ├── WeldingSmeltingSoldering.dll\r\n            ├── EN-com.Wolfenspice.WeldingSmeltingSoldering.json\r\n            ├── zh-CN-com.Wolfenspice.WeldingSmeltingSoldering.json\r\n            ├── ru-RU-com.Wolfenspice.WeldingSmeltingSoldering.json\r\n            └── ...\r\n```\r\n\r\n## New Items\r\n\r\n### Raw Clay\r\n\r\nDropped by breaking clay blocks. Raw clay is combinable similar to scrap.\r\n\r\n### Soldering Iron\r\n\r\nA primitive soldering iron, similar to those used during the bronze age. Crafting with circuit boards and wires now requires this tool and a heat source.\r\n\r\n### Clay Furnace\r\n\r\nA clay furnace that can reach temperatures high enough for metallurgy. Also works as a more reliable heat source, as it lasts longer and provides more uses than a standard campfire.\r\n\r\n### Electric Stove\r\n\r\nA simple battery-powered stove with a heated coil. Can be used as a lightweight portable heat source for cooking and soldering.\r\n\r\n### Portable Furnace\r\n\r\nAn advanced portable smelting forge with a thermostat. Works as a portable heat source for cooking and can reach temperatures high enough for metallurgy. Provides a small light source and some warmth for the wearer and anyone nearby.\r\n\r\n### Electric Welder\r\n\r\nA handheld electric welding tool. Lightweight and convenient for crafting and prosthetic repair.\r\n\r\n## Changes to Existing Items\r\n\r\n### Soldering and Heat Source\r\n\r\nCrafting the following items now requires soldering and a heat source:\r\n\r\n- Circuit Board (repair)\r\n- Drill Repair Kit\r\n- Flashlight\r\n- Head Lamp\r\n- Terrain Scanner\r\n- Geiger Counter\r\n- Hand Crank\r\n- Bone Welding Tool\r\n- P.E.O Limb\r\n- Mini Laser Drill\r\n- Medium Battery\r\n- Large Battery\r\n- L.R.D\r\n- A.E.D\r\n- Manual Defibrillator\r\n- Mini Flesh Rebuilder\r\n- Plasma Cutter\r\n- Watch\r\n- MP3 Player\r\n\r\nThis list includes items that may only be craftable with the addition of mods.\r\n\r\n### Forge and Hammering\r\n\r\nCrafting the following items now requires a forge (clay furnace or portable furnace) and a tool with hammering:\r\n\r\n- Processed Copper\r\n- Scrab Tube\r\n- Scrap Panel\r\n- Wrench\r\n- Machete\r\n- Pickaxe\r\n- Titanium Slab\r\n- Titanium Rod\r\n- Titanium Sheet\r\n- Titanium Pickaxe\r\n- Titanium Machete\r\n- Titanium Multitool\r\n\r\nAdditionally, a new recipe allows creating scrap cubes using a forge instead of biochem fluid.\r\n\r\n### Welding\r\n\r\nCrafting the following items now requires a tool with welding capabilities (either the electric welder or the mini laser drill).\r\n\r\n- Scuba Diving Gear\r\n- Scaffolding Pack\r\n- Steel Prosthesis\r\n- P.E.O Limb\r\n- Plasma Cutter\r\n\r\n## New Prosthetic Repair Minigames\r\n\r\nThe prosthetic repair minigame has been replaced with a new one that requires a welding tool. Each limb to repair (shoulder, forearm, hand, thigh, calf, foot) gets its own unique artwork for the minigame.\r\n\r\nTo repair a prosthetic, you must have either an electric welder or a mini laser drill.\r\n\r\nThe minigame will prioritize the tool in the right hand, then a tool in the left hand, then a tool in the mouth, then the tool anywhere else in the inventory with the highest battery charge. This allows using a specific tool for the minigame if one is preferred.\r\n\r\nA tool without a battery or with a dead battery cannot be used.\r\n\r\nTo start the repair, drag the correct repair material onto the damaged limb just like in the base game.\r\n\r\nDrag each patch plate onto the damage hole on the limb. The plate will snap into place. Afterward, drag the welding tool over the plate to begin welding it. Once the plate is fully welded, it will turn blue. Welding a plate uses some of the repair material and some of the battery on the tool. If the battery on the tool dies, the minigame will exit.\r\n\r\n## Mod Compatibility\r\n\r\nThis mod should be compatible with other mods that add items that are not normally craftable.",
         "Author": "SpicyWolfens",
         "Links": {
-            "Icon": "https://ccdn.thunderstore.io/live/repository/icons/SpicyWolfens-WeldingSmeltingSoldering-1.1.1.png",
+            "Icon": "https://ccdn.thunderstore.io/live/repository/icons/SpicyWolfens-WeldingSmeltingSoldering-1.2.1.png",
             "Thunderstore": "https://thunderstore.io/c/casualties-unknown/p/SpicyWolfens/WeldingSmeltingSoldering/",
             "Website": "https://github.com/Wolfenspice/WeldingSmeltingSoldering"
         },
-        "DownloadUrl": "https://thunderstore.io/package/download/SpicyWolfens/WeldingSmeltingSoldering/1.1.1/",
+        "DownloadUrl": "https://thunderstore.io/package/download/SpicyWolfens/WeldingSmeltingSoldering/1.2.1/",
         "ThunderstoreFullName": "SpicyWolfens-WeldingSmeltingSoldering",
-        "Uuid4": "207603da-e07a-4621-89fc-27f6af09271f",
+        "Uuid4": "9a58c9a7-6ec1-4ad3-8428-eb9e0095e6a1",
         "SourceName": "Thunderstore",
         "ContainsAdultContent": false,
-        "LastUpdated": "2026-12-10T04:07:02.709160Z",
+        "LastUpdated": "2026-12-12T02:14:12.223374Z",
         "ReleaseDate": "2026-12-07T00:33:03.255746Z",
-        "SHA256": "0a5c0f493f0d35c409ff6856a579dcb99b084b2c0844babadc1d96772df0649a",
-        "FileSizeBytes": 285424,
+        "SHA256": "251085e1ae0f1a07850cf200cbe8d13e4ad50ff7a42253f5e1465ec19869d4c6",
+        "FileSizeBytes": 287000,
         "dllSHA256s": {
-            "WeldingSmeltingSoldering.dll": "b58385c5e434154be19fe4f772f85bbabb822ebfe01c79458f580d5436a98d53"
+            "WeldingSmeltingSoldering.dll": "6cee7a54acc88ec6addf9b116ec1450127ce2e3a042c7d0402a0f6cd3c5c58f0"
         },
         "downloadsSinceLatestVersion": 4,
         "Dependencies": [
@@ -2188,16 +2240,16 @@
         "dllNames": [
             "WeldingSmeltingSoldering.dll"
         ],
-        "dllVersion": "1.1.1",
+        "dllVersion": "1.2.1",
         "dllVersions": {
-            "WeldingSmeltingSoldering.dll": "1.1.1"
+            "WeldingSmeltingSoldering.dll": "1.2.1"
         },
         "Statistics": {
-            "TotalDownloads": 61,
+            "TotalDownloads": 106,
             "Rating": 0
         },
         "Images": [
-            "https://ccdn.thunderstore.io/live/repository/icons/SpicyWolfens-WeldingSmeltingSoldering-1.1.1.png"
+            "https://ccdn.thunderstore.io/live/repository/icons/SpicyWolfens-WeldingSmeltingSoldering-1.2.1.png"
         ],
         "tags": [
             "Mods"
@@ -2260,6 +2312,111 @@
             "https://ccdn.thunderstore.io/live/repository/icons/SuzuAy-SaveManager-0.7.4.png"
         ],
         "tags": []
+    },
+    {
+        "Id": "thunderstore-Turianel_mod_team-CasualtiesPrepared",
+        "Name": "CasualtiesPrepared",
+        "Version": "1.4.0",
+        "bepinexVersion": "1.4.0",
+        "bepinexPlugins": {
+            "com.casprepared.loadout": "1.4.0"
+        },
+        "Summary": "Addon for Casualties: Together loadout menu once per campaign.",
+        "Description": "#### **PREPARE YOURSELF, LITTLE FRIEND!**\n\n##### **What is it?**\n\n**Addon for CU multiplayer mod (Casualties: Together). After spawning, each player gets a loadout menu once per campaign. They pick items within a budget, and the game delivers them in a temporary supply crate.**\n\n##### **How to install?**\n\nInstall with a mod manager, or unpack the CasPrepared folder into /bepinex/plugins.\n\nThe host and every player need the same CasPrepared version (1.2 does not work with 1.1). A player with another version sees the host as having no mod.\n\n##### **Main features**\n\n* Loadout menu. Searchable item catalog with categories, a selection list, the budget and the loadout cost. The Spawn button is blocked when the cost exceeds the budget.\n* Presets. Save loadouts under your own names and load them in one click. Each preset shows its cost at the current host's prices.\n* Prices. Each item costs its trader price times a host-adjustable multiplier (default 1.0).\n* Item rules. The host can set custom prices, hide items and add items that traders do not sell. Players get the rules automatically.\n* Item list editor. EDIT in the loadout window (host with sv\\_cheats on, or the sandbox): hide and show items, set prices, add items, hide everything to build a list from scratch, import and export lists.\n* Settings menu. Every setting has a row in the game's settings menu (CasPrepared tab).\n* Random item condition (optional). Items arrive worn, sometimes wet, with magazines and bottles partly filled.\n* Quickstart support. A run that starts deeper (QoL Unknown's Quickstart) gives every player a random crate worth the budget.\n* Every N layers (optional). The menu opens again every N layers with its own budget.\n* Purchase icon. A pulsing icon with the menu key while a purchase is available.\n* Reconnects. A player who loses connection keeps their purchase; the timer stops until they are back.\n* Daily Seeds. In seeded runs the leaderboard sets the loadout rules.\n* Teleport delivery. The Corporation answers your request with a voice line and teleports the crate in. Each crate glows in its owner's player colour.\n* Host-authoritative. Every purchase is a request to the host over Casualties: Together. The host validates it and spawns the items at the player's position.\n* Supply crate. Items arrive in a temporary crate that cannot be carried or worn. It decays after 5 minutes by default, and its contents drop on the floor.\n* Once per campaign. The host records players by SteamID, and the records are saved with the campaign.\n* Spawn window. The menu closes after a time limit (can be turned off) or when the player moves too far from the spawn point.\n* Achievements stay enabled.\n* Server settings toggle. A checkbox in Together's Server settings turns the mod on or off.\n\n##### **Console commands**\n\nAll commands go through one console command: casprep \\[command] \\[value]. Tab completes command names and item ids. casprep help lists everything.\n\n|Command|Description|\n|-|-|\n|casprep menu|Open or close the loadout menu (default key F6)|\n|casprep enable \\[on/off]|Turn the mod on or off for sessions you host|\n|casprep budget \\[n]|Loadout budget per player (default 100)|\n|casprep mult \\[x]|Price multiplier (default 1.0)|\n|casprep window \\[sec/off]|Seconds the menu stays available after spawn; 0 or off removes the limit (default 300)|\n|casprep radius \\[tiles]|Maximum distance from spawn before the menu closes (default 100)|\n|casprep cratetime \\[sec]|Supply crate lifetime (default 300)|\n|casprep status|Show settings and list players with their loadout state|\n|casprep reset \\[player/all]|Let a player pick a loadout again|\n|casprep cheats|Show whether cheat rules allow casprep giveloadout|\n|casprep giveloadout \\[player]|Open the menu again; needs sv\\_cheats (and AllowClientCheatCommands for clients)|\n|casprep fx \\[first/repeat]|Preview the teleport delivery (needs cheats)|\n|casprep setprice \\[item] \\[price]|Custom base price per unit, before the multiplier|\n|casprep resetprice \\[item/all]|Back to the trader price|\n|casprep ban \\[item/all]|Hide an item; all hides every trader item|\n|casprep unban \\[item/all]|Show a hidden item again; all shows every item|\n|casprep additem \\[item] \\[price]|Add an item that traders do not sell|\n|casprep removeitem \\[item]|Remove an added item|\n|casprep items|List custom prices, hidden and added items|\n|casprep provider \\[casprepared/starterkits]|With Starter Kits installed: which mod gives the starting items|\n|casprep skphysical \\[on/off]|With Starter Kits installed: let it apply traits and body while CasPrepared gives the items|\n\nSettings are locked during a running campaign unless sv\\_cheats is on.\n\n##### **Starter Kits compatibility**\n\nWorks together with Starter Kits by McShootUrFace. In multiplayer each mod works only when the host has it. With both on the host, the host decides who gives the items, and whether Starter Kits may still apply traits and body. Needs Starter Kits 1.2.0 or newer.\n\n##### **Requirements**\n\nBepInEx\n\nCUCoreLib\n\nCasualties: Together\n\n##### **Special thanks to:**\n\nOrsoniks For such awesome game;\n\nCU:Together and CUCoreLib devs For letting us playing with friends.",
+        "Author": "Turianel_mod_team",
+        "Links": {
+            "Icon": "https://ccdn.thunderstore.io/live/repository/icons/Turianel_mod_team-CasualtiesPrepared-1.4.0.png",
+            "Thunderstore": "https://thunderstore.io/c/casualties-unknown/p/Turianel_mod_team/CasualtiesPrepared/",
+            "Website": "https://github.com/Turianel/Casualties-Prepared"
+        },
+        "DownloadUrl": "https://thunderstore.io/package/download/Turianel_mod_team/CasualtiesPrepared/1.4.0/",
+        "ThunderstoreFullName": "Turianel_mod_team-CasualtiesPrepared",
+        "Uuid4": "d2520a49-e756-4000-a07d-5facc60dcec5",
+        "SourceName": "Thunderstore",
+        "ContainsAdultContent": false,
+        "LastUpdated": "2026-12-11T20:03:37.829252Z",
+        "ReleaseDate": "2026-11-20T20:59:01.155856Z",
+        "SHA256": "d457cfe01955e59e7a89ba9460f2336fc80ea1b166b99f3c76cbb28839f02c2b",
+        "FileSizeBytes": 645342,
+        "dllSHA256s": {
+            "CasPrepared.dll": "ab9e55dd6a163b3e80d08c0b752ff783320689c8ea34a3ffd7ec36725dad7c75"
+        },
+        "downloadsSinceLatestVersion": 11,
+        "Dependencies": [
+            "BepInEx-BepInExPack-5.4.2305",
+            "CasualtiesTogether-CasualtiesTogether-5.5.4"
+        ],
+        "Changelogs": [],
+        "dllNames": [
+            "CasPrepared.dll"
+        ],
+        "dllVersion": "1.4.0",
+        "dllVersions": {
+            "CasPrepared.dll": "1.4.0"
+        },
+        "Statistics": {
+            "TotalDownloads": 528,
+            "Rating": 1
+        },
+        "Images": [
+            "https://ccdn.thunderstore.io/live/repository/icons/Turianel_mod_team-CasualtiesPrepared-1.4.0.png"
+        ],
+        "tags": [
+            "Mods",
+            "AI Generated"
+        ]
+    },
+    {
+        "Id": "thunderstore-Turianel_mod_team-CasualtiesPreparedStandalone",
+        "Name": "CasualtiesPreparedStandalone",
+        "Version": "1.4.0",
+        "bepinexVersion": "1.4.0",
+        "bepinexPlugins": {
+            "com.casprepared.standalone": "1.4.0"
+        },
+        "Summary": "Single-player loadout menu once per run. No Casualties: Together needed.",
+        "Description": "#### **PREPARE YOURSELF, LITTLE FRIEND!**\n\n##### **What is it?**\n\n**Single-player version of Casualties: Prepared. After spawning in a new run, you get a loadout menu once per run. Pick items within a budget, and the game delivers them in a temporary supply crate.**\n\n**The standalone build is frozen: it gets compatibility updates only. For richer single-player starts (traits, body, kit editor), try Starter Kits by McShootUrFace.**\n\n##### **How to install?**\n\nInstall with a mod manager, or unpack the CasPreparedStandalone folder into /bepinex/plugins.\n\nDo not install it together with the multiplayer version of CasPrepared: remove /bepinex/plugins/CasPrepared first.\n\n##### **Main features**\n\n* Loadout menu. Searchable item catalog with categories, a selection list, the budget and the loadout cost. The Spawn button is blocked when the cost exceeds the budget.\n* Presets. Save loadouts under your own names and load them in one click.\n* Prices. Each item costs its trader price times an adjustable multiplier (default 1.0).\n* Item rules. Set custom prices, hide items and add items that traders do not sell.\n* Item list editor. EDIT in the loadout window (sandbox, or a run after using cheats): hide and show items, set prices, add items, hide everything, import and export lists.\n* Settings menu. Every setting has a row in the game's settings menu (CasPrepared tab).\n* Random item condition (optional), Quickstart support (random crate when the run starts deeper), and a new purchase every N layers (optional).\n* Purchase icon. A pulsing icon with the menu key while a purchase is available.\n* Daily Seeds. In seeded runs the leaderboard sets the loadout rules.\n* Teleport delivery. The Corporation answers your request with a voice line and teleports the crate in.\n* Supply crate. Items arrive in a temporary crate that cannot be carried or worn. It decays after 5 minutes by default, and its contents drop on the floor.\n* Once per run. The record is saved with the run, so reloading does not give a second loadout.\n* Spawn window. No time limit: the menu closes when you move too far from the spawn point or die.\n* Switch on the character select screen: on/off, or with Starter Kits installed, who gives the items (CasPrepared items can be combined with Starter Kits traits and body; needs Starter Kits 1.2.0 or newer).\n* Achievements stay enabled.\n* No Casualties: Together needed.\n\n##### **Console commands**\n\nAll commands go through one console command: casprep \\[command] \\[value]. Tab completes command names and item ids. casprep help lists everything.\n\n|Command|Description|\n|-|-|\n|casprep menu|Open or close the loadout menu (default key F6)|\n|casprep enable \\[on/off]|Turn the mod on or off (main menu only)|\n|casprep budget \\[n]|Loadout budget (default 100)|\n|casprep mult \\[x]|Price multiplier (default 1.0)|\n|casprep radius \\[tiles]|Maximum distance from spawn before the menu closes (default 100)|\n|casprep cratetime \\[sec]|Supply crate lifetime (default 300)|\n|casprep status|Show settings and the loadout state of this run|\n|casprep setprice \\[item] \\[price]|Custom base price per unit, before the multiplier|\n|casprep resetprice \\[item/all]|Back to the trader price|\n|casprep ban \\[item/all]|Hide an item; all hides every trader item|\n|casprep unban \\[item/all]|Show a hidden item again; all shows every item|\n|casprep additem \\[item] \\[price]|Add an item that traders do not sell|\n|casprep removeitem \\[item]|Remove an added item|\n|casprep items|List custom prices, hidden and added items|\n|casprep fx \\[first/repeat]|Preview the teleport delivery (needs cheats)|\n|casprep provider \\[casprepared/starterkits]|With Starter Kits installed: which mod gives the starting items|\n|casprep skphysical \\[on/off]|With Starter Kits installed: let it apply traits and body while CasPrepared gives the items|\n\nSettings and item rules can be changed only outside a run.\n\n##### **Requirements**\n\nBepInEx\n\nCUCoreLib\n\n##### **Special thanks to:**\n\nOrsoniks For such awesome game;\n\nCUCoreLib devs For the modding library.",
+        "Author": "Turianel_mod_team",
+        "Links": {
+            "Icon": "https://ccdn.thunderstore.io/live/repository/icons/Turianel_mod_team-CasualtiesPreparedStandalone-1.4.0.png",
+            "Thunderstore": "https://thunderstore.io/c/casualties-unknown/p/Turianel_mod_team/CasualtiesPreparedStandalone/",
+            "Website": "https://github.com/Turianel/Casualties-Prepared"
+        },
+        "DownloadUrl": "https://thunderstore.io/package/download/Turianel_mod_team/CasualtiesPreparedStandalone/1.4.0/",
+        "ThunderstoreFullName": "Turianel_mod_team-CasualtiesPreparedStandalone",
+        "Uuid4": "5609804e-d02f-4e11-9d18-d200e93809b0",
+        "SourceName": "Thunderstore",
+        "ContainsAdultContent": false,
+        "LastUpdated": "2026-12-11T20:03:58.978240Z",
+        "ReleaseDate": "2026-11-21T20:13:30.432933Z",
+        "SHA256": "850d95b4ead3a434579c05e12420c9b47837d755f85dd2605cadf76e968b3ff9",
+        "FileSizeBytes": 635666,
+        "dllSHA256s": {
+            "CasPreparedStandalone.dll": "fe2558754acdc80271ba6badaa3f0474e8c835c5e409abaa003b467be9729f70"
+        },
+        "downloadsSinceLatestVersion": 12,
+        "Dependencies": [
+            "BepInEx-BepInExPack-5.4.2305"
+        ],
+        "Changelogs": [],
+        "dllNames": [
+            "CasPreparedStandalone.dll"
+        ],
+        "dllVersion": "1.4.0",
+        "dllVersions": {
+            "CasPreparedStandalone.dll": "1.4.0"
+        },
+        "Statistics": {
+            "TotalDownloads": 369,
+            "Rating": 0
+        },
+        "Images": [
+            "https://ccdn.thunderstore.io/live/repository/icons/Turianel_mod_team-CasualtiesPreparedStandalone-1.4.0.png"
+        ],
+        "tags": [
+            "Mods",
+            "AI Generated"
+        ]
     },
     {
         "Id": "thunderstore-WhiteFaceCOMM-JosyImplantsMod",

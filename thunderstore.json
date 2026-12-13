@@ -2206,32 +2206,32 @@
     {
         "Id": "thunderstore-SpicyWolfens-WeldingSmeltingSoldering",
         "Name": "WeldingSmeltingSoldering",
-        "Version": "1.2.1",
-        "bepinexVersion": "1.2.1",
+        "Version": "1.2.2",
+        "bepinexVersion": "1.2.2",
         "bepinexPlugins": {
-            "com.Wolfenspice.WeldingSmeltingSoldering": "1.2.1"
+            "com.Wolfenspice.WeldingSmeltingSoldering": "1.2.2"
         },
         "Summary": "Adds welding, smelting, and soldering mechanics.",
         "Description": "# Welding, Smelting, and Soldering\r\n\r\nAdds new items, recipes, and minigames to make crafting and using advanced technology more immersive.\r\n\r\n## Overview\r\n\r\nAdds three new crafting qualities: **Soldering**, **Forge**, and **Welding**.\r\n\r\nSeveral recipes now additionally require **Soldering** and **Heat Source**.\r\n\r\nRefining scrap, copper, and titanium now requires **Forge** and **Hammering**.\r\n\r\nItems that require refined Scrap or Titanium now require **Welding**. This mod adds an electric welder, and the mini laser drill now has an alternate mode where it can operate as a welding tool. This consumer-focused revision of the mini laser drill also makes it slightly lighter and easier to come across.\r\n\r\n## Requirements\r\n\r\nSupports only the full release of **Casualties Unknown**. Compatibility has only been verified with game version 1.0.2.\r\n\r\nRequires BepInEx version 5.4.21 or later with BepInEx installed in .../Casualties Unknown/BepInEx/plugins (in the full steam release folder).\r\n\r\nRequires CUCoreLib v1.2 or greater.\r\n\r\n## Installation\r\n\r\nInstall `WeldingSmeltingSoldering.dll` and additional localization files in the BepInEx plugins directory:\r\n\r\n```text\r\nCasualties Unknown/\r\n└── BepInEx/\r\n    └── plugins/\r\n        └── WeldingSmeltingSoldering/\r\n            ├── WeldingSmeltingSoldering.dll\r\n            ├── EN-com.Wolfenspice.WeldingSmeltingSoldering.json\r\n            ├── zh-CN-com.Wolfenspice.WeldingSmeltingSoldering.json\r\n            ├── ru-RU-com.Wolfenspice.WeldingSmeltingSoldering.json\r\n            └── ...\r\n```\r\n\r\n## New Items\r\n\r\n### Raw Clay\r\n\r\nDropped by breaking clay blocks. Raw clay is combinable similar to scrap.\r\n\r\n### Soldering Iron\r\n\r\nA primitive soldering iron, similar to those used during the bronze age. Crafting with circuit boards and wires now requires this tool and a heat source.\r\n\r\n### Clay Furnace\r\n\r\nA clay furnace that can reach temperatures high enough for metallurgy. Also works as a more reliable heat source, as it lasts longer and provides more uses than a standard campfire.\r\n\r\n### Electric Stove\r\n\r\nA simple battery-powered stove with a heated coil. Can be used as a lightweight portable heat source for cooking and soldering.\r\n\r\n### Portable Furnace\r\n\r\nAn advanced portable smelting forge with a thermostat. Works as a portable heat source for cooking and can reach temperatures high enough for metallurgy. Provides a small light source and some warmth for the wearer and anyone nearby.\r\n\r\n### Electric Welder\r\n\r\nA handheld electric welding tool. Lightweight and convenient for crafting and prosthetic repair.\r\n\r\n## Changes to Existing Items\r\n\r\n### Soldering and Heat Source\r\n\r\nCrafting the following items now requires soldering and a heat source:\r\n\r\n- Circuit Board (repair)\r\n- Drill Repair Kit\r\n- Flashlight\r\n- Head Lamp\r\n- Terrain Scanner\r\n- Geiger Counter\r\n- Hand Crank\r\n- Bone Welding Tool\r\n- P.E.O Limb\r\n- Mini Laser Drill\r\n- Medium Battery\r\n- Large Battery\r\n- L.R.D\r\n- A.E.D\r\n- Manual Defibrillator\r\n- Mini Flesh Rebuilder\r\n- Plasma Cutter\r\n- Watch\r\n- MP3 Player\r\n\r\nThis list includes items that may only be craftable with the addition of mods.\r\n\r\n### Forge and Hammering\r\n\r\nCrafting the following items now requires a forge (clay furnace or portable furnace) and a tool with hammering:\r\n\r\n- Processed Copper\r\n- Scrab Tube\r\n- Scrap Panel\r\n- Wrench\r\n- Machete\r\n- Pickaxe\r\n- Titanium Slab\r\n- Titanium Rod\r\n- Titanium Sheet\r\n- Titanium Pickaxe\r\n- Titanium Machete\r\n- Titanium Multitool\r\n\r\nAdditionally, a new recipe allows creating scrap cubes using a forge instead of biochem fluid.\r\n\r\n### Welding\r\n\r\nCrafting the following items now requires a tool with welding capabilities (either the electric welder or the mini laser drill).\r\n\r\n- Scuba Diving Gear\r\n- Scaffolding Pack\r\n- Steel Prosthesis\r\n- P.E.O Limb\r\n- Plasma Cutter\r\n\r\n## New Prosthetic Repair Minigames\r\n\r\nThe prosthetic repair minigame has been replaced with a new one that requires a welding tool. Each limb to repair (shoulder, forearm, hand, thigh, calf, foot) gets its own unique artwork for the minigame.\r\n\r\nTo repair a prosthetic, you must have either an electric welder or a mini laser drill.\r\n\r\nThe minigame will prioritize the tool in the right hand, then a tool in the left hand, then a tool in the mouth, then the tool anywhere else in the inventory with the highest battery charge. This allows using a specific tool for the minigame if one is preferred.\r\n\r\nA tool without a battery or with a dead battery cannot be used.\r\n\r\nTo start the repair, drag the correct repair material onto the damaged limb just like in the base game.\r\n\r\nDrag each patch plate onto the damage hole on the limb. The plate will snap into place. Afterward, drag the welding tool over the plate to begin welding it. Once the plate is fully welded, it will turn blue. Welding a plate uses some of the repair material and some of the battery on the tool. If the battery on the tool dies, the minigame will exit.\r\n\r\n## Mod Compatibility\r\n\r\nThis mod should be compatible with other mods that add items that are not normally craftable.",
         "Author": "SpicyWolfens",
         "Links": {
-            "Icon": "https://ccdn.thunderstore.io/live/repository/icons/SpicyWolfens-WeldingSmeltingSoldering-1.2.1.png",
+            "Icon": "https://ccdn.thunderstore.io/live/repository/icons/SpicyWolfens-WeldingSmeltingSoldering-1.2.2.png",
             "Thunderstore": "https://thunderstore.io/c/casualties-unknown/p/SpicyWolfens/WeldingSmeltingSoldering/",
             "Website": "https://github.com/Wolfenspice/WeldingSmeltingSoldering"
         },
-        "DownloadUrl": "https://thunderstore.io/package/download/SpicyWolfens/WeldingSmeltingSoldering/1.2.1/",
+        "DownloadUrl": "https://thunderstore.io/package/download/SpicyWolfens/WeldingSmeltingSoldering/1.2.2/",
         "ThunderstoreFullName": "SpicyWolfens-WeldingSmeltingSoldering",
-        "Uuid4": "9a58c9a7-6ec1-4ad3-8428-eb9e0095e6a1",
+        "Uuid4": "6f40c5ad-d379-40ec-a1c1-41588e4f1377",
         "SourceName": "Thunderstore",
         "ContainsAdultContent": false,
-        "LastUpdated": "2026-12-12T02:14:12.223374Z",
+        "LastUpdated": "2026-12-12T15:20:32.586430Z",
         "ReleaseDate": "2026-12-07T00:33:03.255746Z",
-        "SHA256": "251085e1ae0f1a07850cf200cbe8d13e4ad50ff7a42253f5e1465ec19869d4c6",
-        "FileSizeBytes": 287000,
+        "SHA256": "e186aee04e1692bfa90d8591c96a54f7c2297d7799b1d0d30b407da1b5093755",
+        "FileSizeBytes": 287292,
         "dllSHA256s": {
-            "WeldingSmeltingSoldering.dll": "6cee7a54acc88ec6addf9b116ec1450127ce2e3a042c7d0402a0f6cd3c5c58f0"
+            "WeldingSmeltingSoldering.dll": "450ffa3a8e8b2859b6bc5aa2c4b4291452d82fe9b2108b60566904cb0a6c8e1d"
         },
-        "downloadsSinceLatestVersion": 4,
+        "downloadsSinceLatestVersion": 19,
         "Dependencies": [
             "BepInEx-BepInExPack-5.4.2305",
             "Jimmyking-CUCoreLib-1.2.0"
@@ -2240,16 +2240,16 @@
         "dllNames": [
             "WeldingSmeltingSoldering.dll"
         ],
-        "dllVersion": "1.2.1",
+        "dllVersion": "1.2.2",
         "dllVersions": {
-            "WeldingSmeltingSoldering.dll": "1.2.1"
+            "WeldingSmeltingSoldering.dll": "1.2.2"
         },
         "Statistics": {
-            "TotalDownloads": 106,
+            "TotalDownloads": 131,
             "Rating": 0
         },
         "Images": [
-            "https://ccdn.thunderstore.io/live/repository/icons/SpicyWolfens-WeldingSmeltingSoldering-1.2.1.png"
+            "https://ccdn.thunderstore.io/live/repository/icons/SpicyWolfens-WeldingSmeltingSoldering-1.2.2.png"
         ],
         "tags": [
             "Mods"
@@ -2416,6 +2416,59 @@
         "tags": [
             "Mods",
             "AI Generated"
+        ]
+    },
+    {
+        "Id": "thunderstore-Turianel_mod_team-DailySeeds",
+        "Name": "DailySeeds",
+        "Version": "0.3.0",
+        "bepinexVersion": "0.3.0",
+        "bepinexPlugins": {
+            "dailyseeds.cu": "0.3.0"
+        },
+        "Summary": "Daily and Weekly seeded runs: everyone plays the same world and competes on an online leaderboard.",
+        "Description": "# Daily Seeds\n\nEveryone plays the same world and competes on a shared online leaderboard.\n\n- **Daily**: a new world every day (UTC). One attempt per difficulty.\n- **Weekly**: a new world every Monday (UTC). Unlimited attempts; your best run counts.\n\nEach difficulty preset (Tough, Relaxed, Paradise, Desolate, Unchipped, Endless) has its own world and its own leaderboard.\n\nPublic leaderboard: <https://dailyseeds.dailyseeds-server.workers.dev/leaderboard>\n\n> **Public alpha.** Expect bugs, and leaderboards may be reset while testing. Please report problems on [GitHub](https://github.com/Turianel/Daily-Seeds/issues) and attach `BepInEx/LogOutput.log`.\n\n## Requirements\n\n- Steam version of the game: the leaderboard signs you in with Steam. Without a connection you can still play offline, but those runs are not ranked.\n- **QoL Unknown** (installed automatically as a dependency): it generates the seeded world.\n- Optional: **Casualties: Together** for multiplayer seeded runs. Only the host needs Daily Seeds.\n\n## How to play\n\n1. On the main menu, click the **Daily Seeds** sign.\n2. Pick **Daily** or **Weekly**, then a difficulty, then press **Next**.\n3. Choose a character and press **Start**.\n\nThe right side shows the leaderboard; click a row to see that run's mods and layers. **? How it works** opens the in-game guide.\n\nYou can continue a seeded run with the normal save and exit at the end of a layer. Continue before the period ends and keep the same mods.\n\n## Score\n\n| | Points |\n|---|---|\n| Depth on the way down (layers 1 to 10) | +10 per metre |\n| Finishing layer 10 | +20000 |\n| Reaching an ending (the credits) | +2000 |\n| In-game time | −1 per second |\n\n## Leaderboards\n\n1. **Solo or Multiplayer.**\n2. **Daily or Weekly.**\n3. **Vanilla, Prepared or Modded.** Vanilla: no mods that change the game (libraries, approved fixes and QoL Unknown with its default gameplay options are fine). Prepared: loadout mods. Modded: any other gameplay mod. Mods the server does not know yet count as Modded until they are reviewed.\n4. **Difficulty.**\n\nA run is not ranked if cheats were used, the run settings differ from the preset, an older save was loaded, or mods changed during the run.\n\n## Data sent to the server\n\nYour SteamID (only to confirm you own the game, never shown), your Steam name and avatar (shown on the leaderboard), the list of installed mods, the game version, the run statistics and a fingerprint of each generated layer. Nothing else.",
+        "Author": "Turianel_mod_team",
+        "Links": {
+            "Icon": "https://ccdn.thunderstore.io/live/repository/icons/Turianel_mod_team-DailySeeds-0.3.0.png",
+            "Thunderstore": "https://thunderstore.io/c/casualties-unknown/p/Turianel_mod_team/DailySeeds/",
+            "Website": "https://github.com/Turianel/Daily-Seeds"
+        },
+        "DownloadUrl": "https://thunderstore.io/package/download/Turianel_mod_team/DailySeeds/0.3.0/",
+        "ThunderstoreFullName": "Turianel_mod_team-DailySeeds",
+        "Uuid4": "7d243200-27dd-4f15-b520-deca50172766",
+        "SourceName": "Thunderstore",
+        "ContainsAdultContent": false,
+        "LastUpdated": "2026-12-11T19:47:01.696523Z",
+        "ReleaseDate": "2026-12-02T23:56:15.438783Z",
+        "SHA256": "38eaea3163497c8a8fef094bd01a47a6fd58b31433297fba3112e746913d7bc0",
+        "FileSizeBytes": 131525,
+        "dllSHA256s": {
+            "DailySeeds.dll": "06c5dfb6df772f5b906b6edc788d62635258ac5b4fee3642006b542452c55d08"
+        },
+        "downloadsSinceLatestVersion": 2,
+        "Dependencies": [
+            "BepInEx-BepInExPack-5.4.2305",
+            "Jimmyking-QoL_Unknown-1.1.5"
+        ],
+        "Changelogs": [],
+        "dllNames": [
+            "DailySeeds.dll"
+        ],
+        "dllVersion": "0.3.0",
+        "dllVersions": {
+            "DailySeeds.dll": "0.3.0"
+        },
+        "Statistics": {
+            "TotalDownloads": 66,
+            "Rating": 0
+        },
+        "Images": [
+            "https://ccdn.thunderstore.io/live/repository/icons/Turianel_mod_team-DailySeeds-0.3.0.png"
+        ],
+        "tags": [
+            "AI Generated",
+            "Mods"
         ]
     },
     {

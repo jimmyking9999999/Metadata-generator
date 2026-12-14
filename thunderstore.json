@@ -904,6 +904,52 @@
         ]
     },
     {
+        "Id": "thunderstore-ebkr-r2modman",
+        "Name": "r2modman",
+        "Version": "3.2.22",
+        "bepinexVersion": null,
+        "bepinexPlugins": {},
+        "Summary": "A simple and easy to use mod manager for many games using Thunderstore",
+        "Description": "> [!WARNING]\r\n> There has been a rise in third-party redistribution sites which are claiming to be official.\r\n>\r\n> There are only three legitimate places to download r2modman which are:\r\n>\r\n> - [Thunderstore](https://thunderstore.io/package/ebkr/r2modman/)\r\n> - [GitHub](https://github.com/ebkr/r2modmanPlus/releases/latest)\r\n> - [ebkr.dev](https://r2builds.ebkr.dev/) (for hosted Flatpak builds)\r\n\r\n# r2modman\r\n\r\n[![Discord](https://img.shields.io/discord/727304496522461185?label=r2modman%20Discord&style=for-the-badge)](https://discord.gg/jE2zWHY)\r\n\r\n[![GitHub](https://img.shields.io/github/license/ebkr/r2modmanPlus?color=orange&style=for-the-badge)](https://github.com/ebkr/r2modmanPlus)\r\n\r\n| [Features](#features) | [What is a mod manager?](#what-is-a-mod-manager) | [Installing](#installing) | [Help](#help) | [Feedback and suggestions](#feedback-and-suggestions) | [Changelog](#changelog) | [Screenshots](#screenshots) |\r\n|---|---|---|---|---|---|---|\r\n\r\n## Features\r\n- Support for Risk of Rain 2, Dyson Sphere Program, Valheim, GTFO, BONEWORKS, and more\r\n- A clean user interface designed to make modding as simple as possible\r\n- Safer mod installation allowing you to play the game through Steam normally\r\n- Mod profiles to switch between different sets of mods quickly and easily\r\n- Export profiles to easily share both your mods and configs with friends\r\n- Download and install mods directly from the manager\r\n- View and update any outdated mods\r\n- Edit configs directly from the manager\r\n- Auto-updates\r\n- And more!\r\n\r\n## What is a mod manager?\r\nIt's quite simple really, a mod manager is an application to make it easier to control which mods you have installed.\r\n\r\nYou can choose to update, enable/disable or even uninstall mods with a simple click, all whilst keeping it available on another profile.\r\n\r\n## Installing\r\n\r\n### Windows\r\n1. Click \"Manual Download\" on Thunderstore.\r\n2. Inside the downloaded **.zip** file. Run the \"r2modman Setup X.X.X.exe\" (where X.X.X is the current version).\r\n3. Follow the steps in the installer.\r\n\r\n### Linux\r\n\r\nIf you are on Linux, please do not install the `.exe` files of r2modman. Instead, use one of the following methods:\r\n\r\n#### Steam Deck\r\n\r\nThe Steam Deck relies on Flatpak installations if you'd like to use r2modman in game mode.\r\n\r\nIf you prefer to run the manager in desktop mode, you can use either the Flatpak (recommended) or the AppImage.\r\n\r\n#### Flatpak and AppImage\r\n\r\n1. Click \"Manual Download\" on Thunderstore.\r\n2. Extract the downloaded **.zip** file.\r\n2. Inside the extracted folder, there will be:\r\n  - A `flatpak-setup.sh` file. Run this script if you want to install r2modman via Flatpak. (Recommended).\r\n  - An AppImage file for regular usage. This file may need to be marked as executable (`chmod +x <filename>.AppImage`).\r\n\r\nThe `flatpak-setup.sh` script consists of:\r\n```bash\r\nflatpak remote-add --if-not-exists r2builds https://r2builds.ebkr.dev/flatpak/r2modman.flatpakrepo\r\nflatpak install -y r2builds io.github.ebkr.r2modman\r\n```\r\n\r\nYou will need elevated privileges (sudo) to run the `flatpak-setup.sh` script or the commands as listed above.\r\n\r\nIf you'd prefer not to use sudo/elevated privileges to install the Flatpak, then you can run the following manually:\r\n```bash\r\nflatpak remote-add --user --if-not-exists r2builds http://r2builds.ebkr.dev/flatpak/r2modman.flatpakrepo\r\nflatpak install --user io.github.ebkr.r2modman\r\n```\r\n\r\n#### Platform-specific builds\r\n\r\n_If you'd prefer to install platform specific builds then you can find them under the latest GitHub release on the ebkr/r2modmanPlus repository_\r\n\r\nPlatform builds:\r\n - deb\r\n - rpm\r\n - pacman\r\n - tar.gz\r\n\r\n You can access the list of release files here: https://github.com/ebkr/r2modmanPlus/releases/latest\r\n\r\n _Problems with Linux builds should be reported in the [r2modman discord](https://discord.gg/jE2zWHY)._\r\n\r\n#### Note\r\n- Temporary workaround to force Proton on Linux systems\r\n    - Place a `.forceproton` file in the game directory whilst a solution is in development\r\n\r\n## Updating\r\nr2modman will automatically download any available updates whilst you use it.\r\n\r\nIf an update has been downloaded, it will be installed once you have closed the application.\r\n\r\n## Help\r\n### Manager errors:\r\n1. Check the [wiki](https://github.com/ebkr/r2modmanPlus/wiki).\r\n2. If you can't find the solution, join the community modding discord and ask for help in the appropriate channels.\r\n\r\n### Mod errors:\r\n1. Join the relevant community modding discord and ask for help in the appropriate channels.\r\n\r\n## Feedback and suggestions\r\nIt's encouraged to provide as much feedback as you'd like, and fully open to criticism.\r\n\r\nSuggestions are welcome and there are already some suggestions that have made it in to the manager!\r\nFrom small features such as always-expanded cards, all the way to larger features such as code-based profile exports.\r\n\r\nThe only thing you have to consider when suggesting a feature is the impact it will have on users who don't have a lot of experience with computers.\r\n\r\n## Screenshots\r\n\r\nGame selection\r\n\r\n![](https://r2modman-readme-assets.ebkr.dev/GameSelection.png)\r\n\r\nInstalled mod view\r\n\r\n![](https://r2modman-readme-assets.ebkr.dev/InstalledList.png)\r\n\r\nOnline mods\r\n\r\n![](https://r2modman-readme-assets.ebkr.dev/OnlineList.png)\r\n\r\nConfig editor\r\n\r\n![](https://r2modman-readme-assets.ebkr.dev/ConfigEditor.png)\r\n\r\nProfiles\r\n\r\n![](https://r2modman-readme-assets.ebkr.dev/ProfileSelection.png)",
+        "Author": "ebkr",
+        "Links": {
+            "Icon": "https://ccdn.thunderstore.io/live/repository/icons/ebkr-r2modman-3.2.22.png",
+            "Thunderstore": "https://thunderstore.io/c/casualties-unknown/p/ebkr/r2modman/",
+            "Website": "https://github.com/ebkr/r2modmanPlus"
+        },
+        "DownloadUrl": "https://thunderstore.io/package/download/ebkr/r2modman/3.2.22/",
+        "ThunderstoreFullName": "ebkr-r2modman",
+        "Uuid4": "1493765f-42a5-43d2-a5f2-2229d1c16ee2",
+        "SourceName": "Thunderstore",
+        "ContainsAdultContent": false,
+        "LastUpdated": "2026-12-14T03:42:09.858841Z",
+        "ReleaseDate": "2019-06-05T15:09:31.571563Z",
+        "SHA256": "df70751c62c1c51d62ce57c7c8981bcc202764b90425d322afd094ad3ce0cd93",
+        "FileSizeBytes": 365036870,
+        "dllSHA256s": {},
+        "downloadsSinceLatestVersion": 352,
+        "Dependencies": [],
+        "Changelogs": [
+            {
+                "Version": "3.2.22",
+                "Changelog": "### 3.2.22\n\n#### Trending\n\nThis includes a new way to discover mods.\n\nThunderstore's new Trending / New and Trending sections are now available in the Online section to help you find more relevant content.\n\nTrending is now the default sort option in the Online section.\n\n#### Other changes\n\n- Significantly reduced the amount of data written to disk\n- Relaxed validation to make reduce updates that are required when Thunderstore's ecosystem-schema changes.\n\n#### Games added\n\n- Airframe Ultra\n- Alterum\n- Antivirus Survivors 2003 Professional\n- BIGFOOT\n- Casualties: Unknown\n- CRACK\n- Dread Hunger\n- Escape from Playtime\n- Flipping is Hard\n- For The King II\n- FriendOS\n- Goat Simulator 3\n- Graveyard Orbit\n- Grilluminati\n- HANDS OVER\n- Jousting Around\n- Little Witch in the Woods\n- Lucid Cats\n- Machine Party\n- Madness Melee\n- Over the Hill\n- Permafrost\n- Scam With Your Friends\n- Slots & Daggers\n- SNAPTIC\n- The Alto Collection\n- Tiny Terry's Turbo Trip\n- Wanderburg"
+            }
+        ],
+        "dllNames": [],
+        "dllVersion": null,
+        "dllVersions": {},
+        "Statistics": {
+            "TotalDownloads": 10963888,
+            "Rating": 1504
+        },
+        "Images": [
+            "https://ccdn.thunderstore.io/live/repository/icons/ebkr-r2modman-3.2.22.png"
+        ],
+        "tags": [
+            "Tools"
+        ]
+    },
+    {
         "Id": "thunderstore-egpimp-SillyDuneTweaks",
         "Name": "SillyDuneTweaks",
         "Version": "1.0.0",
@@ -1360,7 +1406,7 @@
     {
         "Id": "thunderstore-MakMods-MakEndlessCasualities",
         "Name": "MakEndlessCasualities",
-        "Version": "1.0.0",
+        "Version": "1.0.1",
         "bepinexVersion": "1.0.2",
         "bepinexPlugins": {
             "com.MakWoodhuntress.MakEndlessCasualities": "1.0.2"
@@ -1369,25 +1415,26 @@
         "Description": "Intelligence made useful in Endless\r\nThis mod aims to add extra items to craft for dedicated Endless players as a reward for collecting items across layers for strong and sometimes overpowered items.\r\nMod is activly adding more items to craft and discover. Are you willing to survive Endless Casualities to discover them all?\r\n\r\n\r\nShoutouts:\r\nBracketproto - helped me troubleshoot the code \r\nRiv -  for work on some of the sprites\r\nCAS:U Modding Server - for help and support",
         "Author": "MakMods",
         "Links": {
-            "Icon": "https://ccdn.thunderstore.io/live/repository/icons/MakMods-MakEndlessCasualities-1.0.0.png",
+            "Icon": "https://ccdn.thunderstore.io/live/repository/icons/MakMods-MakEndlessCasualities-1.0.1.png",
             "Thunderstore": "https://thunderstore.io/c/casualties-unknown/p/MakMods/MakEndlessCasualities/",
             "Website": "https://www.nexusmods.com/scavprototype/mods/1583"
         },
-        "DownloadUrl": "https://thunderstore.io/package/download/MakMods/MakEndlessCasualities/1.0.0/",
+        "DownloadUrl": "https://thunderstore.io/package/download/MakMods/MakEndlessCasualities/1.0.1/",
         "ThunderstoreFullName": "MakMods-MakEndlessCasualities",
-        "Uuid4": "c4f6581b-6e70-4e55-aa77-90be6a8da320",
+        "Uuid4": "88b5e40d-821a-462f-87a6-9deac92cb4b8",
         "SourceName": "Thunderstore",
         "ContainsAdultContent": false,
-        "LastUpdated": "2026-12-13T15:53:34.898434Z",
+        "LastUpdated": "2026-12-13T17:55:11.107322Z",
         "ReleaseDate": "2026-12-13T15:53:32.292862Z",
-        "SHA256": "dd2dcc13d76484040314fc8ccf95be5768ff3801259a272ba53b71dfa37b530d",
-        "FileSizeBytes": 52587,
+        "SHA256": "8640294d872e7f89a866ad9c03e982b1e9609fc67d099d5adc869edff3488f87",
+        "FileSizeBytes": 52609,
         "dllSHA256s": {
             "MakEndlessCasualities.dll": "b925275e374dfc87e990f98a2957346f09fe01107f82a58dbc65737d093542a0"
         },
-        "downloadsSinceLatestVersion": 0,
+        "downloadsSinceLatestVersion": 12,
         "Dependencies": [
-            "BepInEx-BepInExPack-5.4.2305"
+            "BepInEx-BepInExPack-5.4.2305",
+            "Jimmyking-CUCoreLib-1.2.0"
         ],
         "Changelogs": [],
         "dllNames": [
@@ -1398,11 +1445,11 @@
             "MakEndlessCasualities.dll": "1.0.2"
         },
         "Statistics": {
-            "TotalDownloads": 0,
+            "TotalDownloads": 19,
             "Rating": 0
         },
         "Images": [
-            "https://ccdn.thunderstore.io/live/repository/icons/MakMods-MakEndlessCasualities-1.0.0.png"
+            "https://ccdn.thunderstore.io/live/repository/icons/MakMods-MakEndlessCasualities-1.0.1.png"
         ],
         "tags": [
             "Mods"

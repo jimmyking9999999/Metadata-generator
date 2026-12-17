@@ -1,9 +1,9 @@
 [
     {
-        "LastQuickCheck": "2026-12-17T10:50:39.032Z",
+        "LastQuickCheck": "2026-12-17T12:00:40.752Z",
         "Id": "nexus-1645",
         "Name": "Raised Trade Cap",
-        "Version": "1",
+        "Version": "1.1",
         "bepinexVersion": "1.0.1",
         "bepinexPlugins": {
             "com.pinguis.rasiedtradecap": "1.0.1"
@@ -26,7 +26,7 @@
         "dllSHA256s": {
             "RaisedTradeCap.dll": "6ffa4a82e0fe5366eb4fe6665777fe55abb664f2ca60b5d89c131916e1465438"
         },
-        "downloadsSinceLatestVersion": 3,
+        "downloadsSinceLatestVersion": 9,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -43,8 +43,8 @@
         },
         "Statistics": {
             "Endorsements": 0,
-            "UniqueDownloads": 17,
-            "TotalDownloads": 19,
+            "UniqueDownloads": 21,
+            "TotalDownloads": 25,
             "TotalViews": null
         },
         "Images": [
@@ -52,7 +52,8 @@
         ],
         "nexusTags": [
             "Gameplay"
-        ]
+        ],
+        "LastNotifiedChangelogVersion": "2"
     },
     {
         "Id": "nexus-1644",
@@ -80,7 +81,7 @@
         "dllSHA256s": {
             "HiddenTraps.dll": "56effa9666f0ea87c9f58cd2ee0727c492cdd415d7063fa11dcce3e6acb2b04b"
         },
-        "downloadsSinceLatestVersion": 12,
+        "downloadsSinceLatestVersion": 14,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -107,7 +108,7 @@
         "nexusTags": [
             "Gameplay"
         ],
-        "LastQuickCheck": "2026-12-17T10:50:39.032Z"
+        "LastQuickCheck": "2026-12-17T12:00:40.752Z"
     },
     {
         "Id": "nexus-1642",
@@ -135,7 +136,7 @@
         "dllSHA256s": {
             "TerrainSave.dll": "c2a518e3e1dba0530c7668ef82ee2ea0a22422bcdfcda155f16a3a8cb5004929"
         },
-        "downloadsSinceLatestVersion": 8,
+        "downloadsSinceLatestVersion": 9,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [
@@ -158,7 +159,7 @@
             "AI Assisted",
             "AI Media"
         ],
-        "LastQuickCheck": "2026-12-17T10:50:39.032Z"
+        "LastQuickCheck": "2026-12-17T12:00:40.752Z"
     },
     {
         "Id": "nexus-1641",
@@ -186,7 +187,7 @@
         "dllSHA256s": {
             "ItemBrowser.dll": "bab11bbf891a9f00905b5f8eb241e8fba6c32a7cd9544ef553a110cab49366c7"
         },
-        "downloadsSinceLatestVersion": 9,
+        "downloadsSinceLatestVersion": 10,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [
@@ -209,7 +210,7 @@
             "AI Assisted",
             "AI Media"
         ],
-        "LastQuickCheck": "2026-12-17T10:50:39.032Z"
+        "LastQuickCheck": "2026-12-17T12:00:40.752Z"
     },
     {
         "Id": "nexus-1640",
@@ -241,7 +242,7 @@
             "PixelWorld.Multiplayer.dll": "d7c8689b915ff7f995b023435b91412b7fb80159c7fe72000765a487c610312e",
             "PixelWorld.Together.Fine.dll": "07fae27ae84e11ddbf603672432bd2549544ca418213eb0aa63f68f39b9eedea"
         },
-        "downloadsSinceLatestVersion": 33,
+        "downloadsSinceLatestVersion": 34,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -274,35 +275,36 @@
             "Gameplay",
             "Terrain"
         ],
-        "LastQuickCheck": "2026-12-17T10:50:39.032Z"
+        "LastQuickCheck": "2026-12-17T12:00:40.752Z"
     },
     {
+        "LastQuickCheck": "2026-12-17T12:00:40.752Z",
         "Id": "nexus-1622",
         "Name": "Refined Moodle Reminders",
         "Version": "1.0.0",
-        "bepinexVersion": "1.0.0",
+        "bepinexVersion": "1.0.1",
         "bepinexPlugins": {
-            "refined.moodle.reminders": "1.0.0"
+            "refined.moodle.reminders": "1.0.1"
         },
         "Summary": "为《Casualties Unknown》调整 17 个原版状态提示槽位的阈值与档位。/ Adjust the thresholds and tiers for 17 vanilla status prompt slots in Casualties Unknown.",
-        "Description": "Refined Moodle Reminders 为《Casualties Unknown》调整 17 个原版状态提示槽位的阈值与档位，补充可选的附加状态提示与芯片心率槽。\n<br />\n<br />模组默认修改以下状态提示：\n<br />中风：原版只在危重时显示；本模组改为 10/30/50/70 四档提示，70危重不变，并修改提示文本。\n<br />低血压：危重阈值 70 → 78；高血压阈值不变。\n<br />通气不足：补齐第 3 档，危重阈值 10 → 30；第四级使用原版“呼吸停止”图标。\n<br />肺衰竭：阈值 4 → 5。\n<br />血胸：从原版只有 40 一档，改为 10/30/50/70 四档，70危重不变。\n<br />血氧：改为 95/80/65/50，新增危重 50。\n<br />休克：增加第二级 50 和危重 50。\n<br />体力/脱力：阈值不变，但四档全部包含阈值本身。\n<br />感染：新增危重 90。\n<br />中毒：第三级 55 → 52.5；第四级和危重 90 → 80。\n<br />反胃/恶心：危重阈值 95 → 80。\n<br />爪子健康：从两档改为 80/60/40/20 四档，危重 20。\n<br />听力损伤：新增第四级 95。\n<br />消瘦 / 肥胖：图标位置从次表移到主表假肢状态前（CMG位置编号 459），新增危重阈值 -60 / +60。\n<br />心理创伤：恢复第一级10的阈值；其余 25/45/80 不变。\n<br />内出血：改为 5/25/50/75，并取消额外的显示门槛。\n<br />饥饿：默认阈值与原版一致；模组提供可关闭根据心情值修正提示阈值的开关，关闭修正时阈值始终保持默认值。\n<br />心动过速/过缓：模组提供可在有芯片模式显示的开关，其本身的阈值不变。有芯片模式下显示时，位置显示在心率失常前（CMG位置编号 89）。\n<br />\n<br />此外，模组新增以下状态提示：\n<br />血稠：血粘度高时显示，阈值为10/40/70/90，危重90（CMG位置编号105）。\n<br />血稀：血粘度低时显示，阈值为-10/-40/-70（与血稠共用位置）。\n<br />失衡：在以下三种情况下显示：坠落时超出安全速度；被流体冲刷（关闭“液体推力”时不生效）；脑损伤时即将发生强制布娃娃前夕（CMG位置编号452）。\n<br />倒地：处于布娃娃状态（与倒地共用位置）。\n<br />新增的状态提示均有独立的图标和提示文本。\n<br />\n<br />模组还对Old Moodles Reused模组的图标进行了修正：\n<br />低/高血容：位置显示在心率失常之前（CMG位置编号 85）。\n<br />生命维持（自动泵）：位置显示在潮湿之后（CMG位置编号 454）。\n<br />心理创伤及死亡状态提示不变。\n<br />\n<br />模组提供中英文语言，英文为AI翻译未经校对。\n<br />\n<br />安装\n<br />前提：CU Moodle General、CUCoreLib。\n<br />框架：BepInEx。\n<br />先安装CU Moodle General和CUCoreLib这两个模组。\n<br />然后下载模组包，解压后将RefinedMoodleReminders文件夹拷贝到plugins文件夹即可。\n<br />\n<br />模组兼容性\n<br />与Old Moodles Reused兼容，安装该模组时，心理创伤会由其接管，并调整其部分图标的位置。\n<br />与Animated Moodles兼容，由CU Moodle General提供兼容性。\n<br />由于CU Moodle General无法与Gunsaw Genetics兼容，因此如果安装了Gunsaw Genetics，本模组可能无法工作。\n<br />多人联机模组未经验证，理论上按单机逻辑执行，状态阈值的调整只对你生效，其他人按游戏默认。\n<br />\n<br />\n<br />Refined Moodle Reminders adjusts the thresholds and tiers of 17 vanilla status prompt slots for Casualties Unknown and adds optional additional status prompts and a chip heart-rate slot.\n<br />\n<br />By default, the mod modifies the following status prompts:\n<br />\n<br />Stroke: Vanilla only displays it when critical; this mod changes it to four tiers at 10/30/50/70, with 70 still critical, and modifies the prompt text.\n<br />Low Blood Pressure: critical threshold 70 → 78; high blood pressure threshold unchanged.\n<br />Hypoventilation: adds the missing 3rd tier; critical threshold 10 → 30; the fourth tier uses the vanilla “Respiratory Arrest” icon.\n<br />Lung Failure: threshold 4 → 5.\n<br />Hemothorax: changed from vanilla having only one tier at 40 to four tiers at 10/30/50/70, with 70 still critical.\n<br />Blood Oxygen: changed to 95/80/65/50, with a new critical threshold at 50.\n<br />Shock: adds a second tier at 50 and critical at 50.\n<br />Stamina/Exhaustion: thresholds unchanged, but all four tiers include the threshold value itself.\n<br />Infection: adds critical at 90.\n<br />Poisoning: third tier 55 → 52.5; fourth tier and critical 90 → 80.\n<br />Nausea/Queasiness: critical threshold 95 → 80.\n<br />Paw Health: changed from two tiers to four tiers at 80/60/40/20, with 20 critical.\n<br />Hearing Damage: adds a fourth tier at 95.\n<br />Underweight / Obesity: the icon position has been moved from the secondary table to before the Prosthetic status in the main table (CMG position number 459), and critical thresholds of -60 / +60 have been added.\n<br />Psychological Trauma: restores the first-tier threshold of 10; the remaining 25/45/80 are unchanged.\n<br />Internal Bleeding: changed to 5/25/50/75, and removes the extra display gate.\n<br />Hunger: default thresholds match vanilla; the mod provides a toggle that can be disabled for adjusting prompt thresholds based on mood value; when this adjustment is disabled, the thresholds always remain at their default values.\n<br />Tachycardia/Bradycardia: the mod provides a toggle to display them in chip mode; their own thresholds remain unchanged. When displayed in chip mode, they appear before Arrhythmia (CMG position number 89).\n<br />\n<br />In addition, the mod adds the following status prompts:\n<br />\n<br />Thick Blood: displayed when blood viscosity is high, with thresholds 10/40/70/90 and critical at 90 (CMG position number 105).\n<br />Thin Blood: displayed when blood viscosity is low, with thresholds -10/-40/-70 (shares a position with Thick Blood).\n<br />Imbalance: displayed in the following three cases: exceeding safe speed while falling; being washed by fluid (does not take effect when “Liquid Thrust” is disabled); immediately before a forced ragdoll occurs due to brain damage (CMG position number 452).\n<br />Downed: displayed when in a ragdoll state (shares a position with Downed).\n<br />All newly added status prompts have independent icons and prompt text.\n<br />\n<br />The mod also corrects icons from the Old Moodles Reused mod:\n<br />\n<br />Low/High Blood Volume: displayed before Arrhythmia (CMG position number 85).\n<br />Life Support (Auto Pump): displayed after Wet (CMG position number 454).\n<br />Psychological Trauma and death status prompts remain unchanged.\n<br />\n<br />The mod provides Chinese and English languages; the English text is AI-translated and has not been proofread.\n<br />\n<br />Installation\n<br />Prerequisites: CU Moodle General, CUCoreLib.\n<br />Framework: BepInEx.\n<br />First install the two mods CU Moodle General and CUCoreLib.\n<br />Then download the mod package, extract it, and copy the RefinedMoodleReminders folder into the plugins folder.\n<br />\n<br />Mod Compatibility\n<br />Compatible with Old Moodles Reused; when that mod is installed, Psychological Trauma will be taken over by it, and the positions of some of its icons will be adjusted.\n<br />Compatible with Animated Moodles; compatibility is provided by CU Moodle General.\n<br />Because CU Moodle General is incompatible with Gunsaw Genetics, this mod may not work if Gunsaw Genetics is installed.\n<br />Multiplayer mods have not been verified; theoretically it runs according to single-player logic, and status threshold adjustments only apply to you, while others use the game defaults.",
+        "Description": "Refined Moodle Reminders 为《Casualties Unknown》调整 17 个原版状态提示槽位的阈值与档位，补充可选的附加状态提示与芯片心率槽。\n<br />\n<br />模组默认修改以下状态提示：\n<br />中风：原版只在危重时显示；本模组改为 10/30/50/70 四档提示，70危重不变，并修改提示文本。\n<br />低血压：危重阈值 70 → 78；高血压阈值不变。\n<br />通气不足：补齐第 3 档，危重阈值 10 → 30；第四级使用原版“呼吸停止”图标。\n<br />肺衰竭：阈值 4 → 5。\n<br />血胸：从原版只有 40 一档，改为 10/30/50/70 四档，70危重不变。\n<br />血氧：改为 95/80/65/50，新增危重 50。\n<br />休克：增加第二级 50 和危重 50。\n<br />体力/脱力：阈值不变，但四档全部包含阈值本身。\n<br />感染：新增危重 90。\n<br />中毒：第三级 55 → 52.5；第四级和危重 90 → 80。\n<br />反胃/恶心：危重阈值 95 → 80。\n<br />爪子健康：从两档改为 80/60/40/20 四档，危重 20。\n<br />听力损伤：新增第四级 95。\n<br />消瘦 / 肥胖：图标位置从次表移到主表假肢状态前（CMG位置编号 459），新增危重阈值 -60 / +60。\n<br />心理创伤：恢复第一级10的阈值；其余 25/45/80 不变。\n<br />内出血：改为 5/25/50/75，并取消额外的显示门槛。\n<br />饥饿：默认阈值与原版一致；模组提供可关闭根据心情值修正提示阈值的开关，关闭修正时阈值始终保持默认值。\n<br />心动过速/过缓：模组提供可在有芯片模式显示的开关，其本身的阈值不变。有芯片模式下显示时，位置显示在心率失常前（CMG位置编号 89）。\n<br />\n<br />此外，模组新增以下状态提示：\n<br />血稠：血粘度高时显示，阈值为10/40/70/90，危重90（CMG位置编号105）。\n<br />血稀：血粘度低时显示，阈值为-10/-40/-70（与血稠共用位置）。\n<br />失衡：在以下三种情况下显示：坠落时超出安全速度；被流体冲刷（关闭“液体推力”时不生效）；脑损伤时即将发生强制布娃娃前夕（CMG位置编号452）。\n<br />倒地：处于布娃娃状态（与倒地共用位置）。\n<br />新增的状态提示均有独立的图标和提示文本。\n<br />\n<br />模组还对Old Moodles Reused模组的图标进行了修正：\n<br />低/高血容：位置显示在心率失常之前（CMG位置编号 85）。\n<br />生命维持（自动泵）：位置显示在潮湿之后（CMG位置编号 454）。\n<br />心理创伤及死亡状态提示不变。\n<br />\n<br />模组提供中英文语言，英文为AI翻译未经校对。\n<br />\n<br />模组首次运行时会将“始终显示隐藏的图标”设为开，可手动关闭。\n<br />\n<br />安装\n<br />前提：CU Moodle General、CUCoreLib。\n<br />框架：BepInEx。\n<br />先安装CU Moodle General和CUCoreLib这两个模组。\n<br />然后下载模组包，解压后将RefinedMoodleReminders文件夹拷贝到plugins文件夹即可。\n<br />\n<br />模组兼容性\n<br />与Old Moodles Reused兼容，安装该模组时，心理创伤会由其接管，并调整其部分图标的位置。\n<br />与Animated Moodles兼容，由CU Moodle General提供兼容性。\n<br />由于CU Moodle General无法与Gunsaw Genetics兼容，因此如果安装了Gunsaw Genetics，本模组可能无法工作。\n<br />多人联机模组未经验证，理论上按单机逻辑执行，状态阈值的调整只对你生效，其他人按游戏默认。\n<br />\n<br />\n<br />Refined Moodle Reminders adjusts the thresholds and tiers of 17 vanilla status prompt slots for Casualties Unknown and adds optional additional status prompts and a chip heart-rate slot.\n<br />\n<br />By default, the mod modifies the following status prompts:\n<br />\n<br />Stroke: Vanilla only displays it when critical; this mod changes it to four tiers at 10/30/50/70, with 70 still critical, and modifies the prompt text.\n<br />Low Blood Pressure: critical threshold 70 → 78; high blood pressure threshold unchanged.\n<br />Hypoventilation: adds the missing 3rd tier; critical threshold 10 → 30; the fourth tier uses the vanilla “Respiratory Arrest” icon.\n<br />Lung Failure: threshold 4 → 5.\n<br />Hemothorax: changed from vanilla having only one tier at 40 to four tiers at 10/30/50/70, with 70 still critical.\n<br />Blood Oxygen: changed to 95/80/65/50, with a new critical threshold at 50.\n<br />Shock: adds a second tier at 50 and critical at 50.\n<br />Stamina/Exhaustion: thresholds unchanged, but all four tiers include the threshold value itself.\n<br />Infection: adds critical at 90.\n<br />Poisoning: third tier 55 → 52.5; fourth tier and critical 90 → 80.\n<br />Nausea/Queasiness: critical threshold 95 → 80.\n<br />Paw Health: changed from two tiers to four tiers at 80/60/40/20, with 20 critical.\n<br />Hearing Damage: adds a fourth tier at 95.\n<br />Underweight / Obesity: the icon position has been moved from the secondary table to before the Prosthetic status in the main table (CMG position number 459), and critical thresholds of -60 / +60 have been added.\n<br />Psychological Trauma: restores the first-tier threshold of 10; the remaining 25/45/80 are unchanged.\n<br />Internal Bleeding: changed to 5/25/50/75, and removes the extra display gate.\n<br />Hunger: default thresholds match vanilla; the mod provides a toggle that can be disabled for adjusting prompt thresholds based on mood value; when this adjustment is disabled, the thresholds always remain at their default values.\n<br />Tachycardia/Bradycardia: the mod provides a toggle to display them in chip mode; their own thresholds remain unchanged. When displayed in chip mode, they appear before Arrhythmia (CMG position number 89).\n<br />\n<br />In addition, the mod adds the following status prompts:\n<br />\n<br />Thick Blood: displayed when blood viscosity is high, with thresholds 10/40/70/90 and critical at 90 (CMG position number 105).\n<br />Thin Blood: displayed when blood viscosity is low, with thresholds -10/-40/-70 (shares a position with Thick Blood).\n<br />Imbalance: displayed in the following three cases: exceeding safe speed while falling; being washed by fluid (does not take effect when “Liquid Thrust” is disabled); immediately before a forced ragdoll occurs due to brain damage (CMG position number 452).\n<br />Downed: displayed when in a ragdoll state (shares a position with Downed).\n<br />All newly added status prompts have independent icons and prompt text.\n<br />\n<br />The mod also corrects icons from the Old Moodles Reused mod:\n<br />\n<br />Low/High Blood Volume: displayed before Arrhythmia (CMG position number 85).\n<br />Life Support (Auto Pump): displayed after Wet (CMG position number 454).\n<br />Psychological Trauma and death status prompts remain unchanged.\n<br />\n<br />The mod provides Chinese and English languages; the English text is AI-translated and has not been proofread.\n<br />\n<br />On first run, the mod sets “Always Show Hidden Icons” to on; this can be manually turned off.\n<br />\n<br />Installation\n<br />Prerequisites: CU Moodle General, CUCoreLib.\n<br />Framework: BepInEx.\n<br />First install the two mods CU Moodle General and CUCoreLib.\n<br />Then download the mod package, extract it, and copy the RefinedMoodleReminders folder into the plugins folder.\n<br />\n<br />Mod Compatibility\n<br />Compatible with Old Moodles Reused; when that mod is installed, Psychological Trauma will be taken over by it, and the positions of some of its icons will be adjusted.\n<br />Compatible with Animated Moodles; compatibility is provided by CU Moodle General.\n<br />Because CU Moodle General is incompatible with Gunsaw Genetics, this mod may not work if Gunsaw Genetics is installed.\n<br />Multiplayer mods have not been verified; theoretically it runs according to single-player logic, and status threshold adjustments only apply to you, while others use the game defaults.",
         "Author": "GowithSlippers",
         "Links": {
             "Icon": "https://staticdelivery.nexusmods.com/mods/8391/images/1622/1622-1797454591-259336809.jpg",
             "NexusMods": "https://www.nexusmods.com/scavprototype/mods/1622"
         },
-        "DownloadUrl": "nexus://scavprototype/1622/4683",
+        "DownloadUrl": "nexus://scavprototype/1622/4696",
         "NexusGameDomain": "scavprototype",
         "NexusModId": 1622,
         "SourceName": "Nexus",
         "ContainsAdultContent": false,
-        "LastUpdated": "2026-12-16T21:00:23.000Z",
-        "ReleaseDate": "2026-12-16T20:57:42.000Z",
-        "SHA256": "25bcae8e666c0f0abcaa6150973442c35e5670e70cb7b8a51068ca21dfbdf9de",
+        "LastUpdated": "2026-12-17T11:01:54.000Z",
+        "ReleaseDate": "2026-12-17T11:01:54.000Z",
+        "SHA256": "8a2bd3357bed6a52d8fbdb20a89b9b9f2a268defac87ef64bc34befd7671c3a3",
         "dllSHA256s": {
-            "RefinedMoodleReminders.dll": "2f49d34113b950f0e325751d244beedbde69c55b0d99bfb447cd2f414abf8fe3"
+            "RefinedMoodleReminders.dll": "f498b26a7e2b3ede4a6eb7effc7fd829272f1a39c7cbd8e7fed4fd6a84065d65"
         },
-        "downloadsSinceLatestVersion": 10,
+        "downloadsSinceLatestVersion": 1,
         "Dependencies": [
             "nexus-341",
             "nexus-1610"
@@ -311,19 +313,23 @@
             {
                 "Version": "1.0.0",
                 "Changelog": "- 模组发布。"
+            },
+            {
+                "Version": "1.0.1",
+                "Changelog": "- 始终显示心动过速/过缓默认为开。\n- 模组首次运行时会将“始终显示隐藏的图标”设为开，可手动关闭。"
             }
         ],
         "dllNames": [
             "RefinedMoodleReminders.dll"
         ],
-        "dllVersion": "1.0.0",
+        "dllVersion": "1.0.1",
         "dllVersions": {
-            "RefinedMoodleReminders.dll": "1.0.0"
+            "RefinedMoodleReminders.dll": "1.0.1"
         },
         "Statistics": {
             "Endorsements": 0,
-            "UniqueDownloads": 7,
-            "TotalDownloads": 7,
+            "UniqueDownloads": 10,
+            "TotalDownloads": 11,
             "TotalViews": null
         },
         "Images": [
@@ -332,7 +338,7 @@
         "nexusTags": [
             "AI-Generated Content"
         ],
-        "LastQuickCheck": "2026-12-17T10:50:39.032Z"
+        "LastNotifiedChangelogVersion": "1.0.1"
     },
     {
         "Id": "nexus-1621",
@@ -356,7 +362,7 @@
         "ReleaseDate": "2026-12-15T23:37:11.000Z",
         "SHA256": "ab9773489785d93254aa87d03ad4bee66e1a26a1c383605f6aae880963464ff6",
         "dllSHA256s": {},
-        "downloadsSinceLatestVersion": 7,
+        "downloadsSinceLatestVersion": 8,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [],
@@ -376,7 +382,7 @@
             "Gameplay",
             "Textures"
         ],
-        "LastQuickCheck": "2026-12-17T10:50:39.032Z"
+        "LastQuickCheck": "2026-12-17T12:00:40.752Z"
     },
     {
         "Id": "nexus-1620",
@@ -433,7 +439,7 @@
             "AI Assisted",
             "AI Media"
         ],
-        "LastQuickCheck": "2026-12-17T10:50:39.032Z"
+        "LastQuickCheck": "2026-12-17T12:00:40.752Z"
     },
     {
         "Id": "nexus-1617",
@@ -1293,7 +1299,7 @@
         "LastQuickCheck": "2026-12-16T20:06:39.031Z"
     },
     {
-        "LastQuickCheck": "2026-12-17T10:50:39.032Z",
+        "LastQuickCheck": "2026-12-17T12:00:40.752Z",
         "Id": "nexus-1588",
         "Name": "Chels Casu Stuff",
         "Version": "1.2.0",
@@ -22631,7 +22637,7 @@
     },
     {
         "LastNotifiedChangelogVersion": "4",
-        "LastQuickCheck": "2026-12-17T10:50:39.032Z",
+        "LastQuickCheck": "2026-12-17T12:00:40.752Z",
         "Id": "nexus-866",
         "Name": "Google Translated 100 Times",
         "Version": "Working-In-Progress",
@@ -23151,7 +23157,7 @@
         "nexusTags": []
     },
     {
-        "LastQuickCheck": "2026-12-17T10:50:39.032Z",
+        "LastQuickCheck": "2026-12-17T12:00:40.752Z",
         "Id": "nexus-855",
         "Name": "Casualty Psychology-TTF (zh-CN)",
         "Version": "1.0.0",
@@ -23173,7 +23179,7 @@
         "ReleaseDate": "2026-12-17T02:22:07.000Z",
         "SHA256": "7e78c362cec624ecdaadeb757a06858be5d3f76f38c76a90eb157d1d34dff0ab",
         "dllSHA256s": {},
-        "downloadsSinceLatestVersion": 1,
+        "downloadsSinceLatestVersion": 2,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [],
@@ -32577,7 +32583,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-17T10:50:39.032Z",
+        "LastQuickCheck": "2026-12-17T12:00:40.752Z",
         "Id": "nexus-633",
         "Name": "Duke's Dead Ahead",
         "Version": "1",
@@ -55885,13 +55891,13 @@
     },
     {
         "LastNotifiedChangelogVersion": "1.1.4",
-        "LastQuickCheck": "2026-12-16T12:32:20.060Z",
+        "LastQuickCheck": "2026-12-17T12:00:40.752Z",
         "Id": "nexus-40",
         "Name": "Prosthetics",
         "Version": "2",
-        "bepinexVersion": "1.1.5",
+        "bepinexVersion": "1.1.6",
         "bepinexPlugins": {
-            "com.HerobrinesProsthetics": "1.1.5"
+            "com.HerobrinesProsthetics": "1.1.6"
         },
         "Summary": "Prosthetics mod. 3 tiers of limbs, eye and jaw prosthetics, neuromods, augmentation, and more! Works with full release and multiplayer 5.5.0 You can choose if you want to replace the vanilla prosthetics in the run settings, first toggle is PROSTHETICS MOD ONLY.",
         "Description": "[b]Prosthetics mod, allows you to replace a missing limb with a prosthetic, that changes gameplay, visuals both as in world items, sprites on your character and in Wound UI. (works with changeskin and spritereplacer mods)[/b]\n<br />\n<br />[b][color=#00ff00]MP STATUS:[/color] Works if both host and client have the mod and requirements (there will be bugs, report them here pls)\n<br />[/b]\n<br />[b][color=#ff0000]Balancing[/color]: the balancing is WIP I would love to hear your opinion on what can be improved, or changed.[/b]\n<br />\n<br />[b][color=#ff0000]ITS WIP[/color], For the future ideas go to the end of description, heres what's currently in the mod:\n<br />[/b][color=#cfe2f3]EPIC BANNER AND THUMBMNAIL MADE BY[/color][url=https://www.nexusmods.com/scavprototype/mods/9][color=#00ffff][size=4]JIMMY[/size][size=5][b]KING[/b][/size][/color][/url][url=https://www.nexusmods.com/scavprototype/users/107709683]9999999[/url]\n<br />[size=6][b][color=#ffff00]starting from ver. 1.0.8. is compatible with full release game version only. Thanks for playing with my mod[/color][/b][/size]\n<br />\n<br />Combining the mod features with vanila, minigames, bending statuses ext. now are shared.\n<br />[img width=679]https://staticdelivery.nexusmods.com/mods/8391/images/40/40-1794422887-1442730084.png[/img]\n<br />\n<br />[b][color=#783f04]Wooden [/color]prosthetics:[/b]\n<br />[list]\n<br />[*]Take +25% damage from all sources;[/*]\n<br />[*]A wooden hand hits for 80% damage (creatures and environment);[/*]\n<br />[*]Wooden legs slow you down by 30% each;[/*]\n<br />[*]Wooden arms cant hold anything besides containers (theese are hooks bro);[/*]\n<br />[*]Wood floats — easier to swim up;[/*]\n<br />[*]Upon breaking you get 3 glass shards (splinters) in your nearest normal limb, and the arm drops sticks;[/*]\n<br />[*]Can be healed via applying bio-chem, wood scraps, wood panels, sticks in medical ui\n<br />New sprites made by  [color=#cc0000][size=5][font=Arial Black]Il_Disabile (minigame) + HelperDEATH (ui) [/font][/size][/color][/*]\n<br />[/list][b][color=#999999]Scrap [/color]Prosthetics[/b]\n<br />[list]\n<br />[*][b]prty much the same as a normal limb[/b][/*]\n<br />[*]they dont bleed, infect or get a broken bone[/*]\n<br />[*]metal is heavy — you sink a bit faster in water[/*]\n<br />[*]can be repaired with: scrap metal, scrap cube, scrap panel, scrap tube (same repair minigame as the game's steel prosthesis) and bundle of wires.[/*]\n<br />[*]on breaking drops scrap metal + a bundle of wires\n<br />\n<br />new (ui + minigame) sprites by  [i][color=#cc0000][size=6][font=Verdana]D3f1anc3 [/font][/size][/color][/i][/*]\n<br />[/list][b][color=#1155cc]TITANIUM [/color]limbs:[/b]\n<br />Buffs are influenced by hp of the limbs and how wet they are, they can give you debuffs if limbs are damaged or wet.\n<br />[list]\n<br />[*]Take only 50% damage, and only 30% from impacts/falls[/*]\n<br />[*]Catch part of the hits to your head and torso (20–25% per titanium arm/leg chain)[/*]\n<br />[/list][b]Arms[/b]:\n<br />[list]\n<br />[*]+80% damage with claws, tools, melee weapons[/*]\n<br />[*][s]When you put something in the titanium arm slot it halves the weight of that item..[/s][/*]\n<br />[*]Act as hammering tools when you have em equipped.[/*]\n<br />[/list][b]Legs[/b]:\n<br />[list]\n<br />[*]Make you go 12.5% faster per leg[/*]\n<br />[*]1 titanium leg halves fall damage to your legs, 2 titanium legs prevent fall damage and the fall ragdoll entirely unless you are falling while already ragdolled[/*]\n<br />[/list][b]Also[/b]:\n<br />[list]\n<br />[*]Titanium limbs can be repaired with titanium sheets they restore both \"skin\" and \"muscle\"[/*]\n<br />[*]Titanium limbs cant be fully destroyed unless eaten by an elder.[/*]\n<br />[*]Extremely rare and expensive if you find them on traders.[/*]\n<br />[*]Heaviest of the lot — you sink fast in water.[/*]\n<br />[*]Have 2 mod slots each (every other prosthetic has 1).\n<br />\n<br />You can repair titanium limbs via welding mini game, plasma cutter or mini laser\n<br />[img width=271]https://staticdelivery.nexusmods.com/mods/8391/images/40/40-1784017813-1994666984.png[/img]\n<br />If you do so without eye protection you will get blinded, which raises pain and lowers mood\n<br />You can prevent that by wearing safety glasses, blindfold, having prosthetic eyes or having no eyes at all.\n<br />OR new welding goggles you can craft!\n<br />\n<br />[size=4]more Epic sprites were made by [/size]\n<br />[b][color=#cc0000][size=6][font=Arial Black]HelperDeath (ui + ingame + welding mini game)[/font][/size][/color][/b]\n<br />[/*]\n<br />[/list][b][color=#ff7700]Copper Jaw prosthetic[/color][/b]:\n<br />[list]\n<br />[*]Can be apllied when you lose a jaw[/*]\n<br />[*]Gives 25% dmg resistance to the head[/*]\n<br />[*]Defends against shrapnel and dislocations[/*]\n<br />[*]Broken bone on head event will destroy it tho, no need to fix the \"bone\"[/*]\n<br />[*]Items in the mouth slot will not be dropped when you are unconscious[/*]\n<br />[*]You gain only half of the mood from food sources[/*]\n<br />[/list][color=#00ff00]Prosthetic [b]EYE[/b][/color]:\n<br />— A battery-powered eye. Restores sight in one socket while it has charge. Press F to activate light mode.&#92;n&#92;nIn wound view: any tool (knife, screwdriver, etc) ejects the battery. A fork ejects the battery first, then pulls the eye once the socket is empty; a wrench pulls the whole eye out, battery and all. (restores colour on mindwipe)\n<br />\n<br />[list]\n<br />[*]Powered by small,medium batteries[/*]\n<br />[*]Restores sight if its powered[/*]\n<br />[*]Can be your flashlight if you hit F, and if you have both prosthetic eyes the light will be stronger! but at a cost of more energy consumption.[/*]\n<br />[*]You can take out the battery while its in your head via wound ui, or pull it out into inventory and do it there[/*]\n<br />[*]Battery in the prosthetic eye will take damage instead of the eye if it comes to that, if theres no battery the prosthetic eye may be broken same way a normal eye can.[/*]\n<br />[*]Prosthetic eyes can break. If a battery is loaded when it would break, the battery gets destroyed instead and the eye survives — so a charged eye is its own shield.[/*]\n<br />[*]Restores your colourvision when mindwiped[/*]\n<br />[/list][b]Bonesaw[/b]:\n<br />[b]Added:[/b] Two new bonesaws — a Makeshift Bonesaw you can craft, and a Medicinal Bonesaw that must be found in the world.\n<br />Both allow you to sever a limb regardless of its current state, and do so more efficiently than any other tool.\n<br />\n<br />[b]Plastic fork[/b]: Allows  you to get rid of your \"useless\" biological eye out to make space for an upgrade.\n<br />\n<br />[color=#9900ff][b]NEW CHALLENGE MODE:[/b][/color]\n<br />You start with wooden limbs and an empty prosthetic eye, but just to make it a little more fair you start with 13 int (singleplayer) and a flimsy knife at your feet.\n<br />\n<br />[b]Run settings[/b] (in the \"Prosthetics mod\" section of run settings):\n<br />[list]\n<br />[*][b]PROSTHETIC MOD ONLY[/b] — removes the game's own prostheses from loot, hides their recipes and the amputee challenge.[/*]\n<br />[*][b]Structures guaranteed spawning[/b] — the mod's structures spawn on every layer they can appear in.[/*]\n<br />[*][b]DISABLE PROSTHETICS STRUCTURES[/b] — no custom structures at all (augment boxes can still show up in place of the occasional neuromod box).[/*]\n<br />[*][b]Disable brain mods[/b] challenge.[/*]\n<br />[/list]\n<br />[b][color=#00ffff][size=5]NEW UI[/size][/color][/b]\n<br />[list]\n<br />[*]Press V to activate[/*]\n<br />[*]You can equip/unequip augments and mods via this interface.[/*]\n<br />[*]You can see the statuses of your augmentations and mods (battery charge, uses left ext.)[/*]\n<br />[*][color=#ff0000]Unchipped runs:[/color] the panel is locked — install the relic personality chip and it unlocks, and your whole chipped interface comes back.[/*]\n<br />[/list][heading]Brain Mods[/heading]\n<br />[list]\n<br />[*][b]Pain Blocker[/b] — Halves all incoming pain. [i]Ejection: brain flash + vomiting.[/i][/*]\n<br />[*][b]Trap Detector[/b] — Red glow on beartraps, mines, coils, turrets, spikes. [i]Ejection: brain flash + vomiting.[/i][/*]\n<br />[*][b]Sonic Screamer[/b] — Active. 25-unit sonic burst sends nearby creatures fleeing for 2s. [i]3 uses, safe to eject.[/i][/*]\n<br />[*][b]Maso chip [/b]— Pain hurts 10% more, but mood rises the more you suffer. [i]Ejection: 5 brain damage, brain flash, 15 head pain.[/i][/*]\n<br />[*][b]Balance Neuromod (Adrenaline Surge)[/b] — Active. While ragdolled and conscious, forces you back on your feet instantly, even mid-air. Hurts like hell. [i]Infinite uses, 1 minute cooldown, safe to eject.[/i][/*]\n<br />[*][b]Sandivistian[/b] — Active. Military reflex booster, slows perceived time. Severe sickness after 10s. [i]3 uses, can't eject while active, auto-breaks on last use.[/i][/*]\n<br />[*][i][b]Scanning Chip [/b]— hold an item, activate, 3 s scan reveals the recipe and marks the item as recognized for the rest of the run[color=#00ff00] ALSO GIVES A DISCOUNT ON RECIPES OF SAID SCANNED ITEMS[/color][/i][/*]\n<br />[*][b][i]Lockin  Chip - [/i][/b]the only brain mod usable while unconscious. Keeps your concsiousness at 100% for 30s, then drops to 30% and normalises. Costs 10 brain integrity + 15 head muscle per use, 10 minute cooldown.\n<br />\n<br />[color=#a4c2f4]Notes:\n<br />- brain mods will now be in their own category of items\n<br />- brain mods can be found in new Neuromod boxes (1-3 spawn on each layer, you'll need to find em)\n<br />- Milkies are more likely to have one brain mod in their catalogue[/color][/*]\n<br />[/list][color=#ff0000][b]Augmenting Biological Limbs[/b][/color]\n<br />\n<br />[list]\n<br />[*][color=#ffffff][b]Augment Implant Tool[/b] — a one-shot surgical tool that opens an augment socket directly in a biological arm, leg or torso. Now you can run Powergrip, Steady Hand, Multi-Hacking, Powersteps, Treadmill or torso augments without committing to a full prosthetic.[/color][/*]\n<br />[*][color=#ffffff]Use it in the wound view on a Shoulder, Thigh or Torso.[/color][/*]\n<br />[*][color=#ffffff]The socket dies with the limb — if the limb gets cut off, the socket is gone.[/color][/*]\n<br />[*][color=#ffffff]Augments now are in a sep category, drop only in augment crates and as items in the store[/color][/*]\n<br />[/list][color=#9900ff][size=5][b]Limb Augments[/b] [/size][/color]\n<br />Battery-powered modifications you install into prosthetic limbs (or into a biological limb if you've used an Implant Tool — see below). All come with their own sprites and sound effects. Toggle them and check status from the cybernetics panel (V by default).\n<br />[list]\n<br />[*][b]Steady Hand[/b] — wrist gyroscope. Cuts gun recoil in half while powered, and shows a live ammo count next to your held item. Small or medium battery.[/*]\n<br />[*][b]Powergrip[/b] — power-assisted palm grip. Held items feel half as heavy, you hit harder, you throw farther, and you keep your grip even if you pass out. Small or medium battery.[/*]\n<br />[*][b]Multi-Hacking[/b] — skips lock-picking minigames, keypads, and blood terminals at a battery cost per use. Small battery can't crack blood terminals; medium can.[/*]\n<br />[*][b]Powersteps[/b] — servo pistons in the thigh. Run faster and jump higher while active: +12.5% with one leg, +25% with both. Small, medium, or large battery. Allows you to stomp enemies when you jump on them, player weight + inventory weight + velocity. If you have two it will 2x the velocity amount. One hotbar key fires both legs at once.[/*]\n<br />[*][b]Treadmill[/b] - slot any battery (even an empty one), activate it, and moving, jumping and situps slowly charge it, bigger batteries charge slower. While active it slows your speed and jump by 25% per leg (50% with both). Turns itself off when the battery is full.[/*]\n<br />[/list][b][font=Comic Sans MS]TORSO AUGMENTS:[/font][/b] (all torso augments are permanent — they only come out if the torso is severed)\n<br />[list]\n<br />[*][b]RTG [/b]- energy reactor that charges all augments and the batteries inside em (hands, legs, bio-limbs, other torso augments). Leaks radiation while it's on, and switches off by itself once everything is full.[/*]\n<br />[*][b]MYX-Vat[/b] (regen augment) - regeneration augment that heals the body, but makes you depend on it, when the charge drops to 20% or lower you no longer regenerate. Plus your character loses pigmentation across the body (bio only).[/*]\n<br />[*][b]BFF-Field[/b] (balistic force field) - kinda like a dune shield but more of a energy armour you could say, halves recieved dmg and cuts pain from hits by 70%, at the cost of energy. Doesn't block radiation.[/*]\n<br />[*][b]TS[/b] (Temperature Stabiliser) - holds your core temperature at 36.9°C at the cost of a lot of energy, at 20% charge or lower your temperature turns unstable and swings much faster with surroundings and exertion until recharged.\n<br />[/*]\n<br />[/list][heading]Grappling Hook (Arm Prosthetic Mod)[/heading]\n<br />[list]\n<br />[*]Installs into a [b]scrap[/b] or [b]titanium[/b] arm prosthetic via wound ui or the aug interface panel (press V)[/*]\n<br />[*]Battery-powered — each fire drains charge; hook becomes inert when depleted[/*]\n<br />[*]Live condition % shown in the cybernetics panel [/*]\n<br />[*]1-second cooldown between shots so it can't be spammed.[/*]\n<br />[/list][line]\n<br />[b]Prosthetics[/b]\n<br />[list]\n<br />[*]They are craftable and visible as world items[/*]\n<br />[*]Visually: Seen on your character when applied both in UI and in game.[/*]\n<br />[*][color=#3d85c6][b]Wetness [/b][/color]debuffs, when you are wet it can debuff the prosthetic if its an arm you deal less dmg if a leg it slows you down— wet debuffs only kick in once a prosthetic's skin is damaged. The lower the skin HP, the harsher the wetness penalty on that limb.[/*]\n<br />[*]Traders react to kind and amount of prosthetics each in their own way too. Milkies love high tier prosthetics, Expies are afraid of some of them ext.[/*]\n<br />[/list][b]How They Work[/b]\n<br />[list]\n<br />[*]Apply to any missing limb directly from your inventory (needs enough INT — fail and you hurt yourself and keep the item: wood 5, scrap 7, titanium 12, copper jaw 7, eye 10)[/*]\n<br />[*]Restores full limb function — no movement penalty (wooden exception)[/*]\n<br />[*]The wound view updates to show the prosthetic in place of the missing limb[/*]\n<br />[*]To take a prosthetic off with a wrench it needs at least 80% hp[/*]\n<br />[/list][b]Repair[/b]\n<br />[list]\n<br />[*]Use the correct materal to repair skin and muscle damage of a prosthetic[/*]\n<br />[*]Medical items (bandages, bruise kits, LRDs, etc.) do not work on prosthetics[/*]\n<br />[*][b]Welding titanium limbs[/b] — use a [b]plasma cutter[/b] or [b]mini laser drill[/b] in wound view to repair. Costs battery, is done via a minigame shown earlier\n<br />[img width=196]https://staticdelivery.nexusmods.com/mods/8391/images/40/40-1784017813-1994666984.png[/img] [/*]\n<br />[*][b]Chain healing[/b] — one repair spreads to adjacent prosthetics of the same kind on the same arm/leg:\n<br />[list]\n<br />[*][color=#783f04][b]Wood [/b][/color]→ biochem[/*]\n<br />[*][b][color=#cccccc]Scrap [/color][/b]→ bundle of wires[/*]\n<br />[*][b][color=#3c78d8]Titanium [/color][/b]→ plasma cutter / mini laser drill / titanium sheet[/*]\n<br />[/list][/*]\n<br />[/list][b]Prosthetics Don't...[/b]\n<br />[list]\n<br />[*]Bleed or drip blood[/*]\n<br />[*]Get infected[/*]\n<br />[*]Cause pain[/*]\n<br />[*]Heal passively over time[/*]\n<br />[*]Get broken bones[/*]\n<br />[*]Take radiation damage (the copper jaw does)[/*]\n<br />[*]Cant get injected with venom by all kinds of vile creatures[/*]\n<br />[*]Can not be targeted by self-harm event[/*]\n<br />[*]Dune doesnt bite em, if you dont have any normal limbs He wont bite you even if you ask him.[/*]\n<br />[/list][b]Breaking[/b]\n<br />[list]\n<br />[*]If skin or muscle health reaches 0, most prosthetics breaks apart[/*]\n<br />[*]Any impact that would normally break a bone destroys it instead[/*]\n<br />[*]On destruction: drops material at your feet[/*]\n<br />[/list][b]Ripped Dressings and Old Rags[/b]:\n<br />- You can fight off wetness with ripped dressings and old rags by using them on yourself\n<br />\n<br />[b]Custom Structures:[/b]\n<br />- You may have a chance to find custom structures that have 100% chance to have augment boxes, neuromod boxes and more.\n<br />- Chance of them appearing is based on the layer you're currently in and how many loops have you done already, the further you go the bigger chance you get.\n<br />- one structure holds a new npc, a surgical cyborg (the servitor) that may help tend your wounds, repair prosthetics or install them without any pain :) — no INT needed when it does the install.\n<br />- you can enable guaranteed spawn on specific layers via a toggle in the run settings\n<br />- you can disable custom structures via run settings, in that case augment boxes will be only be able to be found same way neuromod boxes are.\n<br />[img width=392]https://staticdelivery.nexusmods.com/mods/8391/images/40/40-1790494720-413853438.png[/img]\n<br />\n<br />[list]\n<br />[*]servitor → relic personality chip quest:\n<br />[list]\n<br />[*]new spawnable capsule with a special container. scan it to learn more, or use it to guarantee a servitor in the next jungle[/*]\n<br />[*]cerebral extractor: sucks the most valuable juices out of a brain and mixes them into a liquid you can inject into your head for intelligence and more[/*]\n<br />[*]new prion brain disease. don't drink the cerebral soup or you might lose more than brain health. cure it with braingrow or neural booster[/*]\n<br />[*]new personality chip (installed by the servitor): a controllable state where dead mutants don't hurt your mood and killing them doesn't harm your psyche. works like a guaranteed last stand, and you recharge it by injecting neural connectomes into your head (1 overdose is enough). In an unchipped run it also gives you back the chipped interface + aug panel, and it still counts as unchipped for the ending.[/*]\n<br />[*]can recharge augments, batteries inside em.[/*]\n<br />[/list][/*]\n<br />[/list]\n<br />KeyBinds:\n<br />You can change the three keybinds of my mod game settings in Controlls\n<br />\n<br />Main menu ui:\n<br />[list]\n<br />[*]its a button that alerts you if you need to update.[/*]\n<br />[*]When you click it a  pop up appears that gives you more info and a link to download page.[/*]\n<br />[/list][line]\n<br />[b]Installation[/b] Unpack content of the archive into:\n<br />[code]Game/BepInEx/plugins/[/code][b]\n<br />Thats how your plugins folder will look with the mod installed correctly.\n<br />[img width=472]https://staticdelivery.nexusmods.com/mods/8391/images/40/40-1784904007-1865227821.png[/img]\n<br />\n<br />Requirements[/b] BepInEx 5.4 · Cucorelib.\n<br />\n<br />\n<br />If you want to contact me, or stay updated abt the mod via discord you can do that on this server:  [url=https://discord.gg/aCBrFPYYjs]https://discord.gg/aCBrFPYYjs[/url]\n<br />\n<br />check out makeshift prosthetics mod. [url=https://www.nexusmods.com/scavprototype/mods/460]https://www.nexusmods.com/scavprototype/mods/460 [/url][img]https://staticdelivery.nexusmods.com/mods/8391/images/40/40-1791790280-1943597057.png[/img]\n<br />[img width=398]https://staticdelivery.nexusmods.com/mods/8391/images/40/40-1791790359-743797317.png[/img]\n<br />\n<br />Check out this awesome mod, adds more hazards and a whole beartrap minigame for more opportunities to lose your limbs ;)  - [url=https://www.nexusmods.com/scavprototype/mods/407]https://www.nexusmods.com/scavprototype/mods/407[/url]\n<br />[img width=500,height=300]https://staticdelivery.nexusmods.com/mods/8391/images/407/407-1783353263-1312411936.jpg[/img]\n<br />\n<br />\n<br />\n<br />\n<br />goku is dead, long live goku.\n<br />the alternative main menu is now available in the prosthetics settings.\n<br />\n<br />P.S. BIG Thanks to everyone who supported and supports me, and YOU for scrolling down here\n<br />[img]https://i.postimg.cc/8kwLsj9s/Screenshot-52.png[/img]\n<br />",
@@ -55900,18 +55906,18 @@
             "Icon": "https://staticdelivery.nexusmods.com/mods/8391/images/40/40-1784895761-1030570990.png",
             "NexusMods": "https://www.nexusmods.com/scavprototype/mods/40"
         },
-        "DownloadUrl": "nexus://scavprototype/40/3679",
+        "DownloadUrl": "nexus://scavprototype/40/4697",
         "NexusGameDomain": "scavprototype",
         "NexusModId": 40,
         "SourceName": "Nexus",
         "ContainsAdultContent": false,
-        "LastUpdated": "2026-11-24T20:59:04.000Z",
-        "ReleaseDate": "2026-11-24T20:59:04.000Z",
-        "SHA256": "153c04223bad0f326bc2a98449e84b24f5a1ef87a7188cb319034a99220947f2",
+        "LastUpdated": "2026-12-17T11:50:27.000Z",
+        "ReleaseDate": "2026-12-17T11:48:55.000Z",
+        "SHA256": "57ea6610d98de12041de363131c65c6288456638767bed653811e7fedc63f9ea",
         "dllSHA256s": {
-            "prosthetics.dll": "61709f898930753c00599583e8ed093e2f673fe5cb5dcff4bf8e69fa4f04e82e"
+            "prosthetics.dll": "a2d32a59d935eab4a3e2bf009dd97a2e4cdd8211cde5b30ce457e9f2be7ac40d"
         },
-        "downloadsSinceLatestVersion": 2508,
+        "downloadsSinceLatestVersion": 1,
         "Dependencies": [
             "nexus-341"
         ],
@@ -56200,14 +56206,14 @@
         "dllNames": [
             "prosthetics.dll"
         ],
-        "dllVersion": "1.1.5",
+        "dllVersion": "1.1.6",
         "dllVersions": {
-            "prosthetics.dll": "1.1.5"
+            "prosthetics.dll": "1.1.6"
         },
         "Statistics": {
-            "Endorsements": 548,
-            "UniqueDownloads": 13127,
-            "TotalDownloads": 35007,
+            "Endorsements": 574,
+            "UniqueDownloads": 13866,
+            "TotalDownloads": 36446,
             "TotalViews": null
         },
         "Images": [
@@ -57852,33 +57858,33 @@
         "nexusTags": []
     },
     {
-        "LastQuickCheck": "2026-12-17T10:50:39.032Z",
+        "LastQuickCheck": "2026-12-17T12:00:40.752Z",
         "Id": "nexus-9",
         "Name": "Custom Structures",
-        "Version": "v1.4.0",
-        "bepinexVersion": "1.4.0",
+        "Version": "v1.4.1",
+        "bepinexVersion": "1.4.1",
         "bepinexPlugins": {
-            "com.Jimmyking.morestructures": "1.4.0"
+            "com.Jimmyking.morestructures": "1.4.1"
         },
-        "Summary": "Adds over 1,200 new handcrafted structures for you to discover!",
+        "Summary": "Adds over 1,500 new handcrafted structures for you to discover!",
         "Description": "[center][size=6][b][color=#FFF4C2]C[/color][color=#FFF3BE]u[/color][color=#FFF1B9]s[/color][color=#FFF0B5]t[/color][color=#FFEFB1]o[/color][color=#FFEDAD]m[/color] [color=#FFECA8]S[/color][color=#FFEBA4]t[/color][color=#FFE9A0]r[/color][color=#FFE89C]u[/color][color=#FFE797]c[/color][color=#FFE593]t[/color][color=#FFE48F]u[/color][color=#FFE38B]r[/color][color=#FFE186]e[/color][color=#FFE082]s[/color][/b][/size][/center]\n<br />[center][img]https://github.com/user-attachments/assets/e5339102-374f-4d4d-904d-f3b21a762686[/img][/center]\n<br />[center][size=2][color=#D9DDE2]A mod that adds user-created custom structures![/color][/size][/center]\n<br />[center][/center]\n<br />[center][url=https://github.com/jimmyking9999999/CU-Custom-Structures/raw/refs/heads/main/CustomStructures.zip][img]https://img.shields.io/badge/Download-v1.2.1-orange?logo=github[/img][/url][url=https://www.nexusmods.com/scavprototype/mods/9]  [img]https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjimmyking9999999%2FMetadata-generator%2Fmain%2Fbadges%2Fcustom-structures.json[/img][/url]\n<br />[color=#D6A928]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color]\n<br />[/center]\n<br />[table][tr][td][img width=417]https://staticdelivery.nexusmods.com/mods/8391/images/9/9-1789382528-1655297033.png[/img]\n<br />[center]\n<br />[img width=418]https://staticdelivery.nexusmods.com/mods/8391/images/9/9-1789382718-2034293696.png[/img]\n<br />\n<br />[/center]\n<br />[/td]\n<br />[td]\n<br />[center][size=5][b][color=#FFF8D6]A World Built From Everyone[/color][/b][/size][/center]\n<br />\n<br />[color=#E1E4E8]Custom Structures lets you create and use custom structures made from other people![/color]\n<br />\n<br />[color=#E1E4E8]Design structures in the browser, export them, and drop them directly into your game.[/color]\n<br />\n<br />[url=https://cu-custom-structures.jimmyking.dev/structures.html][color=#F2C94C][b]More than 1207 structures[/b][/color] [/url][color=#E1E4E8]are already available to discover and use. Woah.[/color]\n<br />[/td]\n<br />[td][img width=460]https://staticdelivery.nexusmods.com/mods/8391/images/9/9-1789382791-727552308.png[/img]\n<br />[center]\n<br />[img width=455]https://staticdelivery.nexusmods.com/mods/8391/images/9/9-1789383144-97659329.png[/img][/center]\n<br />[/td]\n<br />[/tr]\n<br />[/table]\n<br />[center]\n<br />[size=5][b][color=#FFFDF0]WHAT'S INCLUDED?[/color][/b][/size]\n<br />[color=#D6A928]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]\n<br />[table][tr][td][center][size=4][b][color=#FFE082]Custom Structures In-game[/color][/b][/size][/center]\n<br />[color=#D9DDE2]Add fresh new structures filled with dangers and loot to your runs, made from the community!\n<br />Browse structures with the online or in-game structure browser.[/color][/td]\n<br />[td][center][size=4][b][color=#FFD45C]Online Structure Editor and Browser[/color][/b][/size][/center]\n<br />[color=#D9DDE2]Build and edit structures visually with the browser-based editor, and share it with the world!\n<br />Create with custom properties for every tile, liquid, item, and entity.[/color]\n<br />[/td]\n<br />[/tr]\n<br />[/table]\n<br />\n<br />[table][tr][td]\n<br />[center][img]https://staticdelivery.nexusmods.com/mods/8391/images/9/9-1789383609-1787627978.png[/img][/center]\n<br />[/td]\n<br />[td][center]\n<br />[size=5][b][color=#FFF4C2]The Structure Editor[/color][/b][/size][/center]\n<br />\n<br />[color=#D9DDE2]Create, edit, preview, and export your own structures in the online editor![/color]\n<br />\n<br />[center][url=https://cu-structure-editor.web.app][size=4][color=#FFD54F][b][u]OPEN THE EDITOR →[/u][/b][/color][/size][/url][/center]\n<br />[/td]\n<br />[/tr]\n<br />[/table]\n<br />[size=4][b][color=#FFE082]Editor Controls[/color][/b][/size]\n<br />The editor follows the control scheme of Aseprite, and is heavily inspired by said program ^^\n<br />[list]\n<br />[*][b]Middle mouse:[/b] Pick blocks or pan[/*]\n<br />[*][b]Space:[/b] Pan camera[/*]\n<br />[*][b]S:[/b] Select tool[/*]\n<br />[*][b]B: [/b]Brush tool[/*]\n<br />[*][b]Ctrl + C / Ctrl + V:[/b] Copy and paste[/*]\n<br />[*][b]Ctrl + Z / Ctrl + Y: [/b]Undo and redo[/*]\n<br />[/list]\n<br />Otherwise, use the given tools in the application! There's little you can't hover on for help\n<br />\n<br />[center][img width=396]https://staticdelivery.nexusmods.com/mods/8391/images/9/9-1789384076-1921108822.png[/img] [img width=250]https://staticdelivery.nexusmods.com/mods/8391/images/9/9-1789384046-768233069.png[/img]  [img width=493]https://staticdelivery.nexusmods.com/mods/8391/images/9/9-1789383733-958829607.png[/img] [/center]\n<br />\n<br />[line]\n<br />\n<br />[center]\n<br />[size=5][b][color=#FFF4C2]DOWNLOADING COMMUNITY STRUCTURES[/color][/b][/size]\n<br />[color=#D6A928]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color]\n<br />[/center]\n<br />\n<br />[list=1]\n<br />[*]Visit the [url=https://cu-structure-editor.web.app/structures.html][color=#FFD54F][b][u]Structures Library[/u][/b][/color][/url][/*]\n<br />[*]Download any structures you want.[/*]\n<br />[*]Move them into [font=Courier New]the BepInEx/Plugins/Structures [/font]folder[/*]\n<br />[*]Restart the game or run [font=Courier New]reloadstructures[/font] via the console[/*]\n<br />[/list]Alternatively, open the in-game structure browser in the main menu background and download directly into the game!\n<br />\n<br />[center][img]https://staticdelivery.nexusmods.com/mods/8391/images/9/9-1789384352-1789266836.png[/img][/center]\n<br />\n<br />[line]\n<br />[center][size=5][b][color=#FFF4C2]CONSOLE COMMANDS[/color][/b][/size]\n<br />[color=#D6A928]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]\n<br />[table][tr][td][font=Courier New][color=#FFD54F]structure {id}[/color][/font][/td]\n<br />[td]Spawn a custom structure[/td]\n<br />[/tr]\n<br />[tr][td][font=Courier New][color=#FFD54F]locatestructure {id}[/color][/font][/td]\n<br />[td]Locate a custom structure[/td]\n<br />[/tr]\n<br />[tr][td][font=Courier New][color=#FFD54F]reloadstructures[/color][/font][/td]\n<br />[td]Reload all structure files[/td]\n<br />[/tr]\n<br />[/table][center][size=5][b][color=#FFF4C2]INSTALLATION[/color][/b][/size][/center]\n<br />[center][color=#D6A928]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color][/center]\n<br />\n<br />\n<br />[left][size=4][b][color=#FFF8D6]A: Install BepInEx[/color][/b][/size][/left]\n<br />[left][list=1]\n<br />[*]Download [url=https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.3/BepInEx_win_x64_5.4.23.3.zip][color=#FFD54F][b]BepInEx v5.4.23.3 (Winx64)[/b][/color][/url].[/*]\n<br />[*]Open the folder containing [font=Courier New]CasualtiesUnknown.exe[/font].[/*]\n<br />[*]Extract the archive directly into the game folder.[/*]\n<br />[*]Launch the game once, then close it.[/*]\n<br />[*]Confirm that [font=Courier New]BepInEx/Plugins[/font] has been created[/*]\n<br />[/list][/left]\n<br />\n<br />[left][size=4][b][color=#FFF8D6]B: Install Custom Structures[/color][/b][/size][/left]\n<br />[list=1]\n<br />[*]Download [url=https://github.com/jimmyking9999999/CU-Custom-Structures/releases/latest][color=#FFD54F][b]Custom Structures.zip[/b][/color][/url]. (GitHub mirror link)[/*]\n<br />[*]Open [font=Courier New]BepInEx/Plugins[/font].[/*]\n<br />[*]Extract the archive into that folder.[/*]\n<br />[*]Launch the game.[/*]\n<br />[/list][code]CasualtiesUnknownDemo/\n<br />└── BepInEx/\n<br />    └── Plugins/\n<br />        ├── CustomStructures.dll\n<br />        └── Structures/\n<br />            └── YourStructure.txt[/code]Your file system should look like ^\n<br />\n<br />[color=#D6A928]━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[/color]\n<br />[color=#FFF1B8][size=2][i]Why not create a structure and leave your mark on the unknown?[/i][/size][/color]\n<br />",
         "Author": "Jimmyking",
         "Links": {
             "Icon": "https://staticdelivery.nexusmods.com/mods/8391/images/9/9-1771572802-484129458.png",
             "NexusMods": "https://www.nexusmods.com/scavprototype/mods/9"
         },
-        "DownloadUrl": "nexus://scavprototype/9/3789",
+        "DownloadUrl": "nexus://scavprototype/9/4699",
         "NexusGameDomain": "scavprototype",
         "NexusModId": 9,
         "SourceName": "Nexus",
         "ContainsAdultContent": false,
-        "LastUpdated": "2026-11-26T11:10:43.000Z",
-        "ReleaseDate": "2026-11-26T11:10:43.000Z",
-        "SHA256": "e816c5e919c5580fe223c3564bd3fdbd40ef2ebf432efe088aed4ab551a61f71",
+        "LastUpdated": "2026-12-17T11:57:15.000Z",
+        "ReleaseDate": "2026-12-17T11:57:15.000Z",
+        "SHA256": "373fb33a626e1750efd10c03912501b9dc0cd89a26fb499a270fdd275a1fc096",
         "dllSHA256s": {
-            "Custom Structures.dll": "6cb07607c7274b5a0fe602d4b16719273084f8eca2452df8758f7804d7f0490d"
+            "Custom Structures.dll": "db4662aaa99ecb768a4a45c357a2105b805b174bbeccbd33169bf290c1e5b17f"
         },
-        "downloadsSinceLatestVersion": 1558,
+        "downloadsSinceLatestVersion": 0,
         "Dependencies": [
             "nexus-341"
         ],
@@ -57930,19 +57936,23 @@
             {
                 "Version": "v1.4.0",
                 "Changelog": "- Huge optimizations (>10x speeds! Wow!)\n- Added IDs, triggers, logic and command running to structures (Logic gates, activation zones, command triggers, move triggers, spawn triggers, etc...)\n- Added custom lighting objects\n- Updated the structure preview for in-game structures\n- Added decay field\n- Structures can now be downloaded straight from the in-game console using a URL or the structure’s name\n- Fan attachment custom property\n- Lore notes can have the EPDA font\n- Added a slider in the settings menu to tone down vanilla structures\n- Structures now respect CUCoreLib's tagging system\n- Added Backgroundify, to bring foreground entites to the background (cannot be hit)\n- Added lighting to the structure browser. Woah. There's now Dark/Dim/Bright/Fullbright options with the game’s own ambient light settings\n- Added a background dropdown so you can preview structures against any layer’s own background\n- Many nice UI changes\n- Fixed a few items not displaying correctly in-game, or having the wrong values\n- Fixed climbing ropes mixing up the extended and normal variants\n- Mobile support for the browser (limited)\n- Added `wallholes`\n- Loading bar\n- Geysers have a `liquidtype` custom property\n- QoL support, + full world saving qol support\n- Lifepodlights can be in different colors now\n- Magazines spawn with max ammo if in containers by default\n- Scrapeaters and bio terminals have IDs as optional args\n- Fixed lifepod pump spawning issues\n- Fixed multiplayer spawn persistence bug (structures no longer bleed into your own worlds after playing in a lobby)\n- Updated in-game structure browser"
+            },
+            {
+                "Version": "v1.4.1",
+                "Changelog": "- ## v1.4.1 changelog\n- New browser UI!\n- New multiplayer version fixes and compatibility\n- Added teleporting doors! Give two `tutorialdoor`s the same Teleport ID, stand in front of one and you'll be sent to the other (with an adjustable teleport time)\n- Lab doorways can now be opened/closed by ID, and have a Locked option so they only open via ID\n- Activation zones now have Trigger on enter / Trigger on exit checkboxes (old \"activate on leave\" zones still work the same)\n- Lifepod showers have a Reusable option with a cooldown\n- Command triggers support relative positions (`@x`, `@y`, with offsets like `@x+10`) and `@m` for the player who fired the trigger (works in multiplayer!)\n- Added non-uniform scaling (advanced mode), for separate Scale X / Scale Y sliders, and the scale tool's side handles stretch one axis. Wide thornback....\n- Slim ceiling turrets now spawn active, with a Start disabled option (and IDs to toggle them)\n- Buttons can no longer be pressed through solid tiles"
             }
         ],
         "dllNames": [
             "Custom Structures.dll"
         ],
-        "dllVersion": "1.4.0",
+        "dllVersion": "1.4.1",
         "dllVersions": {
-            "Custom Structures.dll": "1.4.0"
+            "Custom Structures.dll": "1.4.1"
         },
         "Statistics": {
-            "Endorsements": 205,
-            "UniqueDownloads": 4505,
-            "TotalDownloads": 7721,
+            "Endorsements": 231,
+            "UniqueDownloads": 5014,
+            "TotalDownloads": 8623,
             "TotalViews": null
         },
         "Images": [
@@ -57993,7 +58003,7 @@
     },
     {
         "LastNotifiedChangelogVersion": "v1.1",
-        "LastQuickCheck": "2026-12-17T10:50:39.032Z",
+        "LastQuickCheck": "2026-12-17T12:00:40.752Z",
         "Id": "nexus-7",
         "Name": "QoL Unknown",
         "Version": "v1.1.9",
@@ -58019,7 +58029,7 @@
         "dllSHA256s": {
             "QoL Unknown.dll": "a19703cb0121a38bee3eaa423b343f4315544f4fda0a5127b32b0d90687ed0b5"
         },
-        "downloadsSinceLatestVersion": 11,
+        "downloadsSinceLatestVersion": 85,
         "Dependencies": [],
         "Changelogs": [
             {

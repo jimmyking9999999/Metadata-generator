@@ -2485,6 +2485,59 @@
         ]
     },
     {
+        "Id": "thunderstore-Steam_Decker-Cu_deck",
+        "Name": "Cu_deck",
+        "Version": "1.0.6",
+        "bepinexVersion": "1.0.6",
+        "bepinexPlugins": {
+            "com.uventus.cu.steamdeckmod": "1.0.6"
+        },
+        "Summary": "Steam Deck overhaul for Casualties: Unknown",
+        "Description": "# 🎮 Steam Deck Overhaul for Casualties: Unknown\r\n\r\n![Version](https://img.shields.io/badge/Version-v1.0.6-4c9aff)\r\n![Platform](https://img.shields.io/badge/Platform-Steam%20Deck-1a9fff)\r\n![Resolution](https://img.shields.io/badge/Screen-1280x800-8a2be2)\r\n![BepInEx](https://img.shields.io/badge/BepInEx-5.4.23.6%20Win%20x64-2ea44f)\r\n\r\n> Full Steam Deck overhaul for **Casualties: Unknown**, tailored around the Deck's **1280×800** screen, thumbsticks, rear paddles, and linear haptic motors.\r\n\r\n---\r\n\r\n## ✨ Overview\r\n\r\nDesigned from the ground up to make playing *Casualties: Unknown* on Steam Deck feel native:\r\n\r\n- 🔍 **Pixel-snapped camera zoom** tuned for 1280×800\r\n- 🎯 **Persistent aim-ring targeting** that holds position on release\r\n- 🧲 **Tether-based quick looting** with a 6-slot placement wheel\r\n- 🎮 **Complete D-Pad navigation** for Inventory, Health, and Crafting menus\r\n- 📳 **Native XInput vibration** crafted for the Deck's linear actuators\r\n- ⚙️ **Dedicated in-game Steam Deck tab** in Settings\r\n\r\n---\r\n\r\n## 📦 Requirements\r\n\r\n- **BepInEx `5.4.23.6` (Windows x64)**\r\n  - Direct download: [BepInEx_win_x64_5.4.23.6.zip](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip)\r\n\r\n---\r\n\r\n## 🛠️ Installation on Steam Deck\r\n\r\n1. Switch to **Desktop Mode**, download `BepInEx_win_x64_5.4.23.6.zip` from the link above, and extract its contents into your **`Casualties Unknown`** game folder.\r\n2. In Steam, open the game's **Properties → Launch Options** and add:\r\n   ```text\r\n   WINEDLLOVERRIDES=\"winhttp=n,b\" %command%\r\n   ```\r\n3. Extract `CUSteamDeckMod_v1.0.6.zip` into the root **`Casualties Unknown`** directory so the plugin is located at:\r\n   ```text\r\n   BepInEx/plugins/CUSteamDeckMod.dll\r\n   ```\r\n4. Launch the game once so BepInEx generates its config file, then close it.\r\n5. Open `BepInEx/config/BepInEx.cfg` and set `HideManagerGameObject` to `true` under `[Chainloader]`:\r\n   ```ini\r\n   [Chainloader]\r\n   HideManagerGameObject = true\r\n   ```\r\n\r\n> **⚠️ Required:** `HideManagerGameObject` defaults to `false` — the mod requires it to be changed to `true`.\r\n\r\n---\r\n\r\n## 🕹️ Steam Deck Controls & Back Paddles\r\n\r\n### Back Paddles (Steam Input)\r\n\r\nBind the 4 rear paddles to these keyboard keys in **Steam Input**:\r\n\r\n| Paddle | Keybind | Action |\r\n| :---: | :---: | :--- |\r\n| **L4** | `V` | Hold to smoothly zoom camera out to 100% |\r\n| **L5** | `B` | Bark |\r\n| **R4** | `T` | Drop item from active hand |\r\n| **R5** | `X` | Toggle Ragdoll |\r\n\r\n### Core Steam Deck Layout\r\n\r\n| Input | Action |\r\n| :--- | :--- |\r\n| **Left Stick** | Move / Move items in Inventory, or slow-drag medical items in Health menu (while holding `A`) |\r\n| **Right Stick** | Aim within a ring around the character (keeps position on release) / Select slot in Quick Loot wheel |\r\n| **R3** | Toggle free mouse cursor *(automatically enabled in menus)* |\r\n| **RT / LT** | Attack in world (`RT`) / Interact & UI click (`LT`) |\r\n| **A / B / X / Y** | Jump (`A`) · Back / Pause (`B`) · Swap Hands (`X`) · Inventory / Open Quick Loot Wheel (`Y`) |\r\n| **LB / RB** | Highlight nearby items with tether lines & cycle targets; press `Y` while active to open the 6-slot placement wheel |\r\n| **D-Pad (World)** | `Left` / `Right`: Game speed −/+ 1 step · `Up`: `Ctrl` · `Down`: `Shift` |\r\n| **D-Pad (Menus)** | Full slot/recipe navigation (`X` to Sleep and `Y` to Exercise in Health menu) |\r\n\r\n---\r\n\r\n## 📳 Native Haptic Feedback\r\n\r\nCustom XInput rumble patterns tuned specifically for the Steam Deck's linear actuators:\r\n\r\n| Category | Feedback Patterns |\r\n| :--- | :--- |\r\n| **Health & Status** | Heavy thud on sudden pain spikes, passive sharp buzz while exerted/exhausted, subtle swells while applying bandages, and heartbeat micro-ticks in the Health menu |\r\n| **Weapons & Explosions** | Scaling rolling rumble when firing firearms (pistols, rifles, shotguns) and during nearby explosions (dynamite, mines, exploding turrets) |\r\n| **World & Interactions** | Micro-ticks when breaking blocks, crisp taps on killing hostile creatures, sharp buzz when shaking a Medcrate lock in the wrong spot, and rolling rumble during earthquakes |\r\n\r\n---\r\n\r\n## ⚙️ Configuration\r\n\r\nOpen **Settings → Steam Deck** directly in-game to customize:\r\n\r\n- **Vibration** toggle & **Vibration Intensity** slider (`0%–100%`, default `100%`) with instant live test pulses\r\n- **Sensitivities:** `RingAimSensitivity`, `FreeMouseSensitivity`, and `MedicalDragSensitivity`\r\n- **Camera zoom multiplier** and **back paddle keybinds** *(includes **Reset to Defaults**)*\r\n\r\n> Alternatively, edit `BepInEx/config/CUSteamDeckMod.cfg` manually after launching the game once.",
+        "Author": "Steam_Decker",
+        "Links": {
+            "Icon": "https://ccdn.thunderstore.io/live/repository/icons/Steam_Decker-Cu_deck-1.0.6.png",
+            "Thunderstore": "https://thunderstore.io/c/casualties-unknown/p/Steam_Decker/Cu_deck/",
+            "Website": "https://steamcommunity.com/sharedfiles/filedetails/?id=3851217285"
+        },
+        "DownloadUrl": "https://thunderstore.io/package/download/Steam_Decker/Cu_deck/1.0.6/",
+        "ThunderstoreFullName": "Steam_Decker-Cu_deck",
+        "Uuid4": "a5c0e2b7-7ea7-46e1-af35-eb221a99e24f",
+        "SourceName": "Thunderstore",
+        "ContainsAdultContent": false,
+        "LastUpdated": "2026-12-21T19:16:32.991987Z",
+        "ReleaseDate": "2026-12-21T19:16:30.940826Z",
+        "SHA256": "ebfc1165647d82564075ec566191bebc5d799a2f8ca4aa8d277bb055986c3e94",
+        "FileSizeBytes": 90219,
+        "dllSHA256s": {
+            "CUSteamDeckMod.dll": "cd60baebbf955a52299ed83ff3290ea940734dfd34814385314f70447341de24"
+        },
+        "downloadsSinceLatestVersion": 0,
+        "Dependencies": [
+            "BepInEx-BepInExPack-5.4.2305"
+        ],
+        "Changelogs": [],
+        "dllNames": [
+            "CUSteamDeckMod.dll"
+        ],
+        "dllVersion": "1.0.6",
+        "dllVersions": {
+            "CUSteamDeckMod.dll": "1.0.6"
+        },
+        "Statistics": {
+            "TotalDownloads": 0,
+            "Rating": 0
+        },
+        "Images": [
+            "https://ccdn.thunderstore.io/live/repository/icons/Steam_Decker-Cu_deck-1.0.6.png"
+        ],
+        "tags": [
+            "AI Generated",
+            "Misc",
+            "Mods"
+        ]
+    },
+    {
         "Id": "thunderstore-SuzuAy-SaveManager",
         "Name": "SaveManager",
         "Version": "0.7.4",

@@ -1961,7 +1961,10 @@ function hasAiGeneratedTag(tags) {
   if (!Array.isArray(tags)) {
     return false;
   }
-  return tags.some((tag) => String(tag ?? "").trim().toLowerCase() === "ai-generated");
+  return tags.some((tag) => {
+    const normalized = String(tag ?? "").trim().toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+    return normalized === "ai-generated" || normalized === "ai-generated-content";
+  });
 }
 
 async function sendDiscordNotification(notification) {

@@ -571,6 +571,7 @@ async function buildThunderstoreNotification(previousEntry, entry, pkg, version,
     username: THUNDERSTORE_DISCORD_USERNAME,
     avatarUrl: THUNDERSTORE_AVATAR_URL,
     content: pkg.has_nsfw_content === true ? ADULT_MOD_MESSAGE : "",
+    tags: Array.isArray(entry?.tags) ? entry.tags : (Array.isArray(pkg?.categories) ? pkg.categories : []),
     embed: {
       title: pkg.name,
       url: pkg.package_url,
@@ -1826,6 +1827,7 @@ function buildNotification(previousEntry, nextEntry, archiveContext) {
   if (previousEntry === undefined) {
     return {
       kind: "created",
+      tags: Array.isArray(nextEntry?.nexusTags) ? nextEntry.nexusTags : [],
       content: buildDiscordMessage(nextEntry),
       embed: createDiscordEmbed({
         type: "created",
@@ -1845,6 +1847,7 @@ function buildNotification(previousEntry, nextEntry, archiveContext) {
 
     return {
       kind: "updated",
+      tags: Array.isArray(nextEntry?.nexusTags) ? nextEntry.nexusTags : [],
       content: buildDiscordMessage(nextEntry),
       embed: createDiscordEmbed({
         type: "updated",
@@ -1954,11 +1957,21 @@ function getWebhookUrls(base) {
   )];
 }
 
+function hasAiGeneratedTag(tags) {
+  if (!Array.isArray(tags)) {
+    return false;
+  }
+  return tags.some((tag) => String(tag ?? "").trim().toLowerCase() === "ai-generated");
+}
+
 async function sendDiscordNotification(notification) {
+  const aiGeneratedUrls = notification.kind === "created" && hasAiGeneratedTag(notification.tags)
+    ? getWebhookUrls("DISCORD_WEBHOOK_URL_AI_GENERATED")
+    : [];
   const validUrls = notification.embed?.title && notification.content === ADULT_MOD_MESSAGE
     ? getWebhookUrls("DISCORD_WEBHOOK_URL_NSFW")
     : notification.kind === "created"
-    ? getWebhookUrls("DISCORD_WEBHOOK_URL_RELEASES")
+    ? (aiGeneratedUrls.length > 0 ? aiGeneratedUrls : getWebhookUrls("DISCORD_WEBHOOK_URL_RELEASES"))
     : getWebhookUrls("DISCORD_WEBHOOK_URL");
 
   if (validUrls.length === 0) {

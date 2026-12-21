@@ -2648,59 +2648,6 @@
         ]
     },
     {
-        "Id": "thunderstore-Turianel_mod_team-DailySeeds",
-        "Name": "DailySeeds",
-        "Version": "0.3.0",
-        "bepinexVersion": "0.3.0",
-        "bepinexPlugins": {
-            "dailyseeds.cu": "0.3.0"
-        },
-        "Summary": "Daily and Weekly seeded runs: everyone plays the same world and competes on an online leaderboard.",
-        "Description": "# Daily Seeds\n\nEveryone plays the same world and competes on a shared online leaderboard.\n\n- **Daily**: a new world every day (UTC). One attempt per difficulty.\n- **Weekly**: a new world every Monday (UTC). Unlimited attempts; your best run counts.\n\nEach difficulty preset (Tough, Relaxed, Paradise, Desolate, Unchipped, Endless) has its own world and its own leaderboard.\n\nPublic leaderboard: <https://dailyseeds.dailyseeds-server.workers.dev/leaderboard>\n\n> **Public alpha.** Expect bugs, and leaderboards may be reset while testing. Please report problems on [GitHub](https://github.com/Turianel/Daily-Seeds/issues) and attach `BepInEx/LogOutput.log`.\n\n## Requirements\n\n- Steam version of the game: the leaderboard signs you in with Steam. Without a connection you can still play offline, but those runs are not ranked.\n- **QoL Unknown** (installed automatically as a dependency): it generates the seeded world.\n- Optional: **Casualties: Together** for multiplayer seeded runs. Only the host needs Daily Seeds.\n\n## How to play\n\n1. On the main menu, click the **Daily Seeds** sign.\n2. Pick **Daily** or **Weekly**, then a difficulty, then press **Next**.\n3. Choose a character and press **Start**.\n\nThe right side shows the leaderboard; click a row to see that run's mods and layers. **? How it works** opens the in-game guide.\n\nYou can continue a seeded run with the normal save and exit at the end of a layer. Continue before the period ends and keep the same mods.\n\n## Score\n\n| | Points |\n|---|---|\n| Depth on the way down (layers 1 to 10) | +10 per metre |\n| Finishing layer 10 | +20000 |\n| Reaching an ending (the credits) | +2000 |\n| In-game time | −1 per second |\n\n## Leaderboards\n\n1. **Solo or Multiplayer.**\n2. **Daily or Weekly.**\n3. **Vanilla, Prepared or Modded.** Vanilla: no mods that change the game (libraries, approved fixes and QoL Unknown with its default gameplay options are fine). Prepared: loadout mods. Modded: any other gameplay mod. Mods the server does not know yet count as Modded until they are reviewed.\n4. **Difficulty.**\n\nA run is not ranked if cheats were used, the run settings differ from the preset, an older save was loaded, or mods changed during the run.\n\n## Data sent to the server\n\nYour SteamID (only to confirm you own the game, never shown), your Steam name and avatar (shown on the leaderboard), the list of installed mods, the game version, the run statistics and a fingerprint of each generated layer. Nothing else.",
-        "Author": "Turianel_mod_team",
-        "Links": {
-            "Icon": "https://ccdn.thunderstore.io/live/repository/icons/Turianel_mod_team-DailySeeds-0.3.0.png",
-            "Thunderstore": "https://thunderstore.io/c/casualties-unknown/p/Turianel_mod_team/DailySeeds/",
-            "Website": "https://github.com/Turianel/Daily-Seeds"
-        },
-        "DownloadUrl": "https://thunderstore.io/package/download/Turianel_mod_team/DailySeeds/0.3.0/",
-        "ThunderstoreFullName": "Turianel_mod_team-DailySeeds",
-        "Uuid4": "7d243200-27dd-4f15-b520-deca50172766",
-        "SourceName": "Thunderstore",
-        "ContainsAdultContent": false,
-        "LastUpdated": "2026-12-11T19:47:01.696523Z",
-        "ReleaseDate": "2026-12-02T23:56:15.438783Z",
-        "SHA256": "38eaea3163497c8a8fef094bd01a47a6fd58b31433297fba3112e746913d7bc0",
-        "FileSizeBytes": 131525,
-        "dllSHA256s": {
-            "DailySeeds.dll": "06c5dfb6df772f5b906b6edc788d62635258ac5b4fee3642006b542452c55d08"
-        },
-        "downloadsSinceLatestVersion": 2,
-        "Dependencies": [
-            "BepInEx-BepInExPack-5.4.2305",
-            "Jimmyking-QoL_Unknown-1.1.5"
-        ],
-        "Changelogs": [],
-        "dllNames": [
-            "DailySeeds.dll"
-        ],
-        "dllVersion": "0.3.0",
-        "dllVersions": {
-            "DailySeeds.dll": "0.3.0"
-        },
-        "Statistics": {
-            "TotalDownloads": 66,
-            "Rating": 0
-        },
-        "Images": [
-            "https://ccdn.thunderstore.io/live/repository/icons/Turianel_mod_team-DailySeeds-0.3.0.png"
-        ],
-        "tags": [
-            "AI Generated",
-            "Mods"
-        ]
-    },
-    {
         "Id": "thunderstore-WhiteFaceCOMM-JosyImplantsMod",
         "Name": "JosyImplantsMod",
         "Version": "0.0.2",

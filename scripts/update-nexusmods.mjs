@@ -1968,13 +1968,15 @@ function hasAiGeneratedTag(tags) {
 }
 
 async function sendDiscordNotification(notification) {
-  const aiGeneratedUrls = notification.kind === "created" && hasAiGeneratedTag(notification.tags)
+  const aiGeneratedUrls = hasAiGeneratedTag(notification.tags)
     ? getWebhookUrls("DISCORD_WEBHOOK_URL_AI_GENERATED")
     : [];
   const validUrls = notification.embed?.title && notification.content === ADULT_MOD_MESSAGE
     ? getWebhookUrls("DISCORD_WEBHOOK_URL_NSFW")
+    : aiGeneratedUrls.length > 0
+    ? aiGeneratedUrls
     : notification.kind === "created"
-    ? (aiGeneratedUrls.length > 0 ? aiGeneratedUrls : getWebhookUrls("DISCORD_WEBHOOK_URL_RELEASES"))
+    ? getWebhookUrls("DISCORD_WEBHOOK_URL_RELEASES")
     : getWebhookUrls("DISCORD_WEBHOOK_URL");
 
   if (validUrls.length === 0) {

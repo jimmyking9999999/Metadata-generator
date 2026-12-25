@@ -51,32 +51,32 @@
     {
         "Id": "thunderstore-CasPsyDev-CasualtyPsychology",
         "Name": "CasualtyPsychology",
-        "Version": "0.8.3",
-        "bepinexVersion": "4.0.8.3",
+        "Version": "1.0.3",
+        "bepinexVersion": "4.1.0.3",
         "bepinexPlugins": {
-            "com.carlo.casualtiesunknown.psychology": "4.0.8.3"
+            "com.carlo.casualtiesunknown.psychology": "4.1.0.3"
         },
         "Summary": "Reworks mental health in Casualties Unknown with 6 mood pillars, randomized traits, panic attacks, directional head trauma, sleep events, and contextual dialogue.",
-        "Description": "<div align=\"center\">\n\n![Casualty Psychology](https://files.catbox.moe/80k3s1.png)\n\n**v0.8.3**\n\n> **Casualty Psychology** reworks how mental health works in Cas:U. Fear, trauma, bad injuries, pitch darkness, and being alone all feed into how your Sawian holds together down in the caves. It's up to you how good their day is going to be.\n\n![divider](https://files.catbox.moe/5ep62r.png)\n\n</div>\n\n## Requirements & Install\n\n- **Casualties Unknown** (Full release. For Demo, use CASPSY 0.7.4)\n- **[BepInEx 5](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.5)** (x64)\n- **[CUCoreLib](https://www.nexusmods.com/scavprototype/mods/341)**\n\nInstall with a Thunderstore mod manager (r2modman / Gale), or manually:\n1. Install **BepInEx 5** in your game folder if you don't have it yet.\n2. Drop `CUCoreLib.dll` and `CasualtyPsychology.dll` into `BepInEx/plugins/`.\n3. Copy `Assets/CasualtyPsychology` into `BepInEx/plugins/Assets/CasualtyPsychology/`.\n4. Boot the game once to generate the config. You can change most settings in-game under **Options** (**Psychology** button).\n\n<div align=\"center\">\n\n![divider](https://files.catbox.moe/5ep62r.png)\n\n</div>\n\n## What It Does\n\n### ![Mood](https://files.catbox.moe/055nq9.png) Mood, Traits & Trauma\nInstead of one happiness bar, mood is split across six stats (**Valence**, **Arousal**, **Agency**, **Predictability**, **Social**, and **Goal Satisfaction**). Each run also rolls up to 3 starting traits out of 16, from resilience and fatalism to transhumanism. Or none.\n\nYou, and your expie will remember the bad. Getting hit by bear traps, mines, or turrets leaves phobias and trauma imprinted in the mind, that can set off auditory flashbacks later during panic attacks. Survive around a hazard without getting hurt and your Sawian slowly gets used to it, and maybe a little confident.\n\n### ![Panic](https://files.catbox.moe/qcacxe.png) Panic, Somatics & Head Trauma\n- **Adrenaline & Pain Storms**: Heavy hits numb the pain for a few seconds so you have time to bandage up before it all hits at once, a grace period if you will.\n- **Panic Attacks**: High stress and bad mood ramp up from simple tremors into food refusal, weapon sway, movement slowdown, blocked actions, vomiting, hallucinations, etcetera.\n- **Head Injuries**: Hits track where the skull took damage (**Brow**, **Temples**, **Crown**, **Occiput**). Depending on the zone, you can end up with slurred speech, garbled dialogue, scrambled labels, lobotomies, or other fun effects apart from the vanilla ones. Healing with **Braingrow** also conditions your Sawian differently if you do it mid-fight versus somewhere safe.\n- **Despair & Crises**: It may be worth keeping a move on to avoid certain impulses your sawian may have. Leave them at rock bottom for long enough and the consequences are dire. It is your responsibility to upkeep your sawian and maintaining them happy, throughout the rocky roads of the caves.\n\n### ![Sleep](https://files.catbox.moe/tq02nt.png) Sleep & Darkness\nWhere you rest actually matters. Pods, lit campfires, and teammates keep sleep calm. Passing out or sleeping in pitch darkness next to corpses or traps risks **nightmares** and **sleep paralysis** (freezing you in place for up to 40 seconds unless something snaps you out of it). Light sources, sleeping pills, or a plushie stop paralysis.\n\n### ![Dossier](https://files.catbox.moe/bmz4m9.png) Dossier & Dialogue\n- **Clinical Intake Dossier**: An e-ink tablet you start with in the pod. Open it to check your rolled traits, conditions, stress tendencies, head notes, and memory log.\n- **Dialogue & Unchipped**: Over a thousand lines split across **Expie**, **Milky**, and **Dune** for wounds, darkness, amputations, haggling, and recovery. With some indicators for those that like the unchipped challenge.\n\n### ![Items](https://files.catbox.moe/qlzm1m.png) Items & Survival Changes\n- **Mindclean**: Clears 30 trauma with some dizziness and nausea, with a 70/30 gamble on wiping bad memories vs good ones. Do YOU wanna take the gamble?\n- **Plushies & Prosthetics**: Plushies ground panic warnings and prevent sleep paralysis. Having steel or PEO prosthetics packed makes cutting a limb off a lot less rough (especially with **Transhumanism**).\n- **Diet, Crystals & Last Stand**: Eating the same food repeatedly gives diminishing returns, Soothing Crystal Shards burn faster when depressed, and Last Stand checks your current agency, resilience, plushies, and teammates instead of an old happiness snapshot, making it more difficult to roll at rock bottom.\n- **Among the many, many changes that the mod brings**\n\nIf you want all the exact numbers, trait tables, and full command list, check `GUIDE.md` inside the zip.\n\n<div align=\"center\">\n\n![divider](https://files.catbox.moe/5ep62r.png)\n\n</div>\n\n## Commands, Config & Compatibility\n\n<details>\n<summary><b>Console Commands</b></summary>\n\nHit `~` to open the console and use `psych` (full syntax and MP selectors like `@a` are in `GUIDE.md`, this is just simple commands):\n- `psych status` - Shows pillars, traits, trauma, panic, and crisis stage.\n- `psych reset` / `heal` - Clears trauma and phobias, stops panic, and resets pillars.\n- `psych pillar add v20 a-10` - Views or edits pillars.\n- `psych trait` - Lists, adds, removes, or rerolls traits.\n- `psych head <brow|temple|crown|occiput> <dmg>` - Tests directional brain damage.\n- `psych panic <1|2|3|stop>` - Starts or stops a panic attack.\n- `psych nightmare now` / `psych paralysis now` - Triggers sleep events.\n- `psych dossier` - Spawns an intake dossier.\n\n</details>\n\n<details>\n<summary><b>Config & Menu</b></summary>\n\nMost options can be changed live from the in-game **Psychology** menu (next to the game logo) or in `BepInEx/config/CasualtyPsychology.cfg`. You can adjust decay rates, trauma multipliers, dialogue frequency, screen effects, or toggle panic, flashbacks, sleep paralysis, mindwipe revamp, and terminal suicide on or off.\n\n</details>\n\n<details>\n<summary><b>Multiplayer & Compatibility</b></summary>\n\n- **Multiplayer**: Works with **Krokosha Casualties MP**. Host trait and condition rules sync for the session without overwriting your own preset, and everyone gets their own dossier, traits, and conditions. Both host and clients need the mod (and on the same version).\n- **Euphoric**: Works well alongside it.\n- **Gunsaw Genetics**: Works, though custom species balance can be a bit hit or miss, still figuring it out.\n- **Overhauls**: No official ports yet. Stacking big health overhauls can cause fast trauma spirals, so lower the trauma multipliers in config if it gets too rough.\n- **Addon dialogue**: Built-in lines/support for *Casualties: Under the Influence* (comradefoxx), *Collars: Unknown* (gouxi), and *Substances Expanded* (Shiri).\n\n</details>\n\n<div align=\"center\">\n\n![divider](https://files.catbox.moe/5ep62r.png)\n\n</div>\n\n## Credits\n\n- Built with **BepInEx 5** and **Harmony**.\n- Powered by **[CUCoreLib](https://www.nexusmods.com/scavprototype/mods/341)** by **JimmyKing**.\n- **Krokosha/Larry** for the Multiplayer framework.\n- **Nullrot**: Writing & Artwork.\n- **Raz0rDisk**: Writing.\n- **JMoldy (Kallin)**: Writing & mod idea.\n- **Toky**: Header/thumbnail art.\n\n<div align=\"center\">\n\n![divider](https://files.catbox.moe/5ep62r.png)\n\n*\"We suffer more often in imagination than in reality.\"*\n- Seneca\n\n</div>",
+        "Description": "<div align=\"center\">\n\n![Casualty Psychology](https://files.catbox.moe/80k3s1.png)\n\n**v1.0.3**\n\n> **Casualty Psychology** reworks how mental health works in Cas:U. Fear, trauma, bad injuries, pitch darkness, and being alone all feed into how your Sawian holds together down in the caves. It's up to you how good their day is going to be.\n\n![divider](https://files.catbox.moe/5ep62r.png)\n\n</div>\n\n## Requirements & Install\n\n- **Casualties Unknown** (Full release. For Demo, use CASPSY 0.7.4)\n- **[BepInEx 5](https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.5)** (x64)\n\nInstall with a Thunderstore mod manager (r2modman / Gale), or manually:\n1. Install **BepInEx 5** in your game folder if you don't have it yet.\n2. Drop `CasualtyPsychology.dll` into `BepInEx/plugins/`. (CUCoreLib is no longer required.)\n3. Copy `Assets/CasualtyPsychology` into `BepInEx/plugins/Assets/CasualtyPsychology/`.\n4. Boot the game once to generate the config. You can change most settings in-game from the **Psychology** menu (next to the main menu logo).\n\n<div align=\"center\">\n\n![divider](https://files.catbox.moe/5ep62r.png)\n\n</div>\n\n## What It Does\n\n### ![Mood](https://files.catbox.moe/055nq9.png) Mood, Traits & Trauma\nInstead of one happiness bar, mood is split across six stats (**Valence**, **Arousal**, **Agency**, **Predictability**, **Social**, and **Goal Satisfaction**). Each run also rolls up to 3 starting traits out of 16, from resilience and fatalism to transhumanism. Or none.\n\nYou, and your expie will remember the bad. Getting hit by bear traps, mines, or turrets leaves phobias and trauma imprinted in the mind, that can set off auditory flashbacks later on. Survive around a hazard without getting hurt and your Sawian slowly gets used to it, and maybe a little confident.\n\n### ![Panic](https://files.catbox.moe/qcacxe.png) Panic, Somatics & Head Trauma\n- **Adrenaline & Pain Storms**: Heavy hits numb the pain for a few seconds so you have time to bandage up before it all hits at once, a grace period if you will.\n- **Panic Attacks**: High stress and bad mood ramp up from simple tremors into food refusal, weapon sway, movement slowdown, blocked actions, vomiting, hallucinations, etcetera.\n- **Head Injuries**: Hits track where the skull took damage (**Brow**, **Temples**, **Crown**, **Occiput**). Depending on the zone, you can end up with slurred speech, garbled dialogue, scrambled labels, lobotomies, or other fun effects apart from the vanilla ones. Healing with **Braingrow** also conditions your Sawian differently if you do it mid-fight versus somewhere safe.\n- **Despair & Crises**: It may be worth keeping a move on to avoid certain impulses your sawian may have. Leave them at rock bottom for long enough and the consequences are dire. It is your responsibility to upkeep your sawian and maintain them happy, throughout the rocky roads of the caves.\n\n### ![Sleep](https://files.catbox.moe/tq02nt.png) Sleep & Darkness\nWhere you rest actually matters. Pods, lit campfires, and teammates keep sleep calm. Passing out or sleeping in pitch darkness next to corpses or traps risks **nightmares** and **sleep paralysis** (freezing you in place for up to 40 seconds unless something snaps you out of it). Light sources, sleeping pills, or a plushie stop paralysis.\n\n### ![Dossier](https://files.catbox.moe/bmz4m9.png) Dossier & Dialogue\n- **Clinical Intake Dossier**: A scrollable e-ink tablet you start with in the pod. Open it to check your rolled traits, conditions, stress tendencies, head notes, and memory log (and swap dossiers to read your teammates' files in multiplayer).\n- **Dialogue & Unchipped**: Over a thousand lines split across **Expie**, **Milky**, and **Dune** for wounds, darkness, amputations, haggling, and recovery. With some indicators for those that like the unchipped challenge.\n\n### ![Items](https://files.catbox.moe/qlzm1m.png) Items & Survival Changes\n- **Mindclean**: Clears 30 trauma with some dizziness and nausea, with a 70/30 gamble on wiping bad memories vs good ones. Do YOU wanna take the gamble?\n- **Plushies & Prosthetics**: Plushies ground panic warnings and prevent sleep paralysis. Having steel or PEO prosthetics packed makes cutting a limb off a lot less rough (especially with **Transhumanism**).\n- **Diet, Crystals & Last Stand**: Eating the same food repeatedly gives diminishing returns, Soothing Crystal Shards burn faster when depressed, and Last Stand checks your current agency, resilience, plushies, and teammates instead of an old happiness snapshot, making it more difficult to roll at rock bottom.\n- **Among the many, many changes that the mod brings**\n\nIf you want all the exact numbers, trait tables, and full command list, check `GUIDE.md` inside the zip.\n\n<div align=\"center\">\n\n![divider](https://files.catbox.moe/5ep62r.png)\n\n</div>\n\n## Commands, Config & Compatibility\n\n<details>\n<summary><b>Console Commands</b></summary>\n\nHit `~` to open the console and use `psych` (full syntax and MP selectors like `@a` are in `GUIDE.md`, this is just simple commands):\n- `psych status` - Shows pillars, traits, trauma, panic, and crisis stage.\n- `psych reset` / `heal` - Clears trauma and phobias, stops panic, and resets pillars.\n- `psych pillar add v20 a-10` - Views or edits pillars.\n- `psych trait` - Lists, adds, removes, or rerolls traits.\n- `psych head <brow|temple|crown|occiput> <dmg>` - Tests directional brain damage.\n- `psych panic <1|2|3|stop>` - Starts or stops a panic attack.\n- `psych regret [trigger|schedule|clear|status]` - Tests or clears suicide regret panic.\n- `psych selfharm [cut|suicide]` - Tests self-harm or suicide cut scaling.\n- `psych nightmare now` / `psych paralysis now` - Triggers sleep events.\n- `psych dossier` - Spawns an intake dossier.\n- `dialogue <conversation_id>` - Plays a scripted dialogue sequence (singleplayer).\n\n</details>\n\n<details>\n<summary><b>Config & Menu</b></summary>\n\nMost options can be changed live from the in-game **Psychology** menu (next to the game logo) or in `BepInEx/config/CasualtyPsychology.cfg`. Includes one-click difficulty presets (**RELAXED**, **STANDARD**, **HARSH**, **CUSTOM**), species distress and meal monotony sliders, decay/trauma/panic rate tuning, dialogue frequency, screen effects, and toggles for panic, flashbacks, sleep paralysis, mindwipe revamp, and terminal suicide.\n\n</details>\n\n<details>\n<summary><b>Multiplayer & Compatibility</b></summary>\n\n- **Multiplayer**: Works with **Casualties Together 5.5+**. Host trait and condition rules sync for the session without overwriting your own preset, everyone rolls their own traits and WoundView/dossier IDs, and dossiers tag owners so you can inspect your friends' files too. Both host and clients need the mod on the same version.\n- **QoL Unknown (Quickstart)**: Automatically calibrates the dossier and seeds trait-weighted memories, trauma, and mood when starting on deeper layers.\n- **Medical Brutalism**: Auto-detected at startup with softer pain/bleed/panic scaling.\n- **Euphoric**: Works well alongside it.\n- **Gunsaw Genetics**: Works, though custom species balance can be a bit hit or miss, still figuring it out.\n- **Overhauls**: No official ports yet. Stacking big health overhauls can cause fast trauma spirals, so lower the trauma multipliers in config if it gets too rough.\n- **Addon dialogue**: Built-in lines/support for *Casualties: Under the Influence* (comradefoxx), *Collars: Unknown* (gouxi), and *Substances Expanded* (Shiri).\n\n</details>\n\n<div align=\"center\">\n\n![divider](https://files.catbox.moe/5ep62r.png)\n\n</div>\n\n## Credits\n\n- Built with **BepInEx 5** and **Harmony**.\n- **Krokosha/Larry** for the Multiplayer framework.\n- **Raz0rDisk**: Writing.\n- **JMoldy (Kallin)**: Writing & mod idea.\n- **Toky**: Header/thumbnail art.\n\n<div align=\"center\">\n\n![divider](https://files.catbox.moe/5ep62r.png)\n\n*\"We suffer more often in imagination than in reality.\"*\n- Seneca\n\n</div>",
         "Author": "CasPsyDev",
         "Links": {
-            "Icon": "https://ccdn.thunderstore.io/live/repository/icons/CasPsyDev-CasualtyPsychology-0.8.3.png",
+            "Icon": "https://ccdn.thunderstore.io/live/repository/icons/CasPsyDev-CasualtyPsychology-1.0.3.png",
             "Thunderstore": "https://thunderstore.io/c/casualties-unknown/p/CasPsyDev/CasualtyPsychology/",
             "Website": null
         },
-        "DownloadUrl": "https://thunderstore.io/package/download/CasPsyDev/CasualtyPsychology/0.8.3/",
+        "DownloadUrl": "https://thunderstore.io/package/download/CasPsyDev/CasualtyPsychology/1.0.3/",
         "ThunderstoreFullName": "CasPsyDev-CasualtyPsychology",
-        "Uuid4": "12524fa6-e99c-4816-8eef-ad6ab34820f7",
+        "Uuid4": "44512202-2493-470d-9672-7fbb767ac0c6",
         "SourceName": "Thunderstore",
         "ContainsAdultContent": false,
-        "LastUpdated": "2026-11-21T01:03:47.427060Z",
+        "LastUpdated": "2026-12-25T01:06:08.835876Z",
         "ReleaseDate": "2026-11-21T01:03:30.737168Z",
-        "SHA256": "b27f6dd25e7b7753a15c865b80512cf68f2fa45f539985cd72dc587e384726b9",
-        "FileSizeBytes": 1663056,
+        "SHA256": "0376aafbc817ee02f789e8ccdad6a90a6589c7ce8dafadc34f8c48f2ed6b2b44",
+        "FileSizeBytes": 1949084,
         "dllSHA256s": {
-            "CasualtyPsychology.dll": "edb044e941c43251d8d8034b946369c6bd07454b8d03ed04662130858bff31f9"
+            "CasualtyPsychology.dll": "99a1b340e9f0fef40d75246584774937fdc41560b430b93bb0b82551deb747d6"
         },
-        "downloadsSinceLatestVersion": 21,
+        "downloadsSinceLatestVersion": 12,
         "Dependencies": [
             "BepInEx-BepInExPack-5.4.2305"
         ],
@@ -84,25 +84,30 @@
             {
                 "Version": "0.8.3",
                 "Changelog": "## 0.8.3\n- 4.0.8.3\n- Added the Transhumanism trait and prosthetic limb reactions (having PEO, steel, or peg limbs packed changes how your Sawian handles amputation and limb loss, with new dialogue for all three characters)\n- Expanded terminal suicide (tossing equipped autopumps away and refusing epinephrine or combat pens during fibrillation/cardiac arrest)\n- Fixed hug spam crashing mood into the dirt (Milky refusals and repeated failed hugs)\n- Fixed the intake dossier respawning every time you load a save, and synced individual dossier traits, conditions, and specimen info in multiplayer\n- Cleaned up the WoundView brain status tooltip (localized, less wordy, and gets harder to follow as brain health drops)\n- Updated GUIDE.md and touched up the Psi icon"
+            },
+            {
+                "Version": "1.0.3",
+                "Changelog": "## 1.0.3\n- 4.1.0.3\n- Redrew all moodles and added dedicated moodles: Veteran, Regret, Numb, Paranoia, Flow and Analgesia (and reworked the Dossier texture)\n- Phantom/illusion traders now have distinct properties. They now dissolve in a cloud of dust and made certain variants be rarer than others (and gated them behind thresholds)\n- Polished nightmare/sleep paralysis cycle to be cleaner and sound/feel more dreadful (mainly the latter)\n- Cryo-drones now provide the correct combat kill relief, and throttled their memory and hit salience/intensity to match damage done per bullet (Not including the hypothermia it can cause)\n- Switched dialogue to a magaziner's shuffle to prevent repetition between dialogues\n- Added 6 lore notes. You should probably not stare at them for too long.\n- Added the mammalian dive reflex, in such that using an ice pack on the head will blunt panic and arousal, less effective on Dune\n- Fixed panic and stress related heart rate spikes pushing into fibrillation, unchipped LOS shader hiding caspsy formatted dialogue and the stray blip from the prewarn screen\n- Enabled verbose logging by default, you can turn it off but bug reports will be harder for me /shrug\n- Also removed unused textures that i never bothered to remove since like 12 versions back"
             }
         ],
         "dllNames": [
             "CasualtyPsychology.dll"
         ],
-        "dllVersion": "4.0.8.3",
+        "dllVersion": "4.1.0.3",
         "dllVersions": {
-            "CasualtyPsychology.dll": "4.0.8.3"
+            "CasualtyPsychology.dll": "4.1.0.3"
         },
         "Statistics": {
-            "TotalDownloads": 21,
+            "TotalDownloads": 420,
             "Rating": 0
         },
         "Images": [
-            "https://ccdn.thunderstore.io/live/repository/icons/CasPsyDev-CasualtyPsychology-0.8.3.png"
+            "https://ccdn.thunderstore.io/live/repository/icons/CasPsyDev-CasualtyPsychology-1.0.3.png"
         ],
         "tags": [
-            "Mods",
-            "Audio"
+            "Audio",
+            "Misc",
+            "Mods"
         ]
     },
     {
@@ -627,7 +632,7 @@
     {
         "Id": "thunderstore-casualexpie-SaveAnywhere",
         "Name": "SaveAnywhere",
-        "Version": "2.1.3",
+        "Version": "2.1.4",
         "bepinexVersion": "2.1.1",
         "bepinexPlugins": {
             "saveanywhere": "2.1.1"
@@ -636,23 +641,23 @@
         "Description": "# Stasis\n\n> **Save Anywhere is now Stasis.** Same mod, new name. This package keeps its old name on Thunderstore, but what it installs is Stasis. Your save slots, settings and cloud saves carry over by themselves the first time you start the game, so you don't need to do anything.\n\n## Cloud saves: read this section first\n\nCloud backup is off by default and completely optional. When you turn it on, an anonymous ID is created to link you to your cloud backups. Each time the game is saved, a compressed copy of the save file, the layer data, your character, run type, playtime and mod version are sent over an encrypted connection to a Cloudflare Worker. The server then runs an integrity check and a verification pass, to protect against corrupted data and to confirm it's a real Stasis save.\n\n- **What's kept:** the newest save plus 5 earlier versions, per slot.\n- **How long:** everything linked to an ID, saves included, is deleted from the server automatically after 14 days of inactivity.\n- **Privacy:** no personal data is stored, and IP addresses are encrypted.\n- **Delete it any time:** the option in Cloud Settings removes all your cloud saves and your ID straight away.\n- **Your local saves are safe:** the cloud backup only reads them. It never changes or deletes them.\n\nStasis is not affiliated with or endorsed by Cloudflare. You can check the status of cloud saves at https://cloud.smellypawz.com/\n\n**My recommendation:** turn cloud saves on, so you never lose your save. It's always kept in Cloudflare's R2 storage.\n\n## What it does\n\nStasis lets you save your run in Casualties: Unknown wherever you are, not just between layers. It saves where you're standing and the whole layer around you, and loading puts you right back there.\n\n## Features\n\n- **Save wherever you are:** press F5, or use Save / Save &amp; Quit in the pause menu.\n- **Save slots:** pick a slot to save into. The SAVE SLOTS screen on the main menu shows every save with its layer, character, run type and run time.\n- **Auto-save** every 5 minutes and shortly after you reach a new layer. It keeps your last 5 auto-saves in their own slots and never overwrites your 10 save slots.\n- **Cloud saves** (optional, off by default): continue your run on another PC or Steam Deck.\n- **Share a save:** give a friend an 8-character code, and they can load your run into an empty slot (needs cloud saves on).\n- **Saving is blocked when it isn't safe** (enemies nearby, bad bleeding, earthquakes, traps and more), so a save can't trap you.\n\n## Install\n\nInstall it with r2modman or Gale, which set up BepInEx for you. On Linux and Steam Deck this works the same way.\n\nBack up your save first: copy save.sv, stasis.sav and the Stasis folder (or saveanywhere.sav and the SaveAnywhere folder, if you're coming from Save Anywhere) from `C:\\Users\\<you>\\AppData\\LocalLow\\Orsoniks\\CasualtiesUnknown\\` somewhere safe.\n\n## Internet use\n\nStasis works fully offline. It only goes online for the update notice (it sends its version number) and, if you turn them on, cloud saves and share codes. No name, email or password is ever sent.\n\n## Links\n\n- All download sites: https://mymods.smellypawz.com/stasis/\n\nOnly download Stasis from my pages (casualexpie). Copyright (c) casualexpie. All rights reserved. Please don't reupload, decompile or reuse it.\n\n## How it was made\n\nThe ideas, the design, the testing and every decision are mine. The code was written by Claude, an AI model made by Anthropic, using Claude Code. I should have said that from the start, and I didn't. That's on me, and I'm sorry. - casualexpie",
         "Author": "casualexpie",
         "Links": {
-            "Icon": "https://ccdn.thunderstore.io/live/repository/icons/casualexpie-SaveAnywhere-2.1.3.png",
+            "Icon": "https://ccdn.thunderstore.io/live/repository/icons/casualexpie-SaveAnywhere-2.1.4.png",
             "Thunderstore": "https://thunderstore.io/c/casualties-unknown/p/casualexpie/SaveAnywhere/",
             "Website": "https://mymods.smellypawz.com/stasis/"
         },
-        "DownloadUrl": "https://thunderstore.io/package/download/casualexpie/SaveAnywhere/2.1.3/",
+        "DownloadUrl": "https://thunderstore.io/package/download/casualexpie/SaveAnywhere/2.1.4/",
         "ThunderstoreFullName": "casualexpie-SaveAnywhere",
-        "Uuid4": "3eb8260f-eb06-47ea-be95-b80250bb1eac",
+        "Uuid4": "0f941449-f6dd-4259-badd-3ff84d2c33c9",
         "SourceName": "Thunderstore",
         "ContainsAdultContent": false,
-        "LastUpdated": "2026-12-17T18:06:07.999283Z",
+        "LastUpdated": "2026-12-25T05:00:58.681101Z",
         "ReleaseDate": "2026-12-05T03:40:22.658714Z",
-        "SHA256": "fd19fb8daea0c6c797ec49330af4396bcf6dd96f1eb65b6e08043bad32d7a0cb",
-        "FileSizeBytes": 129258,
+        "SHA256": "3ebde85474bc5f403a8d9497547d61286bab357322f1571089d6fe1fbf242578",
+        "FileSizeBytes": 110600,
         "dllSHA256s": {
             "Stasis.dll": "1f50649d319847edeb1d29ab12a40d648804d2120b3a2b3e6b2a198c548dd25b"
         },
-        "downloadsSinceLatestVersion": 2,
+        "downloadsSinceLatestVersion": 5,
         "Dependencies": [
             "BepInEx-BepInExPack-5.4.2305"
         ],
@@ -672,6 +677,10 @@
             {
                 "Version": "2.1.3",
                 "Changelog": "## 2.1.3\n- Page update: how it was made, and old Nexus links removed. No changes to the mod."
+            },
+            {
+                "Version": "2.1.4",
+                "Changelog": "## 2.1.4\n- New icon. No changes to the mod."
             }
         ],
         "dllNames": [
@@ -682,16 +691,17 @@
             "Stasis.dll": "2.1.1"
         },
         "Statistics": {
-            "TotalDownloads": 512,
+            "TotalDownloads": 796,
             "Rating": 0
         },
         "Images": [
-            "https://ccdn.thunderstore.io/live/repository/icons/casualexpie-SaveAnywhere-2.1.3.png"
+            "https://ccdn.thunderstore.io/live/repository/icons/casualexpie-SaveAnywhere-2.1.4.png"
         ],
         "tags": [
             "Tools",
-            "Mods",
-            "Misc"
+            "AI Generated",
+            "Misc",
+            "Mods"
         ]
     },
     {

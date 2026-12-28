@@ -1,5 +1,332 @@
 [
     {
+        "Id": "nexus-1768",
+        "Name": "TogetherBetterMed",
+        "Version": "2.1.0",
+        "bepinexVersion": "2.1.0",
+        "bepinexPlugins": {
+            "com.user.together.directconds": "2.1.0"
+        },
+        "Summary": "Directly shows every teammate's full conditions and vital signs above their character in Together multiplayer — no chip or panel needed. Client-side; size &amp; opacity configurable. 无需芯片或面板，直接在角色头顶显示全部病情与生命体征。",
+        "Description": "TogetherBetterMed — Direct Conditions Overlay\n<br />\n<br />An always-on, client-side condition display for Casualties: Unknown multiplayer (Together 5.5.11-Coop). It draws a compact readout above every player character, so a medic can see what is wrong with a teammate without opening a medical panel and without anyone needing a chip implant.\n<br />\n<br />WHAT IT SHOWS\n<br />\n<br />• Conditions: every active abnormal state that can be determined from the replicated player Body, each with a severity phrase. Examples: severe bleeding, internal bleeding, low blood volume, tachycardia / bradycardia, arrhythmia, low or high blood pressure, hypoxia, hypoventilation, hemothorax, pulmonary embolism, brain damage, stroke, impaired consciousness, coma, pain, pain shock, infection, sepsis, fractures and dislocations, missing limbs, thoracic damage, concussion, radiation sickness, poisoning, fever / hypothermia, opioid effects and withdrawal, stimulants, exhaustion, hunger, dehydration, hearing loss and more.\n<br />• Vital signs (optional): consciousness, blood oxygen, blood pressure, heart rate, respiratory rate, temperature, blood volume and pain.\n<br />• Severity colour: green = roughly stable, yellow = mild, orange = moderate, red = severe or critical. Dead characters show \"已死亡\" (deceased).\n<br />• The boxes follow characters overhead, scale with resolution, and automatically nudge apart when teammates stand together.\n<br />• Includes your own character by default, which also makes the mod easy to test alone. Set IncludeSelf = false to show only teammates.\n<br />\n<br />INSTALLATION\n<br />\n<br />1. Install Together 5.5.11-Coop — the version that loads BepInEx&#92;plugins&#92;Together&#92;CasualtiesMP.dll — for Casualties: Unknown 1.1.0.\n<br />2. Extract TogetherDirectConds.dll from the downloaded archive into: Casualties Unknown&#92;BepInEx&#92;plugins&#92;TogetherDirectConds.dll\n<br />3. Start the game. The config file is created at BepInEx&#92;config&#92;com.user.together.directconds.cfg\n<br />4. Host or join a multiplayer run. The readout appears above the players.\n<br />\n<br />Only the player who wants the display needs this mod. It is client-side only: no packets are sent, the host is not modified, and other players do not need to install it. It reads health fields that Together already replicates for remote player bodies.\n<br />\n<br />CONFIGURATION\n<br />\n<br />BepInEx&#92;config&#92;com.user.together.directconds.cfg\n<br />\n<br />[General]\n<br />Enabled = true\n<br />IncludeSelf = true\n<br />OnlyWhenUnchipped = false\n<br />ShowVitals = true\n<br />\n<br />[Display]\n<br />FontSize = 17\n<br />PanelWidth = 470\n<br />UiScale = 1\n<br />BackgroundOpacity = 0.72\n<br />TextOpacity = 1\n<br />\n<br />• Enabled: master switch.\n<br />• IncludeSelf: also draw above your own character.\n<br />• OnlyWhenUnchipped: default false (always show). Set true to show only when you or that teammate has no chip.\n<br />• ShowVitals: show or hide the exact vital-sign line.\n<br />• FontSize / PanelWidth: base font size and maximum text width at 1080p.\n<br />• UiScale: overall multiplier for the whole overlay (font and box), range 0.5–3.0.\n<br />• BackgroundOpacity: opacity of the dark background, 0 = transparent, 1 = opaque.\n<br />• TextOpacity: opacity of the text, 0 = invisible, 1 = opaque.\n<br />\n<br />Save the config file; values are read every frame. Restart the game if your BepInEx installation does not hot-reload config files.\n<br />\n<br />COMPATIBILITY\n<br />\n<br />• Built for Together 5.5.11-Coop / CasualtiesMP.dll / Casualties: Unknown 1.1.0.\n<br />• Depends on internal Together APIs such as Together.NetBody, Together.ScavPlayer and Together.Multiplayer. Other forks or rewrites (for example Together v6.x, which uses Together.dll and com.local.together) do not share these APIs and are not supported by this build.\n<br />• Other players on the same host do not need this plugin; only your local display changes.\n<br />\n<br />NOTES\n<br />\n<br />• The overlay labels are in Simplified Chinese. It replaces nothing in the vanilla HUD and does not require opening the wound / medical panel.\n<br />• This is a display / quality-of-life mod. It does not heal or change gameplay data; it only presents information already replicated to your client.\n<br />• If you find a missing condition or a layout problem, please report it with a screenshot and the relevant lines from BepInEx&#92;LogOutput.log (look for \"Direct Conditions\").\n<br />\n<br />中文简介\n<br />\n<br />无需芯片、无需打开医疗面板，直接在画面中每个玩家角色头顶显示全部可判定的异常病情与生命体征。默认连自己也会显示；纯客户端生效，仅自己需要安装，可调整体大小、字号、背景透明度和文字透明度。支持 Together 5.5.11-Coop（CasualtiesMP.dll，游戏 1.1.0），不兼容 Together v6.x 重写版。\n<br />\n<br />CREDITS AND AI DISCLOSURE\n<br />\n<br />Created by nekonyx2026. Plugin code and page description were developed with assistance from DeepSeek Harness (AI) under the author's direction. See the AI disclosure tags on this page.",
+        "Author": "nekonyx2026",
+        "Links": {
+            "Icon": "https://staticdelivery.nexusmods.com/mods/8391/images/1768/1768-1798481202-1439509594.png",
+            "NexusMods": "https://www.nexusmods.com/scavprototype/mods/1768"
+        },
+        "DownloadUrl": "nexus://scavprototype/1768/5104",
+        "NexusGameDomain": "scavprototype",
+        "NexusModId": 1768,
+        "SourceName": "Nexus",
+        "ContainsAdultContent": false,
+        "LastUpdated": "2026-12-28T18:08:12.000Z",
+        "ReleaseDate": "2026-12-28T18:07:51.000Z",
+        "SHA256": "9e573f3ac200bd851e4fb41aeb701c5460bbdf769901ccfd338472336cce9b33",
+        "dllSHA256s": {
+            "TogetherDirectConds.dll": "1d9d52dd8b9591e0404d20539f25ded2a492106d3e50891f6c1313ba737f3769"
+        },
+        "downloadsSinceLatestVersion": 1,
+        "Dependencies": [],
+        "Changelogs": [],
+        "dllNames": [
+            "TogetherDirectConds.dll"
+        ],
+        "dllVersion": "2.1.0",
+        "dllVersions": {
+            "TogetherDirectConds.dll": "2.1.0"
+        },
+        "Statistics": {
+            "Endorsements": 0,
+            "UniqueDownloads": 2,
+            "TotalDownloads": 3,
+            "TotalViews": null
+        },
+        "Images": [
+            "https://staticdelivery.nexusmods.com/mods/8391/images/1768/1768-1798481202-1439509594.png"
+        ],
+        "nexusTags": [
+            "AI Media",
+            "AI-Generated Content",
+            "Gameplay",
+            "Quality of Life",
+            "User Interface"
+        ],
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z"
+    },
+    {
+        "Id": "nexus-1767",
+        "Name": "together DeepOptimization",
+        "Version": "5.5.11",
+        "bepinexVersion": "5.5.11",
+        "bepinexPlugins": {
+            "CasualtiesMP": "5.5.11"
+        },
+        "Summary": "通过fork原开源仓库进行部分机制重写的优化，覆盖优化，介意勿用",
+        "Description": "[center][size=5]together DeepOptimization[/size]\n<br />\n<br />[left]我fork了原仓库，并对部分问题进行重写以达到优化性能的目的\n<br />I forked the original repo and rewrote some parts to optimize performance.\n<br />\n<br />注意！！这是一个覆盖原MP组件的模组\n<br />注意！！这是一个覆盖原MP组件的模组\n<br />注意！！这是一个覆盖原MP组件的模组\n<br />Attention!! This is a mod that overwrites the original MP component\n<br />Attention!! This is a mod that overwrites the original MP component\n<br />Attention!! This is a mod that overwrites the original MP component\n<br />\n<br />只发一次，不会更新，希望MP团队可以重视其mod的优化问题，还有小版本就对存档机制这种底层机制动刀的行为，让模组作者需要更多的精力对其进行适配。\n<br />Released only once, no updates. Hopefully the MP team can pay attention to optimizing mods. Even small versions mess with core systems like the save mechanism, forcing mod creators to spend more effort adapting to them.[/left]\n<br />[/center]\n<br />",
+        "Author": "cubstaryow",
+        "Links": {
+            "Icon": "https://staticdelivery.nexusmods.com/mods/8391/images/1767/1767-1798477799-905667504.png",
+            "NexusMods": "https://www.nexusmods.com/scavprototype/mods/1767"
+        },
+        "DownloadUrl": "nexus://scavprototype/1767/5096",
+        "NexusGameDomain": "scavprototype",
+        "NexusModId": 1767,
+        "SourceName": "Nexus",
+        "ContainsAdultContent": false,
+        "LastUpdated": "2026-12-28T17:21:37.000Z",
+        "ReleaseDate": "2026-12-28T17:11:34.000Z",
+        "SHA256": "0ae4d4993a24110e6cb9babd24a53f271ecb02ee423cb81a8d078f3b152bd5d4",
+        "dllSHA256s": {
+            "CasualtiesMP.dll": "9f1146df7d43e9cef62bde2924d97ff0305a42a2c53500d9de420db97ba04267"
+        },
+        "downloadsSinceLatestVersion": 2,
+        "Dependencies": [
+            "nexus-67"
+        ],
+        "Changelogs": [
+            {
+                "Version": "5.5.11",
+                "Changelog": "- 5.5.11"
+            }
+        ],
+        "dllNames": [
+            "CasualtiesMP.dll"
+        ],
+        "dllVersion": "5.5.11",
+        "dllVersions": {
+            "CasualtiesMP.dll": "5.5.11"
+        },
+        "Statistics": {
+            "Endorsements": 0,
+            "UniqueDownloads": 3,
+            "TotalDownloads": 4,
+            "TotalViews": null
+        },
+        "Images": [
+            "https://staticdelivery.nexusmods.com/mods/8391/images/1767/1767-1798477799-905667504.png"
+        ],
+        "nexusTags": [
+            "AI Assisted",
+            "Performance Optimization"
+        ],
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z"
+    },
+    {
+        "Id": "nexus-1765",
+        "Name": "Beyond Extremities",
+        "Version": "1.0",
+        "bepinexVersion": "1.0.0",
+        "bepinexPlugins": {
+            "endurence.casualties.beyondextremities": "1.0.0"
+        },
+        "Summary": "Removes restrictions on the amputation mechanic: you can now lose your head or be torn in half, complete with a custom moodle, half-body crawling, and armor-scaled dismemberment.",
+        "Description": "[size=4][b]Description[/b][/size]\n<br />[color=#D4D4D8]Removes the vanilla restrictions on amputations. Now you can completely lose your head or get torn in half.[/color]\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />[color=#D4D4D8]Install BepInEx 5.\n<br />Drop the BepInEx files into the game's root folder.\n<br />Run the game once and exit.\n<br />Put BeyondExtremities.dll into BepInEx&#92;plugins[/color]\n<br />\n<br />[size=4][b]Main features[/b][/size]\n<br />[color=#D4D4D8]You can now lose your head (instant death, no Last Stand) or get split in half (permanently losing the ability to walk).\n<br />Turret shots, landmine explosions, circular saws, and fan traps now have a chance to decapitate or bisect you.\n<br />Equipped armor (like the Riot Helmet or Trauma Rig) lowers the chance until it breaks.\n<br />Changed the Thornback Elder's head bite: instead of just ripping off your eyes and jaw, it now bites your head clean off and kills you instantly.\n<br />Added a custom Bisected moodle, half-body crawling on your arms, and the ability to amputate the head/abdomen manually with cutting tools like the Machete.[/color]\n<br />\n<br />[size=4][b]Requirements[/b][/size]\n<br />[color=#D4D4D8]Full release version of the game.\n<br />BepInEx 5 (no other mods or libraries needed).\n<br />Does NOT work with KrokMP (singleplayer only).[/color]\n<br />\n<br />[size=4][b]Shout outs[/b][/size]\n<br />[color=#D4D4D8]Thanks to everyone who tries the mod! I'm working on this solo, so there might be some bugs or rough spots. Let me know if you find any.[/color]",
+        "Author": "EndUrencE",
+        "Links": {
+            "Icon": "https://staticdelivery.nexusmods.com/mods/8391/images/1765/1765-1798477360-1891836812.jpg",
+            "NexusMods": "https://www.nexusmods.com/scavprototype/mods/1765"
+        },
+        "DownloadUrl": "nexus://scavprototype/1765/5097",
+        "NexusGameDomain": "scavprototype",
+        "NexusModId": 1765,
+        "SourceName": "Nexus",
+        "ContainsAdultContent": true,
+        "LastUpdated": "2026-12-28T17:19:23.000Z",
+        "ReleaseDate": "2026-12-28T17:12:53.000Z",
+        "SHA256": "bb16102ad8465bc5390ad305925be70a67e77f3b7625ecedf026f7b70de44371",
+        "dllSHA256s": {
+            "BeyondExtremities.dll": "b81706bfd8a93ef9ee183f8771a1d18340d271680c1b7ede724d17cbe104802f"
+        },
+        "downloadsSinceLatestVersion": 3,
+        "Dependencies": [],
+        "Changelogs": [],
+        "dllNames": [
+            "BeyondExtremities.dll"
+        ],
+        "dllVersion": "1.0.0",
+        "dllVersions": {
+            "BeyondExtremities.dll": "1.0.0"
+        },
+        "Statistics": {
+            "Endorsements": 0,
+            "UniqueDownloads": 5,
+            "TotalDownloads": 5,
+            "TotalViews": null
+        },
+        "Images": [
+            "https://staticdelivery.nexusmods.com/mods/8391/images/1765/1765-1798477360-1891836812.jpg"
+        ],
+        "nexusTags": [
+            "AI Assisted",
+            "Extreme violence",
+            "Gameplay",
+            "Self-harm"
+        ],
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z"
+    },
+    {
+        "Id": "nexus-1764",
+        "Name": "TheJJJ",
+        "Version": "1",
+        "bepinexVersion": "1.0.0",
+        "bepinexPlugins": {
+            "TheJJJ": "1.0.0"
+        },
+        "Summary": "Added the 3J as playable character from my story, each have their somewhat unique ability. something i made for fun and maybe balance...",
+        "Description": "[size=4][b]Description[/b][/size]\n<br />[color=#d4d4d8]3 character with some of their own ability.[/color]\n<br />\n<br />[size=4][b]Installation[/b][/size]\n<br />Download uhh idk.\n<br />\n<br />[size=4][b]Main features[/b][/size]\n<br />[color=#d4d4d8]I put my character there, find out what they do :3[/color]\n<br />[color=#d4d4d8]also press F2 when in a run with them[/color][color=#d4d4d8] to know.[/color]\n<br />\n<br />[size=4][b]Requirements[/b][/size]\n<br />CUCorelLib for item plz.\n<br />mmm BepInEx.\n<br />\n<br />[size=4][b]Shout outs[/b][/size]\n<br />Someone certain for helping my most ingenious dream!",
+        "Author": "SJaden",
+        "Links": {
+            "Icon": "https://staticdelivery.nexusmods.com/mods/8391/images/1764/1764-1798475944-706679719.png",
+            "NexusMods": "https://www.nexusmods.com/scavprototype/mods/1764"
+        },
+        "DownloadUrl": "nexus://scavprototype/1764/5092",
+        "NexusGameDomain": "scavprototype",
+        "NexusModId": 1764,
+        "SourceName": "Nexus",
+        "ContainsAdultContent": false,
+        "LastUpdated": "2026-12-28T16:50:17.000Z",
+        "ReleaseDate": "2026-12-28T16:41:46.000Z",
+        "SHA256": "f684c909de1dbb646cc36d2fbe2f04b50caac985159ef37ad9e58c9e168f8e17",
+        "dllSHA256s": {
+            "TheJJJ.dll": "21e328b2577110ff49e019e7d58ee4277a25e98144fab6db2ef338eaa27e3b72"
+        },
+        "downloadsSinceLatestVersion": 1,
+        "Dependencies": [],
+        "Changelogs": [],
+        "dllNames": [
+            "TheJJJ.dll"
+        ],
+        "dllVersion": "1.0.0",
+        "dllVersions": {
+            "TheJJJ.dll": "1.0.0"
+        },
+        "Statistics": {
+            "Endorsements": 0,
+            "UniqueDownloads": 2,
+            "TotalDownloads": 2,
+            "TotalViews": null
+        },
+        "Images": [
+            "https://staticdelivery.nexusmods.com/mods/8391/images/1764/1764-1798475944-706679719.png"
+        ],
+        "nexusTags": [
+            "AI Assisted",
+            "Character Preset"
+        ],
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z"
+    },
+    {
+        "Id": "nexus-1763",
+        "Name": "Item Blocker",
+        "Version": "1.1.0",
+        "bepinexVersion": "1.1.0",
+        "bepinexPlugins": {
+            "com.lumistii.itemblocker": "1.1.0"
+        },
+        "Summary": "Remove any item, liquid, or category from your runs with presets and choose where it gets blocked.",
+        "Description": "[b]Description[/b]\n<br />Remove any item or liquid from your runs. You choose what gets blocked and where it's removed from, using a panel in the main menu.\n<br />\n<br />[b]Installation instructions[/b]\n<br />You can use Nexus Mods to install the mod directly, or download the file manually, then put it inside /path/to/game/BepInEx/plugins.\n<br />\n<br />[b]How to use[/b]\n<br />Click the Item Blocker button in the main menu. Right click an item or a whole category to block it, right click again to unblock it. Left click an item to pick exactly where it's removed from.\n<br />\n<br />- Items: traders, loot and drops, crafting menu, console\n<br />- Liquids: world pools, item contents, minibarrels, crafting menu, console\n<br />\n<br />Changes only apply to new runs. Saved runs keep the list they were started with.\n<br />\n<br />[b]Presets[/b]\n<br />Save your list in the Presets tab. Presets are .txt files in `/path/to/game/BepInEx/config/ItemBlocker/Presets`, so to share one just send the file, and to import one drop it in that folder.\n<br />\n<br />[b]Multiplayer[/b]\n<br />There's no multiplayer support yet and it's untested. With [url=https://www.nexusmods.com/scavprototype/mods/67]Casualties: Together[/url], loot, drops, traders and liquids should follow the host's list. Crafting goes by each player's own list, so everyone needs the mod and the same preset.\n<br />\n<br />Multiplayer support will be added in a later update.\n<br />\n<br />[b]Known issues[/b]\n<br />- Recipes that take any item of a type (e.g. anything that cuts) can still use a blocked item.\n<br />- Items that turn into other items still do, like cooking meat on a campfire.\n<br />- Nothing is blocked in the tutorials.\n<br />\n<br />\n<br />[b]Requirements[/b]\n<br />This mod requires [url=https://github.com/bepinex/bepinex/releases]BepInEx 5[/url].",
+        "Author": "lumistii",
+        "Links": {
+            "Icon": "https://staticdelivery.nexusmods.com/mods/8391/images/1763/1763-1798474725-2061041638.png",
+            "NexusMods": "https://www.nexusmods.com/scavprototype/mods/1763"
+        },
+        "DownloadUrl": "nexus://scavprototype/1763/5094",
+        "NexusGameDomain": "scavprototype",
+        "NexusModId": 1763,
+        "SourceName": "Nexus",
+        "ContainsAdultContent": false,
+        "LastUpdated": "2026-12-28T16:59:50.000Z",
+        "ReleaseDate": "2026-12-28T16:59:50.000Z",
+        "SHA256": "fd6f6386fa9e261870a4a309eeb8f5e3a1425f26fb3bc6265a3289642f00124f",
+        "dllSHA256s": {
+            "ItemBlocker.dll": "d62443748c24db3868f8a2408061a76d2694ce6f1312b48a35a8c42681cf5e8b"
+        },
+        "downloadsSinceLatestVersion": 0,
+        "Dependencies": [],
+        "Changelogs": [
+            {
+                "Version": "1.1.0",
+                "Changelog": "- + Saved runs label in case that run has an active list with Item Blocker."
+            }
+        ],
+        "dllNames": [
+            "ItemBlocker.dll"
+        ],
+        "dllVersion": "1.1.0",
+        "dllVersions": {
+            "ItemBlocker.dll": "1.1.0"
+        },
+        "Statistics": {
+            "Endorsements": 0,
+            "UniqueDownloads": 2,
+            "TotalDownloads": 4,
+            "TotalViews": null
+        },
+        "Images": [
+            "https://staticdelivery.nexusmods.com/mods/8391/images/1763/1763-1798474725-2061041638.png"
+        ],
+        "nexusTags": [
+            "AI Assisted",
+            "AI-Generated Content",
+            "Gameplay",
+            "Utilities for Players"
+        ],
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z"
+    },
+    {
+        "Id": "nexus-1762",
+        "Name": "Just Enough Logics",
+        "Version": "0.0.1",
+        "bepinexVersion": "0.0.1",
+        "bepinexPlugins": {
+            "com.jel.mod": "0.0.1"
+        },
+        "Summary": "Just Enough Logics (JEL) is a utility mod for Casualties: Unknown. It lets you build your own custom survival tools using logic gates, input sensors, and output functional units.",
+        "Description": "[b][size=4]Important! Read before playing[/size][/b]\n<br />! This mod modifies your save file to store your customized JETool circuit and items. Back up your save before installing or removing it.\n<br />! The console command 'jelkit' gives you a full kit of JETool components and will flag your save as cheated.\n<br />\n<br />[size=4][b]Description[/b][/size]\n<br />[color=#D4D4D8]You now start new runs with an empty JETool (no battery inserted). All input sensors, processing gates, and output units are craftable in run. Build your own tools to increase your chances of surviving on the planet.[/color]\n<br />\n<br />[size=4][b]Main features[/b][/size]\n<br />JETool (\"Just Enough Tool\") is an experimental, portable FPGA device made by the company that lets you design internal circuits through an intuitive GUI. It requires a battery to operate.\n<br />\n<br />[b][size=4]How to Use the JETool[/size] [/b]\n<br />JETool needs electricity to function. Insert a battery (of any size) by dragging it onto the JETool:\n<br />[img]https://staticdelivery.nexusmods.com/mods/8391/images/1762/1762-1798465367-770881971.gif[/img]\n<br />\n<br />Then, drop the JETool onto the radial center to open the circuit editor: \n<br />[img]https://staticdelivery.nexusmods.com/mods/8391/images/1762/1762-1798465402-2088095631.gif[/img]\n<br />\n<br />The editor detects available components in your inventory and lists them in the sidebar. Click a component to place it onto the canvas: \n<br />[img]https://staticdelivery.nexusmods.com/mods/8391/images/1762/1762-1798465437-1929656687.gif[/img]\n<br />\n<br />[color=#D4D4D8][b][size=4]Why are ports different colors? [/size][/b][/color]\n<br />[color=#D4D4D8][b][size=4][img]https://staticdelivery.nexusmods.com/mods/8391/images/1762/1762-1798465707-1599966279.png[/img][/size][/b][/color]\n<br />[color=#D4D4D8]- Yellow ports: Transmit boolean (TRUE/FALSE) signals only.\n<br />- Blue ports: Transmit numeric values only.\n<br />- Purple ports: Accept both boolean and numeric signals.\n<br />(Quick rule: connect yellow to yellow, blue to blue, and purple to any color.)[/color]\n<br />\n<br />[color=#D4D4D8][b][size=4]How to wire &amp; edit[/size][/b]\n<br />Wire: Left-click a port to start wiring, then click another compatible port to connect them:\n<br />[img]https://staticdelivery.nexusmods.com/mods/8391/images/1762/1762-1798465814-1499551955.gif[/img]\n<br />\n<br />Move: Drag a node by its header to reposition it:\n<br />[img]https://staticdelivery.nexusmods.com/mods/8391/images/1762/1762-1798465832-169174499.gif[/img]\n<br />\n<br />Remove: Click the 'x' on a node to remove it. The component is returned to your inventory:\n<br />[img]https://staticdelivery.nexusmods.com/mods/8391/images/1762/1762-1798466805-426533238.gif[/img][/color]\n<br />\n<br />[color=#D4D4D8]The editor also includes a built-in user manual covering all components and mechanics under the Manual tab:[/color]\n<br />[img]https://staticdelivery.nexusmods.com/mods/8391/images/1762/1762-1798466845-1630223837.png[/img]\n<br />[color=#D4D4D8][b][size=4]Sample Circuits[/size] [/b][/color]\n<br />1.  Auto Water Pumper\n<br />[img]https://staticdelivery.nexusmods.com/mods/8391/images/1762/1762-1798466919-2098437115.png[/img]\n<br />Demo: \n<br />[img]https://staticdelivery.nexusmods.com/mods/8391/images/1762/1762-1798467068-375064378.gif[/img]\n<br />\n<br />2. Auto Jetpack\n<br />[img]https://staticdelivery.nexusmods.com/mods/8391/images/1762/1762-1798467013-1747508459.png[/img]\n<br />\n<br />Demo:\n<br />[img]https://staticdelivery.nexusmods.com/mods/8391/images/1762/1762-1798466990-1065873322.gif[/img]\n<br />\n<br />[color=#D4D4D8][b]Installation instructions[/b]\n<br />1. Need  [b]BepInEx 5[/b] (installed in your [i]Casualties: Unknown[/i] game folder)[/color]\n<br />[color=#D4D4D8]2. Download the latest .zip from the Files tab.[/color]\n<br />[color=#D4D4D8]3. Extract the archive directly into your BepInEx's plugins folder (where CasualtiesUnknown.exe is located).[/color]\n<br />[color=#D4D4D8]4. Verify the folder structure looks like this:[/color]\n<br />BepInEx/\n<br />└── plugins/\n<br />    └── JEL/\n<br />        ├── JustEnoughLogics.dll\n<br />        └── res/\n<br />            └── (icon PNG files)\n<br />\n<br />\n<br />5.  Launch the game. New runs will automatically start with an empty JETool in your inventory.\n<br />\n<br />[b]Uninstallation [/b]\n<br />!!! If you saved a run with a JETool in your inventory, back up your save before removing the mod. !!!\n<br />1. Delete the BepInEx/plugins/JEL/ folder.\n<br />\n<br />[b]GitHub Repo[/b]: Will post later",
+        "Author": "OneCodingNewbie",
+        "Links": {
+            "Icon": "https://staticdelivery.nexusmods.com/mods/8391/images/1762/1762-1798467707-736396308.png",
+            "NexusMods": "https://www.nexusmods.com/scavprototype/mods/1762"
+        },
+        "DownloadUrl": "nexus://scavprototype/1762/5088",
+        "NexusGameDomain": "scavprototype",
+        "NexusModId": 1762,
+        "SourceName": "Nexus",
+        "ContainsAdultContent": false,
+        "LastUpdated": "2026-12-28T14:25:54.000Z",
+        "ReleaseDate": "2026-12-28T14:22:41.000Z",
+        "SHA256": "b1dd98f2931137dfd5770acad1c5c3b24fc70df510d131e9ccfba35e85f93fae",
+        "dllSHA256s": {
+            "JustEnoughLogics.dll": "3d5654486e0b57f65d6f56d5e61edb5060ebbd9e0bf6b7833bcb691289f38ec7"
+        },
+        "downloadsSinceLatestVersion": 2,
+        "Dependencies": [],
+        "Changelogs": [],
+        "dllNames": [
+            "JustEnoughLogics.dll"
+        ],
+        "dllVersion": "0.0.1",
+        "dllVersions": {
+            "JustEnoughLogics.dll": "0.0.1"
+        },
+        "Statistics": {
+            "Endorsements": 0,
+            "UniqueDownloads": 3,
+            "TotalDownloads": 3,
+            "TotalViews": null
+        },
+        "Images": [
+            "https://staticdelivery.nexusmods.com/mods/8391/images/1762/1762-1798467707-736396308.png"
+        ],
+        "nexusTags": [
+            "AI Media",
+            "AI-Generated Content",
+            "Gameplay",
+            "Utilities for Players"
+        ],
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z"
+    },
+    {
         "Id": "nexus-1761",
         "Name": "NoHandsNoFeet",
         "Version": "1.0.0",
@@ -25,7 +352,7 @@
         "dllSHA256s": {
             "NoHandsNoFeet.dll": "e76f4aabf4daf6e0092c3c68870139a017d6201a98e0005e122b2a39d78d58ad"
         },
-        "downloadsSinceLatestVersion": 0,
+        "downloadsSinceLatestVersion": 1,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [
@@ -46,10 +373,11 @@
         ],
         "nexusTags": [
             "AI-Generated Content"
-        ]
+        ],
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z"
     },
     {
-        "LastQuickCheck": "2026-12-28T08:59:45.284Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-1760",
         "Name": "Counter-Strike 2 To Casualties Unknown (CSTCU)",
         "Version": "0.2.0",
@@ -75,7 +403,7 @@
         "dllSHA256s": {
             "CSTCU.dll": "2d2f8de823a1c43e9d08f528723563dfd3ae81cc866ecf2ebb9ed39b4ffde5ae"
         },
-        "downloadsSinceLatestVersion": 2,
+        "downloadsSinceLatestVersion": 4,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [
@@ -581,8 +909,8 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T09:37:49.306Z",
-        "LastNotifiedChangelogVersion": "1.1",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
+        "LastNotifiedChangelogVersion": "1.2",
         "Id": "nexus-1736",
         "Name": "Heartbeat Moodles",
         "Version": "1",
@@ -608,12 +936,16 @@
         "dllSHA256s": {
             "HeartbeatMoodles.dll": "bc093857d1efe4e5671f24ee410c8b171001e1cc0a2ae2c3382380d387e01643"
         },
-        "downloadsSinceLatestVersion": 49,
+        "downloadsSinceLatestVersion": 53,
         "Dependencies": [],
         "Changelogs": [
             {
                 "Version": "1.1",
                 "Changelog": "-Reduced the hop height of mild negative moodles."
+            },
+            {
+                "Version": "1.2",
+                "Changelog": "- [1.2]\n- * Fixed an issue where the special **Focused** moodle was not hopping with the heartbeat animation."
             }
         ],
         "dllNames": [
@@ -641,7 +973,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T09:37:49.306Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-1735",
         "Name": "Memorial Mod",
         "Version": "2",
@@ -667,7 +999,7 @@
         "dllSHA256s": {
             "MemorialScreen.dll": "49fe769d60050efcdb1ca3546615436a6e489ed21808c900e406befa87c163ad"
         },
-        "downloadsSinceLatestVersion": 61,
+        "downloadsSinceLatestVersion": 70,
         "Dependencies": [
             "nexus-115",
             "nexus-341",
@@ -696,7 +1028,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T09:37:49.306Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-1734",
         "Name": "Not Enough Casualties - Creatures",
         "Version": "0.10.3",
@@ -724,7 +1056,7 @@
             "MoItems.Creatures.dll": "70614b1af6911eb659dca854e01e99bef648fc0d7ccf175a32b7a5b3bf9cce13",
             "MoCharacters.dll": "a370929c15fa12a5995b5a591d143167fe2ebe9a274a76ce7ebf28f8de4c3054"
         },
-        "downloadsSinceLatestVersion": 51,
+        "downloadsSinceLatestVersion": 52,
         "Dependencies": [
             "nexus-1652"
         ],
@@ -753,7 +1085,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T09:37:49.306Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-1733",
         "Name": "MP3-Player plus",
         "Version": "1",
@@ -779,7 +1111,7 @@
         "dllSHA256s": {
             "CasualtiesMP3Player.dll": "52a28d445ff690e6577ff767ea1723e25ccb3d73cc1afc05c04afe2a92145226"
         },
-        "downloadsSinceLatestVersion": 41,
+        "downloadsSinceLatestVersion": 45,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -948,7 +1280,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T09:37:49.306Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-1727",
         "Name": "Bring Back Bushmines",
         "Version": "1.0.0",
@@ -974,7 +1306,7 @@
         "dllSHA256s": {
             "bushmine.dll": "9388498cb1e0cce77ec82e18b82340fc20ddff28ebc00388ca8cd8c268963256"
         },
-        "downloadsSinceLatestVersion": 23,
+        "downloadsSinceLatestVersion": 24,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [
@@ -1331,7 +1663,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-28T08:59:45.284Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "LastNotifiedChangelogVersion": "1",
         "Id": "nexus-1718",
         "Name": "SAW-15",
@@ -1348,19 +1680,19 @@
             "Icon": "https://staticdelivery.nexusmods.com/mods/8391/images/1718/1718-1798060530-575925563.png",
             "NexusMods": "https://www.nexusmods.com/scavprototype/mods/1718"
         },
-        "DownloadUrl": "nexus://scavprototype/1718/5034",
+        "DownloadUrl": "nexus://scavprototype/1718/5099",
         "NexusGameDomain": "scavprototype",
         "NexusModId": 1718,
         "SourceName": "Nexus",
         "ContainsAdultContent": false,
-        "LastUpdated": "2026-12-26T17:49:24.000Z",
-        "ReleaseDate": "2026-12-26T17:49:24.000Z",
-        "SHA256": "7a06ac08aff1b07b56deae871f30b6ed2f4284a8d86076ad29aa9f79a6dd159b",
+        "LastUpdated": "2026-12-28T17:17:23.000Z",
+        "ReleaseDate": "2026-12-28T17:17:23.000Z",
+        "SHA256": "c2fabb4efa64615093b00aa4d166eae2a06d2c0dbb9bfb93fc650bba245f229f",
         "dllSHA256s": {
             "SAW15LeftHanded.dll": "2046c48fafabe4519dbc59ddd338c3a1d90357661c8b8c82b0ab51fd8498dbaa",
-            "SAW15Species.dll": "7c1e8e8b8d291f11d12d77efdc94d2e67cbb11c27fa2dd9654781f779ec49654"
+            "SAW15Species.dll": "5e413695f15ff81f2eb34e514fb24e5665e6a58cb4fed5ac1d103ef3995e657b"
         },
-        "downloadsSinceLatestVersion": 51,
+        "downloadsSinceLatestVersion": 2,
         "Dependencies": [
             "nexus-115",
             "nexus-341"
@@ -1382,8 +1714,8 @@
         },
         "Statistics": {
             "Endorsements": 0,
-            "UniqueDownloads": 123,
-            "TotalDownloads": 142,
+            "UniqueDownloads": 129,
+            "TotalDownloads": 152,
             "TotalViews": null
         },
         "Images": [
@@ -1396,7 +1728,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T09:37:49.306Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-1717",
         "Name": "Check Engine Light",
         "Version": "1",
@@ -1422,7 +1754,7 @@
         "dllSHA256s": {
             "CheckEngine.dll": "1ca77300b0947c3870f644d4f5f0d14389c8ab56e178653ec5a5dbfff77fc769"
         },
-        "downloadsSinceLatestVersion": 81,
+        "downloadsSinceLatestVersion": 82,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [
@@ -1447,7 +1779,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T09:37:49.306Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-1716",
         "Name": "Broken heart start",
         "Version": "v0.1-beta",
@@ -1664,13 +1996,13 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T21:11:24.611Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-1712",
-        "Name": "White Dragon - by CUCharacterLib",
-        "Version": "1.0.0",
-        "bepinexVersion": "1.0.5",
+        "Name": "White Dragon - for CUCharacterLib",
+        "Version": "1.2.0",
+        "bepinexVersion": "1.2.0",
         "bepinexPlugins": {
-            "com.cumod.whitedragon": "1.0.5"
+            "com.cumod.whitedragon": "1.2.0"
         },
         "Summary": "A dragon of pure white, blessed with a small and agile body, exceptional intelligence growth, and a unique metabolism. Despite its weaker melee strength, it can summon Dragonfire to keep warm, cook food, or unleash a devastating breath attack against enemies.",
         "Description": "[size=5][b]White Dragon / 白龙[/b][/size]\n<br />中文介绍\n<br />[b]这是一个为测试 CUCharacterLib 自定义角色库而制作的实验性模组。[/b]\n<br />添加了一个基于 Milky 的全新可玩种族——白龙。\n<br />一条洁白之龙，拥有娇小灵巧的身躯、出色的智慧成长与独特的代谢能力。虽然近战力量较弱，但能够召唤龙焰，为自己提供温暖、烹饪食物，或向敌人发射龙息。\n<br />[list]\n<br />[*]初始属性：力量 6 / 韧性 6 / 智力 10[/*]\n<br />[*]主动技能：龙焰，默认按 [b]L[/b] 召唤，冷却 5 分钟。[/*]\n<br />[*]支持 DDEN 模组管理器配置（可选）。[/*]\n<br />[/list]没有自定义角色图和面板图，全部基于原milky。\n<br />\n<br />English Description\n<br />[b]This is an experimental mod created to test the capabilities of CUCharacterLib.[/b]\n<br />Adds a new playable race based on Milky — the White Dragon.\n<br />A dragon of pure white, blessed with a small and agile body, exceptional intelligence growth, and a unique metabolism. Despite its weaker melee strength, it can summon Dragonfire to keep warm, cook food, or unleash a devastating breath attack against enemies.\n<br />[list]\n<br />[*]Starting Stats: STR 6 / RES 6 / INT 10[/*]\n<br />[*]Active Skill: Dragonfire — Press [b]L[/b] by default to summon. 5-minute cooldown.[/*]\n<br />[*]English and Simplified Chinese support.[/*]\n<br />[*]Optional DDEN Mod Manager integration.[/*]\n<br />[/list]Requirements / 前置依赖\n<br />[list]\n<br />[*]BepInEx 5[/*]\n<br />[*]CUCoreLib[/*]\n<br />[*]CUCharacterLib 0.4.5+[/*]\n<br />[/list][b]Experimental Mod — Features and balance may change in future updates.[/b]",
@@ -1679,33 +2011,38 @@
             "Icon": "https://staticdelivery.nexusmods.com/mods/8391/images/1712/1712-1797996422-1103808739.png",
             "NexusMods": "https://www.nexusmods.com/scavprototype/mods/1712"
         },
-        "DownloadUrl": "nexus://scavprototype/1712/4942",
+        "DownloadUrl": "nexus://scavprototype/1712/5095",
         "NexusGameDomain": "scavprototype",
         "NexusModId": 1712,
         "SourceName": "Nexus",
         "ContainsAdultContent": false,
-        "LastUpdated": "2026-12-23T03:32:46.000Z",
-        "ReleaseDate": "2026-12-23T03:31:52.000Z",
-        "SHA256": "dcc4c6c363694e9070add8f860a1fdff25bf81d9ab06312360c4ff9532db9a9f",
+        "LastUpdated": "2026-12-28T17:01:36.000Z",
+        "ReleaseDate": "2026-12-28T17:01:36.000Z",
+        "SHA256": "39a55980b42eb44fb5981f7f0666bdc79c361c2e8984ae8fe966c361486dff9b",
         "dllSHA256s": {
-            "WhiteDragon.dll": "50b54041147fc17cd83e8835aab0b27ed60f4942e48d92626600be539e0a71b4"
+            "WhiteDragon.dll": "9e66c2fa0aba9f0f9175588313303b0390fc25baa19ffc89b2d944e6ce1ee901"
         },
-        "downloadsSinceLatestVersion": 29,
+        "downloadsSinceLatestVersion": 1,
         "Dependencies": [
             "nexus-1689"
         ],
-        "Changelogs": [],
+        "Changelogs": [
+            {
+                "Version": "1.2.0",
+                "Changelog": "- 更新机制，修复bug"
+            }
+        ],
         "dllNames": [
             "WhiteDragon.dll"
         ],
-        "dllVersion": "1.0.5",
+        "dllVersion": "1.2.0",
         "dllVersions": {
-            "WhiteDragon.dll": "1.0.5"
+            "WhiteDragon.dll": "1.2.0"
         },
         "Statistics": {
             "Endorsements": 1,
             "UniqueDownloads": 25,
-            "TotalDownloads": 29,
+            "TotalDownloads": 31,
             "TotalViews": null
         },
         "Images": [
@@ -2557,13 +2894,13 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-28T01:48:22.557Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-1689",
         "Name": "CUCharacterLib",
-        "Version": "0.5.0",
-        "bepinexVersion": "0.5.0",
+        "Version": "0.6.0",
+        "bepinexVersion": "0.6.0",
         "bepinexPlugins": {
-            "net.cucharacterlib": "0.5.0"
+            "net.cucharacterlib": "0.6.0"
         },
         "Summary": "CUCharacterLib 是一个以CUCoreLib为基础，MP兼容的角色通用能力库，以更便捷的创建自定义种族角色。 A modular custom character and species framework for Casualties Unknown.",
         "Description": "[size=5]CUCharacterLib[/size]\n<br />[b]Custom Character &amp; Species Framework[/b]\n<br />[b]自定义角色与种族开发框架[/b]\n<br />Version 0.5.0 · API v1 · Experimental\n<br />[heading]中文说明[/heading]\n<br />[b]CUCharacterLib[/b] 是为《未知伤亡》（Casualties Unknown）打造的通用自定义角色与种族前置库，支持单人游戏及多人联机（MP）。\n<br />旨在为模组开发者提供统一、可扩展的角色开发接口，让每个角色都能拥有独特的生理结构、种族特质、外观表现及玩法机制。\n<br />主要功能\n<br />[b]角色与种族系统[/b]\n<br />[list]\n<br />[*]自定义角色、种族、角色图鉴及解锁条件[/*]\n<br />[*]独立初始属性、属性成长及经验倍率[/*]\n<br />[*]种族特质、主动技能与被动能力[/*]\n<br />[*]自定义角色描述、对话及气泡样式[/*]\n<br />[/list][b]生理与生存机制[/b]\n<br />[list]\n<br />[*]自定义血容量、凝血速度、耗氧及恢复能力[/*]\n<br />[*]饥饿、口渴、体力、精力与特殊饮食机制[/*]\n<br />[*]毛发、鳃、保温能力及环境适应性[/*]\n<br />[*]伤害抗性、分类护甲、组织恢复与断肢再生[/*]\n<br />[*]心情、创伤、感染、辐射及毒素相关机制[/*]\n<br />[*]独立芯片功能与芯片自爆控制[/*]\n<br />[/list][b]外观与角色表现[/b]\n<br />[list]\n<br />[*]分部位身体贴图、颜色及医疗头像[/*]\n<br />[*]自定义视觉挂件与动态阶段变化[/*]\n<br />[*]动态粒子及特效[/*]\n<br />[*]角色专属叫声及联机播放支持[/*]\n<br />[/list][b]技能与角色信息[/b]\n<br />[list]\n<br />[*]主动技能、冷却时间及体力消耗[/*]\n<br />[*]增益、减益及临时属性修正[/*]\n<br />[*]独立角色信息面板[/*]\n<br />[*]自定义状态条及技能冷却条[/*]\n<br />[*]无芯片状态下的模糊冷却估算[/*]\n<br />[/list][b]物品与多人联机[/b]\n<br />[list]\n<br />[*]初始物品、角色专属物品及归属保护[/*]\n<br />[*]专属合成工具与物品绑定[/*]\n<br />[*]自定义角色状态保存与读取[/*]\n<br />[*]多人身份同步、主机权威操作及断线重连恢复[/*]\n<br />[*]缺失角色时的基础模板回退[/*]\n<br />[/list]控制台命令\n<br />[code]cuchar_rebuild[/code]在 Together 控制台中输入该命令，可重新读取当前存档中有效的角色身份信息，并尝试重建自身角色身份。\n<br />仅限本人使用，无需开启作弊，不改变当前作弊及成就状态。\n<br />安装与依赖\n<br />[b]必要前置[/b]\n<br />[list]\n<br />[*]BepInEx[/*]\n<br />[*]CUCoreLib[/*]\n<br />[/list][b]可选支持[/b]\n<br />[list]\n<br />[*]Together（多人联机）[/*]\n<br />[*]QoL（存档兼容）[/*]\n<br />[*]DDEN（模组管理及配置界面）[/*]\n<br />[/list]将 CUCharacterLib.dll 放入游戏的\n<br />[code]BepInEx/plugins/[/code]目录。\n<br />多人游戏建议主机、服务器及所有客户端安装相同版本的角色库与角色扩展。\n<br />开发者说明\n<br />CUCharacterLib 提供基于 C# 的公开 API 与模块化扩展接口，支持开发具有独立玩法机制的复杂角色与种族。\n<br />开发者可自行实现角色能力、成长系统、特殊生理机制、专属物品及独立功能模块。\n<br />[list]\n<br />[*][url=https://github.com/cubstaryow/CUCharacterLib]GitHub 源码仓库[/url][/*]\n<br />[*][url=https://github.com/cubstaryow/CUCharacterLib/blob/main/docs/cucharacterlib-api.md]角色开发指南与 API 文档[/url][/*]\n<br />[/list]注意事项\n<br />[list]\n<br />[*][b]本模组为基础框架，不单独提供可玩角色，需要另行安装角色扩展。[/b][/*]\n<br />[*]具体功能由角色模组决定。[/*]\n<br />[*]额外真实肢体、独立伤势及碰撞箱目前仅提供扩展接口。[/*]\n<br />[*]部分新增功能仍处于实验阶段，建议更新前备份存档。[/*]\n<br />[/list][line]\n<br />[heading]English Description[/heading]\n<br />[b]CUCharacterLib[/b] is a modular custom character and species framework for [i]Casualties Unknown[/i], supporting both single-player and multiplayer (MP).\n<br />It provides a unified and extensible C# API for mod developers to create unique characters and species with their own physiology, racial traits, visual effects, abilities, and gameplay mechanics.\n<br />Features\n<br />[b]Character &amp; Species System[/b]\n<br />[list]\n<br />[*]Custom characters, species, character gallery, and unlock conditions[/*]\n<br />[*]Independent starting attributes, progression, and experience multipliers[/*]\n<br />[*]Species-specific traits, active skills, and passive abilities[/*]\n<br />[*]Custom character descriptions, dialogue, and speech bubble styles[/*]\n<br />[/list][b]Physiology &amp; Survival[/b]\n<br />[list]\n<br />[*]Custom blood capacity, clotting speed, oxygen consumption, and regeneration[/*]\n<br />[*]Hunger, thirst, stamina, energy, and special dietary mechanics[/*]\n<br />[*]Fur, gills, insulation, and environmental adaptation[/*]\n<br />[*]Damage resistance, damage-specific armor, tissue recovery, and limb regeneration[/*]\n<br />[*]Mood, trauma, infection, radiation, and toxin modifiers[/*]\n<br />[*]Independent chip functionality and self-destruct control[/*]\n<br />[/list][b]Appearance &amp; Visual Effects[/b]\n<br />[list]\n<br />[*]Individual body-part textures, colors, and medical portraits[/*]\n<br />[*]Custom visual attachments with dynamic appearance stages[/*]\n<br />[*]Dynamic particles and visual effects[/*]\n<br />[*]Character-specific vocalizations with multiplayer playback support[/*]\n<br />[/list][b]Abilities &amp; Character Information[/b]\n<br />[list]\n<br />[*]Active skills, cooldowns, and stamina costs[/*]\n<br />[*]Buffs, debuffs, and temporary attribute modifiers[/*]\n<br />[*]Dedicated character information panel[/*]\n<br />[*]Custom status bars and skill cooldown indicators[/*]\n<br />[*]Approximate cooldown readings for unchipped characters[/*]\n<br />[/list][b]Items &amp; Multiplayer[/b]\n<br />[list]\n<br />[*]Starting equipment, character-exclusive items, and ownership protection[/*]\n<br />[*]Character-bound crafting tools and equipment[/*]\n<br />[*]Persistent custom character states[/*]\n<br />[*]Multiplayer identity synchronization, host-authoritative actions, and reconnection recovery[/*]\n<br />[*]Base character fallback when character mods are missing[/*]\n<br />[/list]Console Command\n<br />[code]cuchar_rebuild[/code]\n<br />Enter this command in the Together console to reload valid character identity data from your current save and attempt to restore your character identity.\n<br />Self-use only. No cheats are required. The command does not change your current cheat or achievement status.\n<br />Installation &amp; Requirements\n<br />[b]Required Dependencies[/b]\n<br />[list]\n<br />[*]BepInEx[/*]\n<br />[*]CUCoreLib[/*]\n<br />[/list][b]Optional Integrations[/b]\n<br />[list]\n<br />[*]Together — Multiplayer support[/*]\n<br />[*]QoL — Save compatibility[/*]\n<br />[*]DDEN — Mod management and configuration interface[/*]\n<br />[/list]Place CUCharacterLib.dll in your game's\n<br />[code]BepInEx/plugins/[/code]directory.\n<br />For multiplayer, all players, hosts, and dedicated servers should use matching versions of CUCharacterLib and the installed character mods.\n<br />For Mod Developers\n<br />CUCharacterLib provides a public C# API and modular extension interfaces for developing advanced custom characters and species.\n<br />Developers can implement their own character abilities, progression systems, special physiological mechanics, exclusive items, and independent framework extensions.\n<br />[list]\n<br />[*][url=https://github.com/cubstaryow/CUCharacterLib]GitHub Repository[/url][/*]\n<br />[*][url=https://github.com/cubstaryow/CUCharacterLib/blob/main/docs/cucharacterlib-api.md]Developer Guide &amp; API Documentation (Chinese)[/url][/*]\n<br />[/list]Important Notes\n<br />[list]\n<br />[*][b]This is a framework library. Playable characters require separate character mods.[/b][/*]\n<br />[*]Available features depend on the installed character mods.[/*]\n<br />[*]Additional physical limbs, independent limb injuries, and custom body colliders currently have extension interfaces only.[/*]\n<br />[*]Some newly introduced features remain experimental. Back up your saves before updating.[/*]\n<br />[/list][line]\n<br />[b]License / 开源协议[/b]\n<br />Mozilla Public License 2.0 (MPL-2.0)",
@@ -2572,18 +2909,18 @@
             "Icon": "https://staticdelivery.nexusmods.com/mods/8391/images/1689/1689-1797905425-1947559376.png",
             "NexusMods": "https://www.nexusmods.com/scavprototype/mods/1689"
         },
-        "DownloadUrl": "nexus://scavprototype/1689/4941",
+        "DownloadUrl": "nexus://scavprototype/1689/5093",
         "NexusGameDomain": "scavprototype",
         "NexusModId": 1689,
         "SourceName": "Nexus",
         "ContainsAdultContent": false,
-        "LastUpdated": "2026-12-23T02:55:26.000Z",
-        "ReleaseDate": "2026-12-23T02:55:26.000Z",
-        "SHA256": "5edf629f5e5a438db1228544ccaa384cb1e9b0814ad6b33cd3e01821dfe3acbf",
+        "LastUpdated": "2026-12-28T16:58:51.000Z",
+        "ReleaseDate": "2026-12-28T16:58:51.000Z",
+        "SHA256": "c17198968c7f33ff823df6688d8e9528f7937a2808187e4ec6668bb3d2799d60",
         "dllSHA256s": {
-            "CUCharacterLib.dll": "f16ecf2775dc8bfb5ae7e20b3955e7bff290debe89334f90ad285b402699aba3"
+            "CUCharacterLib.dll": "acb3e639f5e07f9e4335b57961dbfc01efc79a31a4a2cdb0f185c6aab5e8bf02"
         },
-        "downloadsSinceLatestVersion": 54,
+        "downloadsSinceLatestVersion": 0,
         "Dependencies": [
             "nexus-341"
         ],
@@ -2595,19 +2932,23 @@
             {
                 "Version": "0.5.0",
                 "Changelog": "- 新增模块化扩展架构。\n- 扩充通用生理属性与种族特质接口。\n- 新增分部位贴图、动态挂件与粒子效果。\n- 新增角色专属叫声及联机播放支持。\n- 新增角色信息面板、自定义状态条及技能冷却条。\n- 新增芯片自爆控制与自制芯片支持。\n- 更新开发者 API 文档。"
+            },
+            {
+                "Version": "0.6.0",
+                "Changelog": "- 更新部分API，兼容性修复"
             }
         ],
         "dllNames": [
             "CUCharacterLib.dll"
         ],
-        "dllVersion": "0.5.0",
+        "dllVersion": "0.6.0",
         "dllVersions": {
-            "CUCharacterLib.dll": "0.5.0"
+            "CUCharacterLib.dll": "0.6.0"
         },
         "Statistics": {
             "Endorsements": 2,
             "UniqueDownloads": 59,
-            "TotalDownloads": 70,
+            "TotalDownloads": 72,
             "TotalViews": null
         },
         "Images": [
@@ -4209,7 +4550,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T09:37:49.306Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-1652",
         "Name": "Not Enough Casualties",
         "Version": "0.4.7",
@@ -4237,7 +4578,7 @@
             "MoLauncher.dll": "99466928c8624592192247aa923f11c6abd1d14298f52269c8d1d45c60c96821",
             "MoItems.CreativeMenu.dll": "9c0be38e04012f098b1d2988cdaccca46d25a36c589111c317cbb550ad5ef3ad"
         },
-        "downloadsSinceLatestVersion": 110,
+        "downloadsSinceLatestVersion": 112,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [
@@ -5636,7 +5977,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T09:37:49.306Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-1610",
         "Name": "CU Moodle General",
         "Version": "1.2.1",
@@ -8142,7 +8483,7 @@
         "nexusTags": []
     },
     {
-        "LastQuickCheck": "2026-12-27T09:37:49.306Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-1304",
         "Name": "Just Enough Survivors",
         "Version": "1.1.0",
@@ -8168,7 +8509,7 @@
         "dllSHA256s": {
             "JustEnoughSurvivors.dll": "5006dda902d16250e0749bb22da2b70d4baa53b39b27615868859c5d7dbdabcf"
         },
-        "downloadsSinceLatestVersion": 71,
+        "downloadsSinceLatestVersion": 85,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -9573,7 +9914,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T09:37:49.306Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "LastNotifiedChangelogVersion": "1.0.2",
         "Id": "nexus-1280",
         "Name": "EMI-CCL-Fix",
@@ -9743,7 +10084,8 @@
         ],
         "nexusTags": [
             "AI-Generated Content"
-        ]
+        ],
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z"
     },
     {
         "LastQuickCheck": "2026-12-28T01:48:22.557Z",
@@ -11384,7 +11726,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "LastNotifiedChangelogVersion": "1.0.3",
         "Id": "nexus-1213",
         "Name": "Oc and Snow's Food Expansion",
@@ -13188,7 +13530,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "LastNotifiedChangelogVersion": "1.3.2",
         "Id": "nexus-1179",
         "Name": "Casualties Insufficient",
@@ -13215,7 +13557,7 @@
         "dllSHA256s": {
             "CasualtiesInsufficient.dll": "ad96bbed2dc6c3fb7f47b8ab09559389ea6d648185c189d190cb0c9481e65b75"
         },
-        "downloadsSinceLatestVersion": 185,
+        "downloadsSinceLatestVersion": 190,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -13254,7 +13596,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "LastNotifiedChangelogVersion": "1.1",
         "Id": "nexus-1178",
         "Name": "Sawian Constructor",
@@ -13742,7 +14084,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-1169",
         "Name": "Nearsighted",
         "Version": "1.0.0",
@@ -14352,7 +14694,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-1157",
         "Name": "Carlos (layer 8 boss)",
         "Version": "1",
@@ -14405,7 +14747,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-1156",
         "Name": "Mermaid Milky",
         "Version": "1.0.0",
@@ -14466,7 +14808,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-1155",
         "Name": "More Features And Items",
         "Version": "0.8.5",
@@ -14714,7 +15056,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-1150",
         "Name": "Sandbox Menu",
         "Version": "0.5.1",
@@ -15138,7 +15480,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-1142",
         "Name": "DIY LastStand",
         "Version": "1.1",
@@ -15164,7 +15506,7 @@
         "dllSHA256s": {
             "真正的背水.dll": "fa50ef399c5c6198280e5fd6d733544d0afe8122c3e1c4068594e21b8ba38441"
         },
-        "downloadsSinceLatestVersion": 105,
+        "downloadsSinceLatestVersion": 106,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [
@@ -16724,7 +17066,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "LastNotifiedChangelogVersion": "0.2.12",
         "Id": "nexus-1098",
         "Name": "Not Enough Items",
@@ -17217,7 +17559,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "LastNotifiedChangelogVersion": "1",
         "Id": "nexus-1087",
         "Name": "CustomPlayerSpeech - Personality Customizer",
@@ -17249,7 +17591,7 @@
             "CustomPlayerSpeech.TogetherAudio.dll": "830e204b4bde512d9a6e4058101383c3b69c501948ff208a11e49a2c20cd17dd",
             "libsndfile_x64.dll": "22518c16f9d13eda5ae5adf999c4740d7d16cc2d6b178b36dd4ac2f759a38559"
         },
-        "downloadsSinceLatestVersion": 255,
+        "downloadsSinceLatestVersion": 263,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -17311,7 +17653,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "LastNotifiedChangelogVersion": "0.9.15",
         "Id": "nexus-1086",
         "Name": "Project Autonomy",
@@ -17351,7 +17693,7 @@
             "Expie.Combat.dll": "67f04acee699f51465ed82be69a1a79b38b5b99f30b4290b0fd7ed2cc55d046d",
             "Expie.Autonomy.dll": "88b24c7db2fa500a9b87c21ea00f054a2a98ed2c52476c23998425dedf505bff"
         },
-        "downloadsSinceLatestVersion": 44,
+        "downloadsSinceLatestVersion": 45,
         "Dependencies": [
             "nexus-115",
             "nexus-341",
@@ -17612,7 +17954,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-1081",
         "Name": "Starter Kits",
         "Version": "1.2.0",
@@ -17638,7 +17980,7 @@
         "dllSHA256s": {
             "StarterKits.dll": "552b526420fa4356810f9e3b47b11416ec009b33b1c19e549ae202f153512d62"
         },
-        "downloadsSinceLatestVersion": 235,
+        "downloadsSinceLatestVersion": 236,
         "Dependencies": [
             "nexus-115",
             "nexus-1058"
@@ -21332,7 +21674,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-1008",
         "Name": "Milky Recipes",
         "Version": "1.1.0",
@@ -21358,7 +21700,7 @@
         "dllSHA256s": {
             "MilkyRecipes.dll": "fd259278e6044dcbdd1e711cb39d87c84648ef9db10402d9525438152084e6b9"
         },
-        "downloadsSinceLatestVersion": 472,
+        "downloadsSinceLatestVersion": 474,
         "Dependencies": [
             "nexus-115",
             "nexus-341"
@@ -22266,7 +22608,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "LastNotifiedChangelogVersion": "1.4",
         "Id": "nexus-988",
         "Name": "Expansion of evil dragon formula",
@@ -23318,7 +23660,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "LastNotifiedChangelogVersion": "1.1.4",
         "Id": "nexus-970",
         "Name": "Meta-knowledge sawians (Beta)",
@@ -23654,7 +23996,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-951",
         "Name": "fr-FR - French translation",
         "Version": "1.1.0.2",
@@ -24431,7 +24773,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "LastNotifiedChangelogVersion": "3.1",
         "Id": "nexus-934",
         "Name": "(Character mod) Olivide(cultist)V3.7 -Adapted to the official release v1.1.0-",
@@ -24460,7 +24802,7 @@
             "CU.CustomCharacter.dll": "f3c1da11dac4de735ce8ada7b78e80b0c6d877ad1a2622681d7dc149996028fc",
             "OlivideNet.dll": "3a0787605e999b1c583891f996e345155446e36dd9bbff73ac3723664189d573"
         },
-        "downloadsSinceLatestVersion": 75,
+        "downloadsSinceLatestVersion": 78,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -24943,7 +25285,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-925",
         "Name": "Comforts Unknown - Performance",
         "Version": "0.1.11",
@@ -24969,7 +25311,7 @@
         "dllSHA256s": {
             "ComfortsUnknown.Performance.dll": "941bf05b6f2160b42a5b91ec808040cb2beb77eb85c474c8820b505692c0ed14"
         },
-        "downloadsSinceLatestVersion": 145,
+        "downloadsSinceLatestVersion": 147,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -25734,7 +26076,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "LastNotifiedChangelogVersion": "5",
         "Id": "nexus-908",
         "Name": "Kinetic Expie",
@@ -25801,7 +26143,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-907",
         "Name": "Wayfarer Mech",
         "Version": "0.4.9",
@@ -25853,7 +26195,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-906",
         "Name": "time_jump",
         "Version": "1",
@@ -25906,7 +26248,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-905",
         "Name": "UNKNOWN_GUNSAW",
         "Version": "1",
@@ -25959,7 +26301,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-903",
         "Name": "No Delete On Load",
         "Version": "1.0.0",
@@ -26009,7 +26351,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-902",
         "Name": "Balanced Structures Pack",
         "Version": "1",
@@ -26031,7 +26373,7 @@
         "ReleaseDate": "2026-11-11T13:13:47.000Z",
         "SHA256": "56ba09384ed1eb185a2203314762d5ea95206b08fa38b191c62c361681f51a58",
         "dllSHA256s": {},
-        "downloadsSinceLatestVersion": 772,
+        "downloadsSinceLatestVersion": 773,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -26054,7 +26396,7 @@
         "nexusTags": []
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-901",
         "Name": "EasyAssetBundles",
         "Version": "1.0.0",
@@ -26106,7 +26448,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-899",
         "Name": "No Cheating",
         "Version": "1.0.0",
@@ -26132,7 +26474,7 @@
         "dllSHA256s": {
             "NoCheating.dll": "6dc9841da5423e96d1aa3c3399eb934875c0e97f95c40ea55b753f3abdea2535"
         },
-        "downloadsSinceLatestVersion": 88,
+        "downloadsSinceLatestVersion": 89,
         "Dependencies": [
             "nexus-115"
         ],
@@ -26158,7 +26500,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-898",
         "Name": "Last Stand button ON DEATH",
         "Version": "1",
@@ -26213,7 +26555,7 @@
     },
     {
         "LastNotifiedChangelogVersion": "1.0.5",
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-897",
         "Name": "Get Stinky",
         "Version": "1",
@@ -26278,7 +26620,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-896",
         "Name": "More CU Item",
         "Version": "1",
@@ -26342,7 +26684,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-895",
         "Name": "Crafting Grid",
         "Version": "0.4.0",
@@ -26395,7 +26737,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "LastNotifiedChangelogVersion": "3",
         "Id": "nexus-894",
         "Name": "No Durability",
@@ -26455,7 +26797,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-893",
         "Name": "Casualties LiDAR Overhaul",
         "Version": "1.0.0",
@@ -26510,7 +26852,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-892",
         "Name": "Hat Tweaks",
         "Version": "1.0.0",
@@ -26536,7 +26878,7 @@
         "dllSHA256s": {
             "HatTweaks.dll": "7ee93c76084ec7ea8e67b1378d7652aceddaadf8baba0c5e33dc091b2b24376b"
         },
-        "downloadsSinceLatestVersion": 295,
+        "downloadsSinceLatestVersion": 296,
         "Dependencies": [
             "nexus-341"
         ],
@@ -26563,7 +26905,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "LastNotifiedChangelogVersion": "1",
         "Id": "nexus-890",
         "Name": "CU Mechs",
@@ -26658,7 +27000,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-889",
         "Name": "Luna Prop System",
         "Version": "1.0",
@@ -26721,7 +27063,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-888",
         "Name": "Luna Twitch YouTube Stream Interactions",
         "Version": "1.0",
@@ -26782,7 +27124,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-887",
         "Name": "RU(Russifier)BETA v1.0",
         "Version": "1",
@@ -26826,7 +27168,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-886",
         "Name": "Drinking Key Rebind",
         "Version": "1.0.1",
@@ -26852,7 +27194,7 @@
         "dllSHA256s": {
             "DrinkingKeyRebind.dll": "722480de09f9b9cbdce2dae9dfe2d88ff03d3cccd6f9bb9e47b16dbf1131d7df"
         },
-        "downloadsSinceLatestVersion": 270,
+        "downloadsSinceLatestVersion": 271,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -26983,7 +27325,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "LastNotifiedChangelogVersion": "1.1.0",
         "Id": "nexus-884",
         "Name": "SkipCharacterUnlock",
@@ -27010,7 +27352,7 @@
         "dllSHA256s": {
             "SkipCharacterUnlock.dll": "9fe251a1b6fe1d4ff39017b49205bff082c6eff3a3fb0b5ab7c95b64ea6ef338"
         },
-        "downloadsSinceLatestVersion": 1321,
+        "downloadsSinceLatestVersion": 1325,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -27043,7 +27385,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-882",
         "Name": "Save and quit doesn't trigger no cheats",
         "Version": "1",
@@ -27094,7 +27436,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "LastNotifiedChangelogVersion": "3",
         "Id": "nexus-881",
         "Name": "john Slugcat with advanced rigs (WORK IN PROGRESS)",
@@ -27154,7 +27496,7 @@
         "nexusTags": []
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-880",
         "Name": "Tile Drop Randomizer",
         "Version": "1",
@@ -27204,7 +27546,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-879",
         "Name": "CUShocker (PiShock and OpenShock mod)",
         "Version": "0.2.2",
@@ -27274,7 +27616,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-878",
         "Name": "'No Cheats' Bypasser",
         "Version": "1",
@@ -27300,7 +27642,7 @@
         "dllSHA256s": {
             "NoCheatAchievementLock.dll": "68797d2caeaecaa5e58c34ded10d9ee08f17aef738557adb491425bfa5a15a12"
         },
-        "downloadsSinceLatestVersion": 5827,
+        "downloadsSinceLatestVersion": 5840,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [
@@ -27325,7 +27667,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-877",
         "Name": "Hormones and Nervous System Realism Mod",
         "Version": "1.2.0",
@@ -27395,7 +27737,7 @@
     },
     {
         "LastNotifiedChangelogVersion": "0.5",
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-876",
         "Name": "Luna Integrations and QOL",
         "Version": "1.0",
@@ -27421,7 +27763,7 @@
         "dllSHA256s": {
             "LunaIntegrations.dll": "6645694adcaaa0a879171510e7f39746009c4e49ea9f3914dbc05eac3563a3de"
         },
-        "downloadsSinceLatestVersion": 294,
+        "downloadsSinceLatestVersion": 295,
         "Dependencies": [
             "nexus-115"
         ],
@@ -27527,11 +27869,11 @@
             "AI Assisted",
             "Bug Fixes"
         ],
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z"
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z"
     },
     {
         "LastNotifiedChangelogVersion": "1.8.0",
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-874",
         "Name": "(Deprecated - Use Trainer Instead) CU Cheats - ULTRA PARADISE",
         "Version": "1",
@@ -27715,7 +28057,7 @@
     },
     {
         "LastNotifiedChangelogVersion": "5",
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-870",
         "Name": "Stackable Wearables",
         "Version": "1",
@@ -27777,7 +28119,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-869",
         "Name": "CU3D",
         "Version": "0.3",
@@ -27803,7 +28145,7 @@
         "dllSHA256s": {
             "CU3D.dll": "7193b4915bc98c2705b20ce1e7af685c3b1466c35ad6235d36bc8a36ed5d73c6"
         },
-        "downloadsSinceLatestVersion": 155,
+        "downloadsSinceLatestVersion": 156,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [
@@ -27829,7 +28171,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-868",
         "Name": "MP3 Player Loop Mod",
         "Version": "1",
@@ -27882,7 +28224,7 @@
     },
     {
         "LastNotifiedChangelogVersion": "3",
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-867",
         "Name": "Void's random items and stuffs",
         "Version": "1",
@@ -27944,7 +28286,7 @@
     },
     {
         "LastNotifiedChangelogVersion": "4",
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-866",
         "Name": "Google Translated 100 Times",
         "Version": "Working-In-Progress",
@@ -27957,16 +28299,16 @@
             "Icon": "https://staticdelivery.nexusmods.com/mods/8391/images/866/866-1793742157-1022194521.jpg",
             "NexusMods": "https://www.nexusmods.com/scavprototype/mods/866"
         },
-        "DownloadUrl": "nexus://scavprototype/866/4688",
+        "DownloadUrl": "nexus://scavprototype/866/5101",
         "NexusGameDomain": "scavprototype",
         "NexusModId": 866,
         "SourceName": "Nexus",
         "ContainsAdultContent": false,
-        "LastUpdated": "2026-12-17T00:46:35.000Z",
-        "ReleaseDate": "2026-12-17T00:46:35.000Z",
-        "SHA256": "8514453d34af666dd4183815511fca7d9a725c6cb3fd2f21c5ca6a046d5db361",
+        "LastUpdated": "2026-12-28T17:46:37.000Z",
+        "ReleaseDate": "2026-12-28T17:46:37.000Z",
+        "SHA256": "c1cf8be9538eb2d8883059c767bf728edf4fb1e48b9e512b38d5b9327c765c08",
         "dllSHA256s": {},
-        "downloadsSinceLatestVersion": 35,
+        "downloadsSinceLatestVersion": 0,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -27984,7 +28326,7 @@
         "Statistics": {
             "Endorsements": 2,
             "UniqueDownloads": 263,
-            "TotalDownloads": 331,
+            "TotalDownloads": 332,
             "TotalViews": null
         },
         "Images": [
@@ -27996,7 +28338,7 @@
     },
     {
         "LastNotifiedChangelogVersion": "1.1.2",
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-864",
         "Name": "Dynamic Moodles",
         "Version": "1.1.1",
@@ -28022,7 +28364,7 @@
         "dllSHA256s": {
             "AnimatedMoodles.dll": "b22604e5f57474a20e5ddc9f4d42959377f6e62d9c0d14bf23dbd13f3aa768b7"
         },
-        "downloadsSinceLatestVersion": 617,
+        "downloadsSinceLatestVersion": 618,
         "Dependencies": [
             "nexus-341"
         ],
@@ -28074,7 +28416,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-863",
         "Name": "GravityBlock",
         "Version": "0.1.0",
@@ -28128,7 +28470,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "LastNotifiedChangelogVersion": "3.2.0",
         "Id": "nexus-862",
         "Name": "O.F.D Censor Overhaul",
@@ -28228,7 +28570,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-861",
         "Name": "john Slugcat slug sized version",
         "Version": "1",
@@ -28268,7 +28610,7 @@
         "nexusTags": []
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-860",
         "Name": "Simpler Firearms",
         "Version": "1.4",
@@ -28320,7 +28662,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-859",
         "Name": "Custom Sound Replacer",
         "Version": "1.2.0",
@@ -28371,7 +28713,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-857",
         "Name": "Leg Up Your Friend (Multiplayer Only)",
         "Version": "1",
@@ -28424,7 +28766,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-856",
         "Name": "john Slugcat",
         "Version": "1",
@@ -28510,7 +28852,7 @@
     },
     {
         "LastNotifiedChangelogVersion": "3.2.0",
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-854",
         "Name": "Better Crafting Logic FIX",
         "Version": "0.3.2",
@@ -28643,7 +28985,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-851",
         "Name": "Knight Armor",
         "Version": "1.0.0",
@@ -28705,7 +29047,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-850",
         "Name": "MP3Together",
         "Version": "0.2",
@@ -28731,7 +29073,7 @@
         "dllSHA256s": {
             "MP3Together.dll": "efb7e1ce668e3df3ad74e528113d2660c240c89a0490781735b9bc677510f6d3"
         },
-        "downloadsSinceLatestVersion": 239,
+        "downloadsSinceLatestVersion": 240,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -28766,7 +29108,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-849",
         "Name": "StrimScav",
         "Version": "1.5.3",
@@ -28852,7 +29194,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-848",
         "Name": "STAR Fading Vitality (Sprite replacer)",
         "Version": "STAR",
@@ -28967,7 +29309,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-846",
         "Name": "Mine Casualty",
         "Version": "1.0.0",
@@ -29034,7 +29376,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-845",
         "Name": "Fluid Tiles Behave Like Landmines",
         "Version": "1.0.1",
@@ -29084,7 +29426,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-844",
         "Name": "Exo-Suit MK1 Last Heartbeat",
         "Version": "1",
@@ -29185,7 +29527,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-842",
         "Name": "Murphy's Law",
         "Version": "1.2.0",
@@ -29245,7 +29587,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-841",
         "Name": "CU_DevMenu",
         "Version": "1.4.7.6",
@@ -29271,7 +29613,7 @@
         "dllSHA256s": {
             "CU_DevMenu.dll": "f10dc560df7fdc5b93cac4631a1c31a8471e2c8daa052d16810d74f06ea72b9e"
         },
-        "downloadsSinceLatestVersion": 131,
+        "downloadsSinceLatestVersion": 132,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [
@@ -29300,7 +29642,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "LastNotifiedChangelogVersion": "4",
         "Id": "nexus-840",
         "Name": "Gunsaw Genetics MP Patch (Updated)",
@@ -29327,7 +29669,7 @@
         "dllSHA256s": {
             "GGmpFullReleasePatch.dll": "d226796f626e5911a1f66cf8da294e98af761c0f6beecbef3018f83c0f73f8c8"
         },
-        "downloadsSinceLatestVersion": 2538,
+        "downloadsSinceLatestVersion": 2542,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -29358,7 +29700,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-839",
         "Name": "DerbLib",
         "Version": "1",
@@ -29609,7 +29951,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-832",
         "Name": "Inventory Save and Load",
         "Version": "0.3",
@@ -29706,11 +30048,11 @@
         "Images": [
             "https://staticdelivery.nexusmods.com/mods/8391/images/831/831-1792530514-172463972.png"
         ],
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z"
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z"
     },
     {
         "LastNotifiedChangelogVersion": "V3.0.7",
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-828",
         "Name": "LEWD Casualties Unknown",
         "Version": "V3.0.6",
@@ -29828,7 +30170,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-823",
         "Name": "Creature Comforts - Tinker",
         "Version": "3.0.1",
@@ -29949,10 +30291,10 @@
         "Images": [
             "https://staticdelivery.nexusmods.com/mods/8391/images/822/822-1792345524-409528671.png"
         ],
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z"
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z"
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-820",
         "Name": "CUFirstPerson - First Person View",
         "Version": "0.9.2",
@@ -29978,7 +30320,7 @@
         "dllSHA256s": {
             "CUFirstPerson.dll": "175a36e070cead8e9e7f50ca3ce7da9b159324350dd0efe8f2dafd231acf1819"
         },
-        "downloadsSinceLatestVersion": 885,
+        "downloadsSinceLatestVersion": 886,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [
@@ -30015,7 +30357,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-819",
         "Name": "Casualties Inside (Organs Mod) DISCONTINUE",
         "Version": "0.19.7",
@@ -30068,7 +30410,7 @@
     },
     {
         "LastNotifiedChangelogVersion": "2.0.7",
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-817",
         "Name": "Multi Sprite Swapper",
         "Version": "2.0.4",
@@ -30259,7 +30601,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-813",
         "Name": "AnimalBrawl",
         "Version": "2.0.0",
@@ -30360,10 +30702,10 @@
         "Images": [
             "https://staticdelivery.nexusmods.com/mods/8391/images/812/812-1792232997-840687521.jpg"
         ],
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z"
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z"
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-811",
         "Name": "OptimisedCraftingSystem",
         "Version": "1.1.0",
@@ -30414,7 +30756,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-810",
         "Name": "Extra Flashlight",
         "Version": "1",
@@ -30514,7 +30856,7 @@
             "https://staticdelivery.nexusmods.com/mods/8391/images/809/809-1792197826-1091668439.png"
         ],
         "nexusTags": [],
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z"
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z"
     },
     {
         "Id": "nexus-808",
@@ -30574,10 +30916,10 @@
         "Images": [
             "https://staticdelivery.nexusmods.com/mods/8391/images/808/808-1792197347-1274892708.png"
         ],
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z"
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z"
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-807",
         "Name": "Floydba's Achievements",
         "Version": "1.0.1",
@@ -30637,7 +30979,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-805",
         "Name": "Gunsaw Genetics Esp",
         "Version": "1.0",
@@ -30659,7 +31001,7 @@
         "ReleaseDate": "2026-10-16T07:02:37.000Z",
         "SHA256": "0b71383a09328bbb5cbbce6f4fff0cd9592616b1e45b9937e54101e6fb446285",
         "dllSHA256s": {},
-        "downloadsSinceLatestVersion": 115,
+        "downloadsSinceLatestVersion": 116,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [],
@@ -30679,7 +31021,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "LastNotifiedChangelogVersion": "2.1.0",
         "Id": "nexus-803",
         "Name": "Old Moodles Reused",
@@ -30751,7 +31093,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-801",
         "Name": "CUAchievements",
         "Version": "1.2.0",
@@ -30890,7 +31232,7 @@
         "Images": [
             "https://staticdelivery.nexusmods.com/mods/8391/images/800/800-1792070685-870443568.png"
         ],
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z"
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z"
     },
     {
         "Id": "nexus-799",
@@ -30960,10 +31302,10 @@
         "Images": [
             "https://staticdelivery.nexusmods.com/mods/8391/images/799/799-1792035502-1951933340.png"
         ],
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z"
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z"
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "LastNotifiedChangelogVersion": "3.0.1",
         "Id": "nexus-798",
         "Name": "Wear and Tear - Clothing Plus",
@@ -30990,7 +31332,7 @@
         "dllSHA256s": {
             "CUClothing.dll": "5d5489847b1b6504f3520eace655467faae01183baaf7e773ac96b3ac4580013"
         },
-        "downloadsSinceLatestVersion": 903,
+        "downloadsSinceLatestVersion": 912,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -31207,7 +31549,7 @@
         "Images": [
             "https://staticdelivery.nexusmods.com/mods/8391/images/797/797-1791981933-2006997924.gif"
         ],
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z"
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z"
     },
     {
         "Id": "nexus-796",
@@ -31324,10 +31666,10 @@
         "Images": [
             "https://staticdelivery.nexusmods.com/mods/8391/images/796/796-1791918172-2049076603.gif"
         ],
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z"
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z"
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-795",
         "Name": "More Fentanyl",
         "Version": "1",
@@ -31367,7 +31709,7 @@
         "nexusTags": []
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-794",
         "Name": "BETTER MEDICAL HUD",
         "Version": "1.4.1",
@@ -31421,7 +31763,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-793",
         "Name": "Casulties Unknown Belarusian",
         "Version": "1.0",
@@ -31470,7 +31812,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-788",
         "Name": "Gunsaw Traders",
         "Version": "1.3.2",
@@ -31496,7 +31838,7 @@
         "dllSHA256s": {
             "GunsawTraders.dll": "6a237675149f017fab6202ab4bff10c8968d02a36ff1798aa42d70e385691889"
         },
-        "downloadsSinceLatestVersion": 773,
+        "downloadsSinceLatestVersion": 776,
         "Dependencies": [
             "nexus-341",
             "nexus-710"
@@ -31545,7 +31887,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-785",
         "Name": "Fix of other related modules of Casualties Together",
         "Version": "5.5.0-R1",
@@ -31620,7 +31962,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-784",
         "Name": "Better Ragdoll Perspective",
         "Version": "1",
@@ -31646,7 +31988,7 @@
         "dllSHA256s": {
             "BetterRagdollPerspective.dll": "0d536f895e99b67e05e5d5d2f9ee377cba21f8ea30603355652044ce12a744dd"
         },
-        "downloadsSinceLatestVersion": 387,
+        "downloadsSinceLatestVersion": 388,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [
@@ -31674,7 +32016,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-783",
         "Name": "CasualtyVR",
         "Version": "1.2.0",
@@ -31702,7 +32044,7 @@
             "CasualtyVR.XrBridge.dll": "04161b717ef072f348906b31107409f55804a7b39ffd18e6944accb3464682be",
             "openxr_loader.dll": "66946ea6e9cc2649e299ec412521c5eafe56c635d05055097fe4db81e11932df"
         },
-        "downloadsSinceLatestVersion": 657,
+        "downloadsSinceLatestVersion": 658,
         "Dependencies": [
             "nexus-115"
         ],
@@ -31730,7 +32072,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-782",
         "Name": "Lavender-tinted Recipes",
         "Version": "0.6",
@@ -31806,7 +32148,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-781",
         "Name": "Mod That Closes The Game When You Open It",
         "Version": "1",
@@ -31856,7 +32198,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-778",
         "Name": "Sobriety Test",
         "Version": "1.0.0",
@@ -31908,7 +32250,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-776",
         "Name": "No Durability - EVERYTHING EDITION",
         "Version": "1",
@@ -31961,7 +32303,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-772",
         "Name": "OopsConsole",
         "Version": "1",
@@ -32014,7 +32356,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-751",
         "Name": "Vanilla Liquids Only For Nondescript Can",
         "Version": "1",
@@ -32172,7 +32514,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-747",
         "Name": "Optional Recruit",
         "Version": "0.01",
@@ -32235,7 +32577,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-746",
         "Name": "Human Dialogue replacer",
         "Version": "1.2",
@@ -32290,7 +32632,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-745",
         "Name": "Dev Menu",
         "Version": "1",
@@ -32345,7 +32687,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-744",
         "Name": "TutorialDyingAllowed",
         "Version": "1.0.0",
@@ -32454,10 +32796,10 @@
         "Images": [
             "https://staticdelivery.nexusmods.com/mods/8391/images/743/743-1791264319-1564317408.png"
         ],
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z"
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z"
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-742",
         "Name": "MapForge",
         "Version": "4.2.0",
@@ -32585,7 +32927,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-739",
         "Name": "CuCategoryBar",
         "Version": "1",
@@ -32638,7 +32980,7 @@
         "nexusTags": []
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-738",
         "Name": "Better Mod Enforcer",
         "Version": "2",
@@ -32900,7 +33242,7 @@
     },
     {
         "LastNotifiedChangelogVersion": "1.0.2",
-        "LastQuickCheck": "2026-12-27T09:37:49.306Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-730",
         "Name": "Casualty Psychology",
         "Version": "1.0.5",
@@ -32926,7 +33268,7 @@
         "dllSHA256s": {
             "CasualtyPsychology.dll": "1f458774b1c4cb294e2eeb5c9483f45e990d6431823f18feec184ef9b61f7347"
         },
-        "downloadsSinceLatestVersion": 209,
+        "downloadsSinceLatestVersion": 224,
         "Dependencies": [
             "nexus-341"
         ],
@@ -33064,7 +33406,7 @@
     },
     {
         "LastNotifiedChangelogVersion": "0.2.3",
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-729",
         "Name": "Casualties Afterdark",
         "Version": "0.4.2",
@@ -33361,34 +33703,34 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T21:11:24.611Z",
-        "LastNotifiedChangelogVersion": "1.9.0",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
+        "LastNotifiedChangelogVersion": "1.9.5",
         "Id": "nexus-720",
         "Name": "Nulls Odds n' Ends (NOnE) - (Fullgame ready)",
-        "Version": "1.9.5",
-        "bepinexVersion": "1.9.5",
+        "Version": "1.9.6",
+        "bepinexVersion": "1.9.6",
         "bepinexPlugins": {
-            "com.nullrot.nullsoddsnends": "1.9.5"
+            "com.nullrot.nullsoddsnends": "1.9.6"
         },
         "Summary": "A mod that adds 50+ new items and liquids of all sorts!",
-        "Description": "\n<br />[center][color=#e06666][size=5][b][u][i]!! Multiplayer compatibility IS NOT PLANNED and has not been tested !![/i][/u][/b][/size][/color][/center]\n<br />[center][color=#e06666][size=4][b]You are free to make an unofficial multiplayer patch if you desire.[/b][/size][/color][/center]\n<br />[center][color=#efefef][size=3]Join my [url=https://discord.gg/e5Q62KaWK2]modding Discord[/url] if you wish to contact me directly.[/size][/color][/center]\n<br />\n<br />Versions prior to 1.8.5 are for the Demo only.\n<br />\n<br />[size=4][b]Credits[/b][/size]\n<br />[spoiler][size=3][url=https://www.nexusmods.com/profile/comradefoxx/mods]comradefoxx[/url] - Coding help with C:UI compat, general coding help, grilled cheese sprite, wrist strap sprite\n<br />[url=https://www.nexusmods.com/profile/MCPO312]MCPO312[/url] - Coding help &amp; bug fixes for several functions, Breach Sledgehammer item and sprite\n<br />[url=https://www.nexusmods.com/profile/Jimmyking9999999]Jimmyking[/url] - General coding help, mint box sprite\n<br />teethlegs67 - Wrist strap bug fix help\n<br />[url=https://www.nexusmods.com/profile/yzaCarlos]yzaCarlos [/url]- Epoetin alfa &amp; Noise-cancelling earmuffs coding help \n<br />[url=https://www.nexusmods.com/profile/AlexandrBud?gameId=8391]AlexandrBud[/url] - Grenade sprite[/size]\n<br />\n<br />Thank you all for being so patient with me. I'm grateful for all your contributions![/spoiler]\n<br />\n<br />\n<br />[size=4][b]Description[/b][/size]\n<br />[color=#D4D4D8]Nulls Odds n' Ends adds just that: random odds and ends! This was my first experience ever creating a mod for this game, and was mainly created as a dumping ground for random ideas. Oftentimes I would run into a specific situation in CasU where I'd think to myself \"man, i wish there was an item that could do X\", which inspired me to make this mod.[/color]\n<br />[color=#D4D4D8]Inspired by [url=https://www.nexusmods.com/scavprototype/mods/602]Duke's Everything[/url], please check it out! [/color]\n<br />\n<br />[color=#D4D4D8][size=4]As this mod is a WIP, you are more than welcome to suggest balance changes and new items. I greatly encourage it![/size][/color]\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />[color=#D4D4D8][size=3]Open NullsoddsNEnds.zip.[/size][/color]\n<br />[color=#D4D4D8][size=3]Drag and drop NullsOddsNEnds.dll into your plugins folder (&#92;Casualties Unknown&#92;BepInEx&#92;plugins[/size][/color][size=3]).[/size]\n<br />[color=#D4D4D8][size=3]For instructions on installing BepInEx, [url=https://casualtiesunknown.miraheze.org/wiki/Modding]click here[/url].[/size][/color]\n<br />\n<br />[size=4][b]Main features[/b][/size]\n<br />This mod features 50+ new items and 5+ new liquids, most of which have unique functions. Some even have even their own crafting recipes! I tried to make these items feel like they could reasonably exist in C:U.\n<br />Some items have a secondary function, mentioned in their descriptions. You can use this by holding a special hotkey added by this mod called OddInventory (default Left CTRL).\n<br />\n<br />For ease of access, all items and liquids use the prefix [font=Courier New]none_[/font] in their internal names.\n<br />\n<br />Click the spoiler below for a complete list of items. [b]* = craftable.[/b]\n<br />[spoiler][heading]Wearables[/heading]\n<br />[list]\n<br />[*]M1 helmet[/*]\n<br />[*]Neck cooler*[/*]\n<br />[*]Plush backpack[/*]\n<br />[*]Beaked mask*[/*]\n<br />[*]Fluffy slippers[/*]\n<br />[*]Wrist strap*[/*]\n<br />[*]Grav-braces[/*]\n<br />[*]Medical leg pouch[/*]\n<br />[*]Mining helmet[/*]\n<br />[*]White coat[/*]\n<br />[*]Camo pants[/*]\n<br />[*]Shorts[/*]\n<br />[*]Noise-cancelling earmuffs[/*]\n<br />[*]Ushanka*[/*]\n<br />[*]Cleats[/*]\n<br />[*]Boxing gloves[/*]\n<br />[/list][heading]Food &amp; drink[/heading]\n<br />[list]\n<br />[*]Diet soda (liquid* + container)[/*]\n<br />[*]Chicken noodle soup (liquid only)[/*]\n<br />[*]Prune juice (liquid + container)[/*]\n<br />[*]Tonic water (liquid + container)[/*]\n<br />[*]Grilled cheese sandwich*[/*]\n<br />[*]Cheese wheel*[/*]\n<br />[*]Cracker box[/*]\n<br />[*]Hot sauce bottle (container only)[/*]\n<br />[*]Lollipop[/*]\n<br />[*]Peanut butter (liquid + container)[/*]\n<br />[*]Peanut butter &amp; jelly sandwich*[/*]\n<br />[*]Peanut butter &amp; banana sandwich*[/*]\n<br />[*]Spicy chicken*[/*]\n<br />[*]Mint candy[/*]\n<br />[*]Chum pot[/*]\n<br />[*]Honey (liquid + container)[/*]\n<br />[*]Honey drops*[/*]\n<br />[*]Matcha powder[/*]\n<br />[*]Matcha* (liquid only)[/*]\n<br />[*]“Super Hot Sauce” (liquid only)[/*]\n<br />[*]Ice cream sandwich[/*]\n<br />[*]Sports drink bottle[/*]\n<br />[*]Nutrient paste (liquid + container)[/*]\n<br />[*]Energy bar[/*]\n<br />[*]Mushroom coffee* (liquid only)[/*]\n<br />[/list][heading]Utilities[/heading]\n<br />[list]\n<br />[*]Mop[/*]\n<br />[*]Hairbrush[/*]\n<br />[*]Matchbox[/*]\n<br />[*]Grabber toy[/*]\n<br />[*]Skeleton key[/*]\n<br />[*]Trash can[/*]\n<br />[*]Broken bottle*[/*]\n<br />[*]Hand-crank flashlight*[/*]\n<br />[*]Breach sledgehammer (by [url=https://www.nexusmods.com/profile/MCPO312]MCPO312[/url]) [/*]\n<br />[*]Lunch box[/*]\n<br />[*]Uchiwa fan[/*]\n<br />[*]Nightlight[/*]\n<br />[*]Morning star[/*]\n<br />[*]Grease lantern*\n<br />[/*]\n<br />[/list][heading]Medical[/heading]\n<br />[list]\n<br />[*]Clotting gauze*[/*]\n<br />[*]Antivenom injector[/*]\n<br />[*]Hand sanitizer (liquid + container) (can get you drunk if you have [url=https://www.nexusmods.com/scavprototype/mods/517]Casualties: Under the Influence[/url].)[/*]\n<br />[*]Diet pills (liquid* + container)[/*]\n<br />[*]Hand wipes[/*]\n<br />[*]Epoetin alfa pills* (I’m aware it’s usually an injection lol)[/*]\n<br />[*]Honeyed dressing*[/*]\n<br />[*]Antacid tablets (liquid + container)[/*]\n<br />[*]Malchus solution* (liquid only)[/*]\n<br />[*]Cautery pen*[/*]\n<br />[*]Fentanyl lollipop*[/*]\n<br />[*]Coagulant foam canister (liquid + container)[/*]\n<br />[*]Muscle balm[/*]\n<br />[/list][heading]Miscellaneous[/heading]\n<br />[list]\n<br />[*]Glowstick[/*]\n<br />[*]Handmade Plushie*[/*]\n<br />[*]Magic 8-ball[/*]\n<br />[*]Grenade*[/*]\n<br />[*]Ball of yarn[/*]\n<br />[*]Shampoo bottle (container only)[/*]\n<br />[*]Towel[/*]\n<br />[/list][/spoiler]\n<br />\n<br />\n<br />[color=#e06666][size=4][b]Known Issues[/b][/size][/color][color=#D4D4D8][size=4][b] [i](read before reporting bugs please)[/i][/b][/size][/color]\n<br />[spoiler][list]\n<br />[*][color=#D4D4D8][size=3]Hand crank flashlight minigame breaks when enabling fast hand crank in QoL settings[/size][/color][/*]\n<br />[*][color=#D4D4D8][size=3]Hand crank flashlight breaks badly in multiplayer[/size][/color][/*]\n<br />[/list][/spoiler]\n<br />\n<br />\n<br />[size=4][b]Requirements[/b][/size]\n<br />[size=3][color=#D4D4D8]Requires [url=https://www.nexusmods.com/scavprototype/mods/341]CUCoreLib[/url][/color][/size]\n<br />[size=3][color=#D4D4D8]Requires BepInEx[/color][/size]\n<br />",
+        "Description": "\n<br />[center][color=#e06666][size=5][b][u][i]!! Multiplayer compatibility IS NOT PLANNED and has not been tested !![/i][/u][/b][/size][/color][/center]\n<br />[center][color=#e06666][size=4][b]You are free to make an unofficial multiplayer patch if you desire.[/b][/size][/color][/center]\n<br />[center][color=#efefef][size=3]Join my [url=https://discord.gg/e5Q62KaWK2]modding Discord[/url] if you wish to contact me directly.[/size][/color][/center]\n<br />\n<br />Versions prior to 1.8.5 are for the Demo only.\n<br />\n<br />[size=4][b]Credits[/b][/size]\n<br />[spoiler][size=3][url=https://www.nexusmods.com/profile/comradefoxx/mods]comradefoxx[/url] - Coding help with C:UI compat, general coding help, grilled cheese sprite, wrist strap sprite\n<br />[url=https://www.nexusmods.com/profile/MCPO312]MCPO312[/url] - Coding help &amp; bug fixes for several functions, Breach Sledgehammer item and sprite\n<br />[url=https://www.nexusmods.com/profile/Jimmyking9999999]Jimmyking[/url] - General coding help, mint box sprite\n<br />teethlegs67 - Wrist strap bug fix help\n<br />[url=https://www.nexusmods.com/profile/yzaCarlos]yzaCarlos [/url]- Epoetin alfa &amp; Noise-cancelling earmuffs coding help \n<br />[url=https://www.nexusmods.com/profile/AlexandrBud?gameId=8391]AlexandrBud[/url] - Grenade sprite[/size]\n<br />\n<br />Thank you all for being so patient with me. I'm grateful for all your contributions![/spoiler]\n<br />\n<br />\n<br />[size=4][b]Description[/b][/size]\n<br />[color=#D4D4D8]Nulls Odds n' Ends adds just that: random odds and ends! This was my first experience ever creating a mod for this game, and was mainly created as a dumping ground for random ideas. Oftentimes I would run into a specific situation in CasU where I'd think to myself \"man, i wish there was an item that could do X\", which inspired me to make this mod.[/color]\n<br />[color=#D4D4D8]Inspired by [url=https://www.nexusmods.com/scavprototype/mods/602]Duke's Everything[/url], please check it out! [/color]\n<br />\n<br />[color=#D4D4D8][size=4]As this mod is a WIP, you are more than welcome to suggest balance changes and new items. I greatly encourage it![/size][/color]\n<br />\n<br />[size=4][b]Installation instructions[/b][/size]\n<br />[color=#D4D4D8][size=3]Open NullsoddsNEnds.zip.[/size][/color]\n<br />[color=#D4D4D8][size=3]Drag and drop NullsOddsNEnds.dll into your plugins folder (&#92;Casualties Unknown&#92;BepInEx&#92;plugins[/size][/color][size=3]).[/size]\n<br />[color=#D4D4D8][size=3]For instructions on installing BepInEx, [url=https://casualtiesunknown.miraheze.org/wiki/Modding]click here[/url].[/size][/color]\n<br />\n<br />[size=4][b]Main features[/b][/size]\n<br />This mod features 50+ new items and 5+ new liquids, most of which have unique functions. Some even have even their own crafting recipes! I tried to make these items feel like they could reasonably exist in C:U.\n<br />Some items have a secondary function, mentioned in their descriptions. You can use this by holding a special hotkey added by this mod called OddInventory (default Left CTRL).\n<br />\n<br />For ease of access, all items and liquids use the prefix [font=Courier New]none_[/font] in their internal names.\n<br />\n<br />Click the spoiler below for a complete list of items. [b]* = craftable.[/b]\n<br />[spoiler][heading]Wearables[/heading]\n<br />[list]\n<br />[*]M1 helmet[/*]\n<br />[*]Neck cooler*[/*]\n<br />[*]Plush backpack[/*]\n<br />[*]Beaked mask*[/*]\n<br />[*]Fluffy slippers[/*]\n<br />[*]Wrist strap*[/*]\n<br />[*]Grav-braces[/*]\n<br />[*]Medical leg pouch[/*]\n<br />[*]Mining helmet[/*]\n<br />[*]White coat[/*]\n<br />[*]Camo pants[/*]\n<br />[*]Shorts[/*]\n<br />[*]Noise-cancelling earmuffs[/*]\n<br />[*]Ushanka*[/*]\n<br />[*]Cleats[/*]\n<br />[*]Boxing gloves[/*]\n<br />[*]Elbow pads[/*]\n<br />[/list][heading]Food &amp; drink[/heading]\n<br />[list]\n<br />[*]Diet soda (liquid* + container)[/*]\n<br />[*]Chicken noodle soup (liquid only)[/*]\n<br />[*]Prune juice (liquid + container)[/*]\n<br />[*]Tonic water (liquid + container)[/*]\n<br />[*]Grilled cheese sandwich*[/*]\n<br />[*]Cheese wheel*[/*]\n<br />[*]Cracker box[/*]\n<br />[*]Hot sauce bottle (container only)[/*]\n<br />[*]Lollipop[/*]\n<br />[*]Peanut butter (liquid + container)[/*]\n<br />[*]Peanut butter &amp; jelly sandwich*[/*]\n<br />[*]Peanut butter &amp; banana sandwich*[/*]\n<br />[*]Spicy chicken*[/*]\n<br />[*]Mint candy[/*]\n<br />[*]Chum pot[/*]\n<br />[*]Honey (liquid + container)[/*]\n<br />[*]Honey drops*[/*]\n<br />[*]Matcha powder[/*]\n<br />[*]Matcha* (liquid only)[/*]\n<br />[*]“Super Hot Sauce” (liquid only)[/*]\n<br />[*]Ice cream sandwich[/*]\n<br />[*]Sports drink bottle[/*]\n<br />[*]Nutrient paste (liquid + container)[/*]\n<br />[*]Energy bar[/*]\n<br />[*]Mushroom coffee* (liquid only)[/*]\n<br />[/list][heading]Utilities[/heading]\n<br />[list]\n<br />[*]Mop[/*]\n<br />[*]Hairbrush[/*]\n<br />[*]Matchbox[/*]\n<br />[*]Grabber toy[/*]\n<br />[*]Skeleton key[/*]\n<br />[*]Trash can[/*]\n<br />[*]Broken bottle*[/*]\n<br />[*]Hand-crank flashlight*[/*]\n<br />[*]Breach sledgehammer (by [url=https://www.nexusmods.com/profile/MCPO312]MCPO312[/url]) [/*]\n<br />[*]Lunch box[/*]\n<br />[*]Uchiwa fan[/*]\n<br />[*]Nightlight[/*]\n<br />[*]Morning star[/*]\n<br />[*]Grease lantern*\n<br />[/*]\n<br />[/list][heading]Medical[/heading]\n<br />[list]\n<br />[*]Clotting gauze*[/*]\n<br />[*]Antivenom injector[/*]\n<br />[*]Hand sanitizer (liquid + container) (can get you drunk if you have [url=https://www.nexusmods.com/scavprototype/mods/517]Casualties: Under the Influence[/url].)[/*]\n<br />[*]Diet pills (liquid* + container)[/*]\n<br />[*]Hand wipes[/*]\n<br />[*]Epoetin alfa pills* (I’m aware it’s usually an injection lol)[/*]\n<br />[*]Honeyed dressing*[/*]\n<br />[*]Antacid tablets (liquid + container)[/*]\n<br />[*]Malchus solution* (liquid only)[/*]\n<br />[*]Cautery pen*[/*]\n<br />[*]Fentanyl lollipop*[/*]\n<br />[*]Coagulant foam canister (liquid + container)[/*]\n<br />[*]Muscle balm[/*]\n<br />[/list][heading]Miscellaneous[/heading]\n<br />[list]\n<br />[*]Glowstick[/*]\n<br />[*]Handmade Plushie*[/*]\n<br />[*]Magic 8-ball[/*]\n<br />[*]Grenade*[/*]\n<br />[*]Ball of yarn[/*]\n<br />[*]Shampoo bottle (container only)[/*]\n<br />[*]Towel[/*]\n<br />[/list][/spoiler]\n<br />\n<br />\n<br />[color=#e06666][size=4][b]Known Issues[/b][/size][/color][color=#D4D4D8][size=4][b] [i](read before reporting bugs please)[/i][/b][/size][/color]\n<br />[spoiler][list]\n<br />[*][color=#D4D4D8][size=3]Hand crank flashlight minigame breaks when enabling fast hand crank in QoL settings[/size][/color][/*]\n<br />[*][color=#D4D4D8][size=3]Hand crank flashlight breaks badly in multiplayer[/size][/color][/*]\n<br />[/list][/spoiler]\n<br />\n<br />\n<br />[size=4][b]Requirements[/b][/size]\n<br />[size=3][color=#D4D4D8]Requires [url=https://www.nexusmods.com/scavprototype/mods/341]CUCoreLib[/url][/color][/size]\n<br />[size=3][color=#D4D4D8]Requires BepInEx[/color][/size]\n<br />",
         "Author": "nullrot",
         "Links": {
             "Icon": "https://staticdelivery.nexusmods.com/mods/8391/images/720/720-1797646695-1939689411.png",
             "NexusMods": "https://www.nexusmods.com/scavprototype/mods/720"
         },
-        "DownloadUrl": "nexus://scavprototype/720/4960",
+        "DownloadUrl": "nexus://scavprototype/720/5105",
         "NexusGameDomain": "scavprototype",
         "NexusModId": 720,
         "SourceName": "Nexus",
         "ContainsAdultContent": false,
-        "LastUpdated": "2026-12-23T21:16:57.000Z",
-        "ReleaseDate": "2026-12-23T21:16:57.000Z",
-        "SHA256": "7425734b77af24a83f71327a4c286fde2a47c65999ba102af73ef0dcdb84b1df",
+        "LastUpdated": "2026-12-28T18:57:40.000Z",
+        "ReleaseDate": "2026-12-28T18:57:40.000Z",
+        "SHA256": "329861156b2f58ecf0f50471820a5bac2790ce759536bcce2a05bd8f9f60f6aa",
         "dllSHA256s": {
-            "NullsOddsnEnds.dll": "3e57b623fa9e1bd4aa40f5abc2be50df31fb6fb8ca57639dc0fea0b7bb7566d6"
+            "NullsOddsnEnds.dll": "2ad8f16717912182e001c3abfe313c1217ef98cff022ae084982b90adc8000a5"
         },
-        "downloadsSinceLatestVersion": 69,
+        "downloadsSinceLatestVersion": 1,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -33451,14 +33793,14 @@
         "dllNames": [
             "NullsOddsnEnds.dll"
         ],
-        "dllVersion": "1.9.5",
+        "dllVersion": "1.9.6",
         "dllVersions": {
-            "NullsOddsnEnds.dll": "1.9.5"
+            "NullsOddsnEnds.dll": "1.9.6"
         },
         "Statistics": {
             "Endorsements": 20,
-            "UniqueDownloads": 440,
-            "TotalDownloads": 1059,
+            "UniqueDownloads": 442,
+            "TotalDownloads": 1064,
             "TotalViews": null
         },
         "Images": [
@@ -36022,7 +36364,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "LastNotifiedChangelogVersion": "1",
         "Id": "nexus-670",
         "Name": "CPU Performance Optimization",
@@ -36049,7 +36391,7 @@
         "dllSHA256s": {
             "CpuOptimizationAdv.dll": "c687bafa219a2c9f5855a24b938ab484d01152e96ad7aadcaeedcafc650c462f"
         },
-        "downloadsSinceLatestVersion": 1142,
+        "downloadsSinceLatestVersion": 1169,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -37935,7 +38277,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "LastNotifiedChangelogVersion": "1.0.1",
         "Id": "nexus-633",
         "Name": "Duke's Dead Ahead",
@@ -37962,7 +38304,7 @@
         "dllSHA256s": {
             "DukesDeadAhead.dll": "65c377e99938d792886acef53903b7f78635e139d95e7f951bcecc5e08c41e1b"
         },
-        "downloadsSinceLatestVersion": 73,
+        "downloadsSinceLatestVersion": 74,
         "Dependencies": [
             "nexus-341"
         ],
@@ -38226,7 +38568,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-627",
         "Name": "Improved Crafting",
         "Version": "1.3.1",
@@ -39956,7 +40298,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T09:37:49.306Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-594",
         "Name": "Casualties PT-BR",
         "Version": "1.1.0",
@@ -39982,7 +40324,7 @@
         "dllSHA256s": {
             "CasualtiesUnknownPTBR.dll": "a8694571ab036e99c8ab53792a5a7d9fe67152c9c3dde8c3d3e0c22aca769c61"
         },
-        "downloadsSinceLatestVersion": 57,
+        "downloadsSinceLatestVersion": 61,
         "Dependencies": [
             "nexus-115"
         ],
@@ -41321,7 +41663,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-569",
         "Name": "Project Telchak",
         "Version": "1.5.5",
@@ -41351,7 +41693,7 @@
             "Custom Structures.dll": "db4662aaa99ecb768a4a45c357a2105b805b174bbeccbd33169bf290c1e5b17f",
             "ProjectTelchak.dll": "8628b8290f50209ae5ef315f794d70eb177c79588bef57d9e41ef679f06d4035"
         },
-        "downloadsSinceLatestVersion": 29,
+        "downloadsSinceLatestVersion": 30,
         "Dependencies": [
             "nexus-523"
         ],
@@ -41854,7 +42196,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "LastNotifiedChangelogVersion": "2.1.2",
         "Id": "nexus-560",
         "Name": "Pi's Food Overhaul",
@@ -41881,7 +42223,7 @@
         "dllSHA256s": {
             "PisFoodOverhaul.dll": "f84433486e449469b6f3b668be73625ca95b0650b077df98ff502680c2a3b9b3"
         },
-        "downloadsSinceLatestVersion": 106,
+        "downloadsSinceLatestVersion": 109,
         "Dependencies": [
             "nexus-115",
             "nexus-341"
@@ -44397,7 +44739,7 @@
         "LastQuickCheck": "2026-12-27T21:11:24.611Z"
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-505",
         "Name": "Cave Diver",
         "Version": "1.45",
@@ -44466,7 +44808,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-504",
         "Name": "Configurable Flashlights",
         "Version": "1.3.2",
@@ -44551,7 +44893,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-503",
         "Name": "gouxi's more attachments",
         "Version": "1.1.1",
@@ -44635,7 +44977,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-502",
         "Name": "CreatureKit",
         "Version": "2.0.0",
@@ -44771,7 +45113,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-500",
         "Name": "All Modifiers",
         "Version": "1",
@@ -44821,7 +45163,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-499",
         "Name": "The Gigasalad",
         "Version": "1.2.0",
@@ -44888,7 +45230,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-498",
         "Name": "Ender Pearl",
         "Version": "1",
@@ -44936,7 +45278,7 @@
         "nexusTags": []
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-497",
         "Name": "Simon Says",
         "Version": "1.0.0",
@@ -44994,7 +45336,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-496",
         "Name": "Auto Minigame Tools",
         "Version": "1.3.1",
@@ -45020,7 +45362,7 @@
         "dllSHA256s": {
             "AutoMinigameTools.dll": "0359de88a9e2076c647c45ad40654b961d8c1df983b16ebdbab9364cc1670533"
         },
-        "downloadsSinceLatestVersion": 391,
+        "downloadsSinceLatestVersion": 393,
         "Dependencies": [
             "nexus-341"
         ],
@@ -45083,7 +45425,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-495",
         "Name": "Mod Manager",
         "Version": "0.3.3",
@@ -45109,7 +45451,7 @@
         "dllSHA256s": {
             "CasualtiesModMenu.dll": "6e5bdae1a82c9d171ead4dcaaa315ed7fac96c29cd172fccd33817c5713bdec9"
         },
-        "downloadsSinceLatestVersion": 1091,
+        "downloadsSinceLatestVersion": 1095,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [
@@ -45135,7 +45477,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "LastNotifiedChangelogVersion": "11",
         "Id": "nexus-494",
         "Name": "Custom Start Item MP",
@@ -45383,7 +45725,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-492",
         "Name": "ServerModLoader",
         "Version": "1.3.1",
@@ -45440,7 +45782,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-489",
         "Name": "Temporary Bottle Countdowns",
         "Version": "1.3.0",
@@ -45466,7 +45808,7 @@
         "dllSHA256s": {
             "TemporaryBottleCountdown.dll": "aadf1500b352dbcaf43dfb20426fd4d2e4c21efb6891666bd1650d238d680534"
         },
-        "downloadsSinceLatestVersion": 168,
+        "downloadsSinceLatestVersion": 170,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -45511,7 +45853,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-488",
         "Name": "Estrogen",
         "Version": "1.1.0",
@@ -45633,10 +45975,10 @@
             "Gameplay",
             "Humour, Joke or Just for Fun"
         ],
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z"
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z"
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-482",
         "Name": "ConsolePlus",
         "Version": "1",
@@ -45694,7 +46036,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-481",
         "Name": "Aggresive Dunes",
         "Version": "1.1",
@@ -45720,7 +46062,7 @@
         "dllSHA256s": {
             "ChompMod.dll": "a627be95fbcc3c244e283223bad987616338d3db47cf7e667d11fa191f8e3dab"
         },
-        "downloadsSinceLatestVersion": 124,
+        "downloadsSinceLatestVersion": 125,
         "Dependencies": [
             "nexus-341"
         ],
@@ -45751,7 +46093,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-479",
         "Name": "CUMoreNpcMod",
         "Version": "0.11.1.0",
@@ -45821,7 +46163,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-477",
         "Name": "Milky hate everyone",
         "Version": "1",
@@ -45847,7 +46189,7 @@
         "dllSHA256s": {
             "MilkyHateYou.dll": "46214d45991c26c52ce0971f4417078d567005999925da2cf397e4334ff04d70"
         },
-        "downloadsSinceLatestVersion": 49,
+        "downloadsSinceLatestVersion": 51,
         "Dependencies": [
             "nexus-115"
         ],
@@ -45878,7 +46220,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-476",
         "Name": "Anti Grav bag",
         "Version": "1",
@@ -45929,7 +46271,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-471",
         "Name": "Casualties Unknown - Side Scroller",
         "Version": "v1.0.0",
@@ -46003,7 +46345,7 @@
         "nexusTags": []
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-470",
         "Name": "Casualties Unknown - Overtime",
         "Version": "v1.0.0",
@@ -46077,7 +46419,7 @@
         "nexusTags": []
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-466",
         "Name": "Ceiling turrets",
         "Version": "3",
@@ -46138,7 +46480,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-465",
         "Name": "Echo Location",
         "Version": "1.0.2",
@@ -46191,7 +46533,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-464",
         "Name": "Casualties Unknown's Kitchen",
         "Version": "1.3-EarlyRelease",
@@ -46244,7 +46586,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-463",
         "Name": "Iza's War Food",
         "Version": "1.0.0",
@@ -46305,7 +46647,7 @@
     },
     {
         "LastNotifiedChangelogVersion": "1.1.1",
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-462",
         "Name": "Wearable Crystals",
         "Version": "1.2.0",
@@ -46331,7 +46673,7 @@
         "dllSHA256s": {
             "Wearable Crystals.dll": "5f39087ef87ab14db832653793226b7fa3d47506881319d5326b8e7cf4df6583"
         },
-        "downloadsSinceLatestVersion": 922,
+        "downloadsSinceLatestVersion": 925,
         "Dependencies": [
             "nexus-115",
             "nexus-341"
@@ -46437,10 +46779,10 @@
             "https://staticdelivery.nexusmods.com/mods/8391/images/461/461-1784459422-1914229167.png"
         ],
         "nexusTags": [],
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z"
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z"
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-460",
         "Name": "Makeshift Prosthetics",
         "Version": "1.2",
@@ -46468,7 +46810,7 @@
             "CUCoreLib.dll": "c0f064260b2671d02bf802c460aa346c6b858ec9269f2ff93439ebabaa940aa3",
             "MakeshiftProsthetics.dll": "1deff7f4499963804a15ed2051172a6a298b4017e6c7ee61e66baf08c69f71c6"
         },
-        "downloadsSinceLatestVersion": 176,
+        "downloadsSinceLatestVersion": 183,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -46513,7 +46855,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-458",
         "Name": "Hell Valley (Hardcore CU mod)",
         "Version": "1.9.30",
@@ -46570,7 +46912,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-456",
         "Name": "Random Events",
         "Version": "1.0.0",
@@ -46628,7 +46970,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "LastNotifiedChangelogVersion": "4.0.2",
         "Id": "nexus-455",
         "Name": "Deltarune Cool Items or something",
@@ -46743,7 +47085,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-454",
         "Name": "Skin Deep",
         "Version": "1.0.0",
@@ -46769,7 +47111,7 @@
         "dllSHA256s": {
             "SkinDeep.dll": "059f5f0155d35145d98a3804728e4e0bb7b58c55c660286435abc124b879a946"
         },
-        "downloadsSinceLatestVersion": 1482,
+        "downloadsSinceLatestVersion": 1483,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [
@@ -46793,7 +47135,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-453",
         "Name": "Head Sprite Picker",
         "Version": "1",
@@ -47020,7 +47362,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-451",
         "Name": "Casualties Unknown Turkish translation",
         "Version": "1",
@@ -47062,7 +47404,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-450",
         "Name": "Casualties Supercharged",
         "Version": "1.0.0",
@@ -47117,7 +47459,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-449",
         "Name": "Super Arsenal",
         "Version": "1.0.1",
@@ -47175,7 +47517,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-448",
         "Name": "Extra Medicaments",
         "Version": "0.3",
@@ -47201,7 +47543,7 @@
         "dllSHA256s": {
             "Extra Medicaments.dll": "a4b726c6748d05c58840d933d6c1b74c0c9ef7ad8ea03b7465617c5ca3632c8c"
         },
-        "downloadsSinceLatestVersion": 639,
+        "downloadsSinceLatestVersion": 640,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -47248,7 +47590,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-447",
         "Name": "i18n Auto Updater",
         "Version": "1.0.0",
@@ -47274,7 +47616,7 @@
         "dllSHA256s": {
             "i18nAutoUpdater.dll": "06e5a3981592a35401887a836ba25294168978221c7ffa2a580a5bcbfa497f70"
         },
-        "downloadsSinceLatestVersion": 304,
+        "downloadsSinceLatestVersion": 305,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [
@@ -47299,7 +47641,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-444",
         "Name": "Red Blood",
         "Version": "1",
@@ -47325,7 +47667,7 @@
         "dllSHA256s": {
             "RedBlood.dll": "3ee240efb8e3c07a09988f6c6f9589e83c76223db15d32b8395eab6a872b4910"
         },
-        "downloadsSinceLatestVersion": 651,
+        "downloadsSinceLatestVersion": 652,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [
@@ -47350,7 +47692,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-441",
         "Name": "Rogue Firearms",
         "Version": "1",
@@ -47390,7 +47732,7 @@
         "nexusTags": []
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-440",
         "Name": "NeurotraumaModik",
         "Version": "2.4.1",
@@ -47467,7 +47809,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-439",
         "Name": "MoreRecipeAndCustomitems",
         "Version": "2.0.0",
@@ -47563,7 +47905,7 @@
     },
     {
         "LastNotifiedChangelogVersion": "1.1.2",
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-438",
         "Name": "Upgradable Storage Packs",
         "Version": "1.2.2",
@@ -47589,7 +47931,7 @@
         "dllSHA256s": {
             "Upgradable Storage Packs.dll": "265fe431ed8e90b36dc470ca060becdec88413f2a495db55e5dab7b17a14795f"
         },
-        "downloadsSinceLatestVersion": 521,
+        "downloadsSinceLatestVersion": 522,
         "Dependencies": [
             "nexus-115",
             "nexus-341"
@@ -47711,10 +48053,10 @@
         "Images": [
             "https://staticdelivery.nexusmods.com/mods/8391/images/437/437-1783795004-722122926.jpg"
         ],
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z"
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z"
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-436",
         "Name": "Custom Map",
         "Version": "1.0.1",
@@ -47770,7 +48112,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-435",
         "Name": "MultyModik",
         "Version": "1.5.3",
@@ -47832,7 +48174,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-434",
         "Name": "ModikStreamer",
         "Version": "0.2.0",
@@ -47891,7 +48233,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-433",
         "Name": "ModikDialog",
         "Version": "0.1.0",
@@ -47952,7 +48294,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-432",
         "Name": "extraDialogues",
         "Version": "1.0.1",
@@ -48005,7 +48347,7 @@
         "nexusTags": []
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-431",
         "Name": "ModikTranslate",
         "Version": "1.3.0",
@@ -48070,7 +48412,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-429",
         "Name": "CasualtiesUnknown-Tarkov-Style Weapon Mod",
         "Version": "2.0.0.0",
@@ -48137,7 +48479,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-428",
         "Name": "Casualties Consumed",
         "Version": "1.3.0.0",
@@ -48163,7 +48505,7 @@
         "dllSHA256s": {
             "CasualtiesConsumed.dll": "2b189c3285703f51d31b26942f3656c066cc10603f53bb06e47dbe0a9dd404ea"
         },
-        "downloadsSinceLatestVersion": 7188,
+        "downloadsSinceLatestVersion": 7199,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -48208,7 +48550,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-427",
         "Name": "Zoom Plus",
         "Version": "1.0.1",
@@ -48234,7 +48576,7 @@
         "dllSHA256s": {
             "CUZoomPlus.dll": "aa4f4ce533818b24c854b3e6796e2a71795e4db2c81b8ea339828c3cc47045b0"
         },
-        "downloadsSinceLatestVersion": 1445,
+        "downloadsSinceLatestVersion": 1447,
         "Dependencies": [
             "nexus-341"
         ],
@@ -48266,7 +48608,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-424",
         "Name": "CUModFixer",
         "Version": "1.1.2",
@@ -48335,7 +48677,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-423",
         "Name": "Bald experiment skin (Sprite replacer)",
         "Version": "1",
@@ -48375,7 +48717,7 @@
         "nexusTags": []
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-422",
         "Name": "Casualties Chained Together",
         "Version": "1",
@@ -48427,7 +48769,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-421",
         "Name": "Mood Reimagined",
         "Version": "2.2-jollyholly",
@@ -48455,7 +48797,7 @@
             "CUCoreLib.dll": "c0f064260b2671d02bf802c460aa346c6b858ec9269f2ff93439ebabaa940aa3",
             "MoodReimagined.dll": "65daf0a9c82ea8599ab94438796e7e2cc4204eafd09c21461775b0b9a3c82825"
         },
-        "downloadsSinceLatestVersion": 861,
+        "downloadsSinceLatestVersion": 865,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -48503,7 +48845,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-419",
         "Name": "Advanced Boss Health Bar",
         "Version": "1.0.0",
@@ -48558,7 +48900,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-418",
         "Name": "Multi Battery Pack Item",
         "Version": "0.0.0.2",
@@ -48615,7 +48957,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-417",
         "Name": "Manual Gun Suicide",
         "Version": "2.0.1",
@@ -48641,7 +48983,7 @@
         "dllSHA256s": {
             "ManualGunSuicide.dll": "9bc048c0a9822ba5411f3c4dd6962f55129ac2835d1ead7e943428f7738dc61a"
         },
-        "downloadsSinceLatestVersion": 432,
+        "downloadsSinceLatestVersion": 433,
         "Dependencies": [
             "nexus-67",
             "nexus-115"
@@ -48688,7 +49030,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "LastNotifiedChangelogVersion": "0.3.0",
         "Id": "nexus-415",
         "Name": "CasualtiesUnknown TarkovMedicalMod",
@@ -48754,7 +49096,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-413",
         "Name": "Immersive Traps",
         "Version": "1.2.7",
@@ -48780,7 +49122,7 @@
         "dllSHA256s": {
             "ImmersiveTraps.dll": "de795274d079b0bc18313f7675bf283f669550804caa20e4486961a3de12f35b"
         },
-        "downloadsSinceLatestVersion": 513,
+        "downloadsSinceLatestVersion": 515,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -48814,7 +49156,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-412",
         "Name": "Stop Complaining About Tier 1 Encumbrance",
         "Version": "1.0.0",
@@ -48866,7 +49208,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-411",
         "Name": "Simple Health Bar",
         "Version": "1.0.2",
@@ -48929,7 +49271,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-410",
         "Name": "TranslationMP",
         "Version": "1.1.0",
@@ -48969,7 +49311,7 @@
         "nexusTags": []
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-409",
         "Name": "Too Many Settings",
         "Version": "1.0.0",
@@ -48995,7 +49337,7 @@
         "dllSHA256s": {
             "TooManySettings.dll": "bcb57d6a2a5820faf250e808f0909cf74c019c18f30e992c502a9ce5a703f3f4"
         },
-        "downloadsSinceLatestVersion": 1078,
+        "downloadsSinceLatestVersion": 1080,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [
@@ -49020,7 +49362,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-407",
         "Name": "More Amputation",
         "Version": "0.4.2",
@@ -49046,7 +49388,7 @@
         "dllSHA256s": {
             "CUMoreAmputation.dll": "edfd809af5be12c72878a465a3385999e0d5cf2c1b02737aed83452cda61e28d"
         },
-        "downloadsSinceLatestVersion": 2662,
+        "downloadsSinceLatestVersion": 2666,
         "Dependencies": [
             "nexus-115",
             "nexus-341"
@@ -49154,10 +49496,10 @@
         "nexusTags": [
             "Gameplay"
         ],
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z"
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z"
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-405",
         "Name": "UCU Mod Manager",
         "Version": "0.2.0",
@@ -49179,7 +49521,7 @@
         "ReleaseDate": "2026-07-27T09:43:17.000Z",
         "SHA256": "8c04592e8abbac23cf7cb15f7db1653ef24e181d3fd8cdb58c2f75d36d5e8efd",
         "dllSHA256s": {},
-        "downloadsSinceLatestVersion": 893,
+        "downloadsSinceLatestVersion": 894,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -49208,7 +49550,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-404",
         "Name": "Sound Replacer",
         "Version": "1.2",
@@ -49266,7 +49608,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-403",
         "Name": "RshCCL",
         "Version": "3.2.2",
@@ -49329,7 +49671,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-402",
         "Name": "Just Unknown Characters",
         "Version": "1.0.1",
@@ -49384,7 +49726,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-401",
         "Name": "Knot Recipe Mod",
         "Version": "1.1",
@@ -49410,7 +49752,7 @@
         "dllSHA256s": {
             "knotrecipemod.dll": "540ca2574401953c3fdab3e0cd4f4f4c933eba7e33e276b3ff0b72d5e2774779"
         },
-        "downloadsSinceLatestVersion": 4243,
+        "downloadsSinceLatestVersion": 4246,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -49441,7 +49783,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-400",
         "Name": "Massive Casualties",
         "Version": "0.0.3",
@@ -49508,7 +49850,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-395",
         "Name": "ShatteredPrism",
         "Version": "1.0.0",
@@ -49554,7 +49896,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-394",
         "Name": "Casualties Unknown Resprite",
         "Version": "1.1.1",
@@ -49580,7 +49922,7 @@
         "dllSHA256s": {
             "CUResprite.dll": "18c2fffe710ce43cb197fd3745ecde8a14bfbd9c8a797825e6125989fe4d05f1"
         },
-        "downloadsSinceLatestVersion": 2281,
+        "downloadsSinceLatestVersion": 2287,
         "Dependencies": [
             "nexus-115"
         ],
@@ -49612,7 +49954,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-390",
         "Name": "CasualtiesTogether - AutoLoadRunSettings",
         "Version": "1",
@@ -49664,7 +50006,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-388",
         "Name": "Casualty Vitals",
         "Version": "1.5.4",
@@ -49690,7 +50032,7 @@
         "dllSHA256s": {
             "CasualtyVitals.dll": "d1f34534486472dbcc0af7527f55163f52d9eaefa657347bf55ab9d5512509b8"
         },
-        "downloadsSinceLatestVersion": 1216,
+        "downloadsSinceLatestVersion": 1218,
         "Dependencies": [
             "nexus-341"
         ],
@@ -49775,7 +50117,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-387",
         "Name": "Pet Mod",
         "Version": "1",
@@ -49826,7 +50168,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-386",
         "Name": "Ixolun's Experiment NPCs",
         "Version": "1",
@@ -49852,7 +50194,7 @@
         "dllSHA256s": {
             "AxivornsExpieNPCMod.dll": "ee7694e259fc5f59c748b0bc9e97218bf43773cd44494e54c72b1191e05b914a"
         },
-        "downloadsSinceLatestVersion": 3325,
+        "downloadsSinceLatestVersion": 3326,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [
@@ -49877,7 +50219,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-384",
         "Name": "Kaizo Unknown",
         "Version": "1.0",
@@ -49923,7 +50265,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-383",
         "Name": "No more oil pipes",
         "Version": "7.0.1",
@@ -49949,7 +50291,7 @@
         "dllSHA256s": {
             "NoOilMod v2.dll": "0c3f9bd5048bdc347ac5ec70bf55de535d58f0dd4cdc7cf8006f4360efb0e434"
         },
-        "downloadsSinceLatestVersion": 246,
+        "downloadsSinceLatestVersion": 247,
         "Dependencies": [
             "nexus-115"
         ],
@@ -49975,7 +50317,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-382",
         "Name": "Choose Quit Type",
         "Version": "1.0.0",
@@ -50001,7 +50343,7 @@
         "dllSHA256s": {
             "ChooseQuitType.dll": "944c5d73785f52565982cd44bb956fbb0253402a2bc0c80ce117284f2bf749f7"
         },
-        "downloadsSinceLatestVersion": 1854,
+        "downloadsSinceLatestVersion": 1859,
         "Dependencies": [
             "nexus-115"
         ],
@@ -50030,7 +50372,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-381",
         "Name": "Manual Breathing",
         "Version": "1",
@@ -50080,7 +50422,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-380",
         "Name": "Manual Blinking",
         "Version": "1",
@@ -50130,7 +50472,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-378",
         "Name": "RMT - Russian Mods Translation",
         "Version": "3.2.0",
@@ -50157,7 +50499,7 @@
         "dllSHA256s": {
             "RMT.dll": "77902be247baba8fe7fd6186ed4cb3aa1f49640dec91fe2b228e35d5f91975df"
         },
-        "downloadsSinceLatestVersion": 492,
+        "downloadsSinceLatestVersion": 500,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -50269,7 +50611,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-377",
         "Name": "Seb from roblox as skin",
         "Version": "1",
@@ -50311,7 +50653,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-376",
         "Name": "ExpSneeze",
         "Version": "1.5.1",
@@ -50337,7 +50679,7 @@
         "dllSHA256s": {
             "ExpSneeze.dll": "6c4bf9ef1de3c32d84c9029154e48f3e17984afc529b35477b3d31932586ae0f"
         },
-        "downloadsSinceLatestVersion": 888,
+        "downloadsSinceLatestVersion": 889,
         "Dependencies": [
             "nexus-115",
             "nexus-341"
@@ -50406,7 +50748,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-375",
         "Name": "Universal Russian Patch - UniRuPatch",
         "Version": "0.5.13",
@@ -50432,7 +50774,7 @@
         "dllSHA256s": {
             "UniRuPatch.dll": "319cb12583ab14af90f3d5fe34c6a77473907a9391ae7519d7bee680c2e47a54"
         },
-        "downloadsSinceLatestVersion": 1335,
+        "downloadsSinceLatestVersion": 1339,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -50503,10 +50845,10 @@
         "Images": [
             "https://staticdelivery.nexusmods.com/mods/8391/images/374/374-1782770042-1379788822.png"
         ],
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z"
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z"
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "LastNotifiedChangelogVersion": "9",
         "Id": "nexus-373",
         "Name": "Dont Press Wrong Number",
@@ -50533,7 +50875,7 @@
         "dllSHA256s": {
             "WhatDidiPressWrong.dll": "c250a9e1158b96a367fb6c7f77d933bee0281e3de043d5c8ef84015c411f1957"
         },
-        "downloadsSinceLatestVersion": 498,
+        "downloadsSinceLatestVersion": 501,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -50570,7 +50912,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-372",
         "Name": "INS For changeskin and customsprites",
         "Version": "1",
@@ -50612,7 +50954,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-371",
         "Name": "The Wanna Be Armory Mod",
         "Version": "2",
@@ -50653,7 +50995,7 @@
     },
     {
         "LastNotifiedChangelogVersion": "beta-unstable",
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-370",
         "Name": "Crafting Tweaks",
         "Version": "unstable-1.0",
@@ -50682,7 +51024,7 @@
             "CraftingTweaks.dll": "66a557052db508e9a06caa72c7e4b047a5451affd2a1f40c4a7a13ffd1cc1df2",
             "KefPluginRuntime.dll": "02f3791e7db6e464c595f685fdbc63641bb2dd7a1e9f4903b851ef540b3b9e6a"
         },
-        "downloadsSinceLatestVersion": 1700,
+        "downloadsSinceLatestVersion": 1701,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -50716,7 +51058,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-369",
         "Name": "All Wearable Can Be Held",
         "Version": "1.0",
@@ -50742,7 +51084,7 @@
         "dllSHA256s": {
             "AllWearableCanBeHeld.dll": "2807520bc5eca3efe8792122703162d0c8bac45368a1d65668d2c6339713e3c7"
         },
-        "downloadsSinceLatestVersion": 2243,
+        "downloadsSinceLatestVersion": 2245,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [
@@ -50766,7 +51108,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "LastNotifiedChangelogVersion": "9.4",
         "Id": "nexus-368",
         "Name": "(update)exp Intelligence Enhancement Program",
@@ -50793,7 +51135,7 @@
         "dllSHA256s": {
             "AiserOmniMod.dll": "330b5a1e930028467a5f7839e2fa226c0a3541dbd88f6b11feb2dec85cefa5b1"
         },
-        "downloadsSinceLatestVersion": 147,
+        "downloadsSinceLatestVersion": 148,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -50852,7 +51194,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-367",
         "Name": "Yellower Expie",
         "Version": "1",
@@ -50895,7 +51237,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-366",
         "Name": "Lefty Expies",
         "Version": "2.1.1",
@@ -50981,7 +51323,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-365",
         "Name": "Quantum",
         "Version": "1.1.1",
@@ -51646,7 +51988,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "LastNotifiedChangelogVersion": "12",
         "Id": "nexus-347",
         "Name": "Refill Jetpack with Oil",
@@ -51673,7 +52015,7 @@
         "dllSHA256s": {
             "Refill_Jetpack_with_Oil.dll": "97d1108f006e5a7a36b69bcc1ee9157cf0c0209e734c880e979981b3f885c623"
         },
-        "downloadsSinceLatestVersion": 176,
+        "downloadsSinceLatestVersion": 177,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -53009,7 +53351,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-324",
         "Name": "Gunsaw Genetics",
         "Version": "2.1.0",
@@ -53037,7 +53379,7 @@
             "GunsawGenetics.dll": "bb5d779992ae09f5ea8b667d640417072cc0f4437a23572b0de695e044bcfc2a",
             "GunsawGeneticsMPBridge.dll": "a44294623d99d8dc220757dbf9a4d76c5fb6c41741f933eec31fa3d4d5011f8d"
         },
-        "downloadsSinceLatestVersion": 13128,
+        "downloadsSinceLatestVersion": 13185,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -53495,7 +53837,7 @@
         "nexusTags": []
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-318",
         "Name": "WearableHider",
         "Version": "1.2.1",
@@ -53521,7 +53863,7 @@
         "dllSHA256s": {
             "WearableHider.dll": "c9ff06c1510babb18e05e08eba2d2cf7fc30da7f7e70b289b29124b5e2f3afee"
         },
-        "downloadsSinceLatestVersion": 46,
+        "downloadsSinceLatestVersion": 47,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -56369,7 +56711,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-161",
         "Name": "More custom dialogs 630 New DIalogs(Not added seperate dialogues for characters yet)",
         "Version": "1.4.4.62",
@@ -56791,7 +57133,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "LastNotifiedChangelogVersion": "14",
         "Id": "nexus-136",
         "Name": "Weight metal",
@@ -56862,7 +57204,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-135",
         "Name": "Cu-Hotbar",
         "Version": "15",
@@ -59038,7 +59380,7 @@
     },
     {
         "LastNotifiedChangelogVersion": "4",
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-82",
         "Name": "Cu-SaveManager",
         "Version": "35",
@@ -59064,7 +59406,7 @@
         "dllSHA256s": {
             "CuSaveManager.dll": "e42b457575a3031a576469dccf13cd3f0661195153ea89c9b13b5e65d882a850"
         },
-        "downloadsSinceLatestVersion": 546,
+        "downloadsSinceLatestVersion": 547,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -59862,7 +60204,7 @@
     },
     {
         "LastNotifiedChangelogVersion": "1.1.1",
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-69",
         "Name": "CatPatch",
         "Version": "1.1.2",
@@ -59888,7 +60230,7 @@
         "dllSHA256s": {
             "CatPatch.dll": "fc1976f272333754c5ecca5648e1973b8e677df6d8b709a169b760c4bc8b7243"
         },
-        "downloadsSinceLatestVersion": 5057,
+        "downloadsSinceLatestVersion": 5078,
         "Dependencies": [],
         "Changelogs": [
             {
@@ -60489,7 +60831,7 @@
         "nexusTags": []
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-59",
         "Name": "Killer's Clothing - Armor - Gear",
         "Version": "1",
@@ -60511,7 +60853,7 @@
         "ReleaseDate": "2026-11-15T20:37:08.000Z",
         "SHA256": "9b96c1f7885d3a2d8380577f93bb5a160c9a97453984e008ae081660dd0eaa38",
         "dllSHA256s": {},
-        "downloadsSinceLatestVersion": 526,
+        "downloadsSinceLatestVersion": 527,
         "Dependencies": [
             "nexus-140",
             "nexus-341"
@@ -63726,10 +64068,10 @@
             "https://staticdelivery.nexusmods.com/mods/8391/images/5/5-1768286119-376404011.png"
         ],
         "nexusTags": [],
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z"
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z"
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-4",
         "Name": "Texturse Prolo",
         "Version": "1.5.0",
@@ -63783,7 +64125,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-2",
         "Name": "Skip lore intro",
         "Version": "1.0.0",
@@ -63834,7 +64176,7 @@
         ]
     },
     {
-        "LastQuickCheck": "2026-12-27T16:44:34.812Z",
+        "LastQuickCheck": "2026-12-28T19:47:00.012Z",
         "Id": "nexus-1",
         "Name": "Item spawner menu",
         "Version": "1.0.1",
@@ -63860,7 +64202,7 @@
         "dllSHA256s": {
             "CU_ItemSpawner_Mod.dll": "67d21848c6e6a398538a51d465f30901d5b0bc9a16b606a4037e4d60b29c14c3"
         },
-        "downloadsSinceLatestVersion": 5274,
+        "downloadsSinceLatestVersion": 5276,
         "Dependencies": [],
         "Changelogs": [],
         "dllNames": [

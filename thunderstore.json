@@ -1125,57 +1125,6 @@
         ]
     },
     {
-        "Id": "thunderstore-Grey_Planet_Live_Feed-CasUnknown_Twitch_Integration",
-        "Name": "CasUnknown_Twitch_Integration",
-        "Version": "0.3.0",
-        "bepinexVersion": "0.3.0",
-        "bepinexPlugins": {
-            "Nexivyffulf.TwitchIntegration": "0.3.0"
-        },
-        "Summary": "Allow your chat to mess with you with currently 21 unique, highly customizable types of redeems. They range from giving you an item, to randomising all the liquids in the game. Will your chat be nice to you?",
-        "Description": "#### **Installation:**\n\nAdd it to \"...BepInEx/plugins\". Preferably in its own folder for organization.\n\n\n\n#### **Usage:**\n\nTo enable, find the setting in the settings menu under gameplay. Pressing the button will open a webpage. There authorize \"Grey Planet Live Feed\". You will be asked to log into Twitch if you are not already. You need to be a twitch affiliate for this mod to work (and have custom redeems in the first place.)\n\n\n\nTo skip having to open a new page and login/authorize again, you can press \"stay logged in\", which will save an OAuth key for next time on successful login. The redeems will only be read if you are loaded in. Any redeemed on pause will go off when you un-pause.\n\n\n\nIt is recommended to look below and set up your own redeems before using this mod, though my demo template will work, it does not contain every redeem, and the costs may not match what you want. As an extra, you can mass refund these in Twitch to give your viewers back their points.\n\n\n\n###### Commands:\n\n\n\n*TI\\_TestRedeem \\<redeem syntax>*\n\nAllows you to see what a redeem will do without the need of an actual channel point reward, you still need to at least be connected to Twitch. You don't have to be a Twitch affiliate.\n\n\n\n*TI\\_ResetRedeems*\n\nClears the permanent redeem effects, like swaped keybinds, fake strokify, and randomised liquids.\n\n\n\n*TI\\_RefreshRedeems*\n\nUpdates your current redeems on your channel with the list in Redeems.txt.\n\n\n\n\n\n##### **Adding redemptions:**\n\nLook at \"Redeems.txt\" in there you will see redeems laid out with keywords at the end. They will work but you really should make your own. They follow the pattern (Title):(prompt):(cost):(delay):(redeem syntax). Prompt is the name for the description. The title and prompt can be anything you want as long as they don't contain ':'(and don't break Twitch's rules). Add it to the list here and on connect a matching one will appear on your channel, when you connect to Twitch. They will be removed when you either press the connect button again or close the game. You can configure them to disable instead if you want to add pictures and colours to them. Disabled redeems are hidden from your audience. Note you can only have 50 channel point rewards on your channel.\n\n\n<details>\n <summary>Detailed list of redeems</summary>\n**amputate *\\<soup>***<br>\n&emsp;a random limb segment will be amputated, if one is already partly dismembered, it will be chosen instead. You have 4 seconds to prepare yourself<br>\n&emsp;&emsp;optional soup: add this if you want your amputated segment to be turned into soup\n\n\n\n**braindamage**<br>\n&emsp;causes a random brain damage effect to play\n\n\n\n**command *\\<command>***<br>\n&emsp;runs the specified command, it can still disable achievements\n\n\n\n**disfigure**<br>\n&emsp;causes you to loose one of your 2 eyes or jaw\n\n\n\n**drainbatteries**<br>\n    drains all your batteries by 33%\n\n\n\n**earthquake**<br>\n    causes an earthquake to trigger, respects the rules of earthquakes\n\n\n\n**feed *\\<hunger> \\<thirst>***<br>\n    gives the respective values, can be negative\n\n\n\n**give *\\<item/random> \\<category>***<br>\n    gives the player the item, or a random one if \"random\"<br>\n        optional category: if random, you can add a category to make it be from a specific pool:<br>\n            medical: medical items not including drugs<br>\n            food: processed food specifically<br>\n            water: drinkable containers, like Iced Tea<br>\n            tool: cutting, hammering, digging, excludes all titanium<br>\n            drug: drugs<br>\n            container: item container, bags<br>\n            utility: misc items, lock picking kit, light bulb<br>\n            custom: items excluded from above, ranges from foliage and Geo-fruit to the titanium items\n\n\n\n**heal**<br>\n    slightly heals you, same as crystals\n\n\n\n**light *\\<level/random>***<br>\n    this is the ambient light setting as a reminder of it's values: none, enough, bright, or random, which swaps it off your current one\n\n\n\n**opiate *\\<opiate> \\<tolerance> \\<antagonist>***<br>\n    adds to your opiate reception, you can use all 3 to tailor how you want it to act<br>\n        opiate: how much opiates are in your system, this being negative is not the same as antagonist<br>\n        tolerance: how much tolerance you have, set equal to opiate to make it a slow reveal<br>\n        antagonist: opiate antagonist, it is approximately 8 to 1 effectiveness<br>\n\n\n\n**playmusic \\<song/random>**<br>\n    plays the song, include the full name including file extension, or set to random for a random song\n\n\n\n**randomiseliquids \\[values...]**<br>\n    randomises all liquids in the game, include all that you want to happen in values, will reset when you start a run<br>\n        dangerous: include dangerous liquids<br>\n        localename: displayed name and description<br>\n        valueperliter: fair market value<br>\n        ondrink: what it does on drink<br>\n        onhealthuse: what it does when used on your body<br>\n        healthusable: if it can be used on your body<br>\n        injectable: if you are supposed to inject it for the effect<br>\n        injectionsickness: sickness for injecting<br>\n        qualities: crafting qualities\n\n\n\n**spawnelder *\\<fake>***<br>\n    spawns a thornbackelder 100 units away from you in a random direction, just in range to horrify but can't see you yet<br>\n        optional fake: add fake to just horrify, it will also steal the title of the real redeem if you have it\n\n\n\n**spawnenemy *\\[enemy(s)...]***<br>\n    will spawn the enemy somewhere nearby, add multiple in a row to have it select one at random\n\n\n\n**strokify *\\<fake>***<br>\n    starts a stroke<br>\n        optional fake: will instead all the expie's speech used the braindamaged filter for 5 minutes, copies title\n\n\n\n**swaphands**<br>\n    swap your current main hand, you won't get the message\n\n\n\n**swapkeybinds *\\<primary>***<br>\n    swaps 2 of your keybinds (including modded) with each other, does not touch primary keys by default<br>\n        optional primary: adds your movement keys, jump, attack, and interact to the pool of keys that can changed\n\n\n\n**teleport**<br>\n    teleports you, same as the crystal, it is not my fault if this disintegrates you\n\n\n\n**trip**<br>\n    forces you into a ragdoll\n\n\n\n**unchipped**<br>\n    toggles unchipped mode\n</details>\n\n\n\n##### **Config:**\n\nIf you don't trust me with adding and removing these redeems, you can disable it in the config file found in \"...BepInEx/configs\".\nThere you will also find a setting to have redeems be disabled instead of being removed.\nThis is so you can add any pictures or custom colours along with anything else I don't support in Redeems.txt.\nThe only thing that has to match in Redeems.txt is the title.\n\nThere is also 3 other entries that I store stuff in, please don't try to break them.\n\n\n\n##### **Github:**\n\nFor suggestions, bug reporting, or looking at the source code.<br>\nhttps://github.com/Nexivyffulf/CasUnkownTwitchIntegration",
-        "Author": "Grey_Planet_Live_Feed",
-        "Links": {
-            "Icon": "https://ccdn.thunderstore.io/live/repository/icons/Grey_Planet_Live_Feed-CasUnknown_Twitch_Integration-0.3.0.png",
-            "Thunderstore": "https://thunderstore.io/c/casualties-unknown/p/Grey_Planet_Live_Feed/CasUnknown_Twitch_Integration/",
-            "Website": "https://github.com/Nexivyffulf/CasUnkownTwitchIntegration"
-        },
-        "DownloadUrl": "https://thunderstore.io/package/download/Grey_Planet_Live_Feed/CasUnknown_Twitch_Integration/0.3.0/",
-        "ThunderstoreFullName": "Grey_Planet_Live_Feed-CasUnknown_Twitch_Integration",
-        "Uuid4": "971d5580-4181-4182-b3c5-e874e39cb33f",
-        "SourceName": "Thunderstore",
-        "ContainsAdultContent": false,
-        "LastUpdated": "2026-12-01T00:29:09.793498Z",
-        "ReleaseDate": "2026-11-21T08:08:41.672515Z",
-        "SHA256": "e67a5e7302a60cd791ba052ec9a0d186be4c71ef0827b379ed1e8d52462e7136",
-        "FileSizeBytes": 1625083,
-        "dllSHA256s": {
-            "TwitchIntegration.dll": "4be0a622b4209bc40a2bfb80a99f67b3eed233a9dd6cbb54d779db521aa4f5f1"
-        },
-        "downloadsSinceLatestVersion": 3,
-        "Dependencies": [
-            "BepInEx-BepInExPack-5.4.2305"
-        ],
-        "Changelogs": [],
-        "dllNames": [
-            "TwitchIntegration.dll"
-        ],
-        "dllVersion": "0.3.0",
-        "dllVersions": {
-            "TwitchIntegration.dll": "0.3.0"
-        },
-        "Statistics": {
-            "TotalDownloads": 6,
-            "Rating": 0
-        },
-        "Images": [
-            "https://ccdn.thunderstore.io/live/repository/icons/Grey_Planet_Live_Feed-CasUnknown_Twitch_Integration-0.3.0.png"
-        ],
-        "tags": [
-            "Mods"
-        ]
-    },
-    {
         "Id": "thunderstore-Herobrinee-Prosthetics_mod",
         "Name": "Prosthetics_mod",
         "Version": "1.1.9",
